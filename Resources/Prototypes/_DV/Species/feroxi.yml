@@ -81,6 +81,9 @@
       required: true
       defaultMarkings: [ FeroxiTailAndDorsal ]
 
+    Socks:
+      points: 1
+      required: false
 - type: humanoidBaseSprite
   id: MobFeroxiHead
   baseSprite:

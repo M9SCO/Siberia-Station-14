@@ -32,7 +32,8 @@ namespace Content.Shared.Humanoid.Markings
         Groin, // Shitmed Change
         Wings, // For IPC wings porting from SimpleStation
         Tail,
-        Overlay
+        Overlay,
+        Socks // Siberia
     }
 
     public static class MarkingCategoriesConversion

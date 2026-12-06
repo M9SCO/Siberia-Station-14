@@ -56,6 +56,9 @@
     UndergarmentBottom:
       points: 3
       required: false
+    Socks:
+      points: 1
+      required: false
     Chest:
       points: 4
       required: false

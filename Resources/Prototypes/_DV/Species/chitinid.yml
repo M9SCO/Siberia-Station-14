@@ -83,6 +83,9 @@
       points: 3
       required: false
 
+    Socks:
+      points: 1
+      required: false
 - type: humanoidBaseSprite
   id: MobChitinidHead
   baseSprite:

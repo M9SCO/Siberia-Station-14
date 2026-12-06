@@ -1,0 +1,928 @@
+# SPDX-FileCopyrightText: 2026 Space Station 14 Contributors
+#
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+# Siberia underwear markings (tops and bottoms)
+
+- type: marking
+  id: SiberiaUnderTopWhiteM
+  bodyPart: UndergarmentTop
+  markingCategory: UndergarmentTop
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Top/whitemale.rsi
+    state: equipped-UNDERSHIRT
+
+- type: marking
+  id: SiberiaUnderTopWhiteF
+  bodyPart: UndergarmentTop
+  markingCategory: UndergarmentTop
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Top/whitefemale.rsi
+    state: equipped-UNDERSHIRT
+
+- type: marking
+  id: SiberiaUnderTopShirtIan
+  bodyPart: UndergarmentTop
+  markingCategory: UndergarmentTop
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Top/ian.rsi
+    state: equipped-UNDERSHIRT
+
+- type: marking
+  id: SiberiaUnderTopUk
+  bodyPart: UndergarmentTop
+  markingCategory: UndergarmentTop
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Top/uk.rsi
+    state: equipped-UNDERSHIRT
+
+- type: marking
+  id: SiberiaUnderTopNeko
+  bodyPart: UndergarmentTop
+  markingCategory: UndergarmentTop
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Top/nekoblack.rsi
+    state: equipped-UNDERSHIRT
+
+- type: marking
+  id: SiberiaUnderTopWhiteTShirt
+  bodyPart: UndergarmentTop
+  markingCategory: UndergarmentTop
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Top/whitetshirt.rsi
+    state: equipped-UNDERSHIRT
+
+- type: marking
+  id: SiberiaUnderTopSanta
+  bodyPart: UndergarmentTop
+  markingCategory: UndergarmentTop
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Top/santatop.rsi
+    state: equipped-UNDERSHIRT
+
+- type: marking
+  id: SiberiaUnderTopTigerFemale
+  bodyPart: UndergarmentTop
+  markingCategory: UndergarmentTop
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Top/tigertop.rsi
+    state: equipped-UNDERSHIRT
+
+- type: marking
+  id: SiberiaUnderTopDisco
+  bodyPart: UndergarmentTop
+  markingCategory: UndergarmentTop
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Top/discotop.rsi
+    state: equipped-UNDERSHIRT
+
+- type: marking
+  id: SiberiaUnderTopPink
+  bodyPart: UndergarmentTop
+  markingCategory: UndergarmentTop
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Top/pinkTOP.rsi
+    state: equipped-UNDERSHIRT
+
+- type: marking
+  id: SiberiaUnderTopSyndicate
+  bodyPart: UndergarmentTop
+  markingCategory: UndergarmentTop
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Top/lacetop.rsi
+    state: equipped-UNDERSHIRT
+
+- type: marking
+  id: SiberiaUnderTopTactic
+  bodyPart: UndergarmentTop
+  markingCategory: UndergarmentTop
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Top/tactictop.rsi
+    state: equipped-UNDERSHIRT
+
+- type: marking
+  id: SiberiaUnderTopGalaxy
+  bodyPart: UndergarmentTop
+  markingCategory: UndergarmentTop
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Top/galaxy.rsi
+    state: equipped-UNDERSHIRT
+
+- type: marking
+  id: SiberiaBlackPiquantTop
+  bodyPart: UndergarmentTop
+  markingCategory: UndergarmentTop
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  forcedColoring: true
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+    layers:
+      color-equipped-UNDERSHIRT:
+        type:
+          !type:SimpleColoring
+            color: '#28273A'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Top/piquanttop.rsi
+    state: color-equipped-UNDERSHIRT
+  - sprite: _Siberia/Clothing/Under/Top/piquanttop.rsi
+    state: equipped-UNDERSHIRT
+
+- type: marking
+  id: SiberiaRedPiquantTop
+  bodyPart: UndergarmentTop
+  markingCategory: UndergarmentTop
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  forcedColoring: true
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+    layers:
+      color-equipped-UNDERSHIRT:
+        type:
+          !type:SimpleColoring
+            color: '#910000'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Top/piquanttop.rsi
+    state: color-equipped-UNDERSHIRT
+  - sprite: _Siberia/Clothing/Under/Top/piquanttop.rsi
+    state: equipped-UNDERSHIRT
+
+- type: marking
+  id: SiberiaBluePiquantTop
+  bodyPart: UndergarmentTop
+  markingCategory: UndergarmentTop
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  forcedColoring: true
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+    layers:
+      color-equipped-UNDERSHIRT:
+        type:
+          !type:SimpleColoring
+            color: '#416DAF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Top/piquanttop.rsi
+    state: color-equipped-UNDERSHIRT
+  - sprite: _Siberia/Clothing/Under/Top/piquanttop.rsi
+    state: equipped-UNDERSHIRT
+
+- type: marking
+  id: SiberiaPurplePiquantTop
+  bodyPart: UndergarmentTop
+  markingCategory: UndergarmentTop
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  forcedColoring: true
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+    layers:
+      color-equipped-UNDERSHIRT:
+        type:
+          !type:SimpleColoring
+            color: '#341255'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Top/piquanttop.rsi
+    state: color-equipped-UNDERSHIRT
+  - sprite: _Siberia/Clothing/Under/Top/piquanttop.rsi
+    state: equipped-UNDERSHIRT
+
+- type: marking
+  id: SiberiaOrangePiquantTop
+  bodyPart: UndergarmentTop
+  markingCategory: UndergarmentTop
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  forcedColoring: true
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+    layers:
+      color-equipped-UNDERSHIRT:
+        type:
+          !type:SimpleColoring
+            color: '#F5AA5B'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Top/piquanttop.rsi
+    state: color-equipped-UNDERSHIRT
+  - sprite: _Siberia/Clothing/Under/Top/piquanttop.rsi
+    state: equipped-UNDERSHIRT
+
+- type: marking
+  id: SiberiaBlackElegantSwimsuitTop
+  bodyPart: UndergarmentTop
+  markingCategory: UndergarmentTop
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  forcedColoring: true
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: '#212030'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Top/elegantswimsuittop.rsi
+    state: color-equipped-UNDERSHIRT
+
+- type: marking
+  id: SiberiaRedElegantSwimsuitTop
+  bodyPart: UndergarmentTop
+  markingCategory: UndergarmentTop
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  forcedColoring: true
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: '#680000'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Top/elegantswimsuittop.rsi
+    state: color-equipped-UNDERSHIRT
+
+- type: marking
+  id: SiberiaGreenElegantSwimsuitTop
+  bodyPart: UndergarmentTop
+  markingCategory: UndergarmentTop
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  forcedColoring: true
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: '#1B5437'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Top/elegantswimsuittop.rsi
+    state: color-equipped-UNDERSHIRT
+
+- type: marking
+  id: SiberiaBlueElegantSwimsuitTop
+  bodyPart: UndergarmentTop
+  markingCategory: UndergarmentTop
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  forcedColoring: true
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: '#416DAF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Top/elegantswimsuittop.rsi
+    state: color-equipped-UNDERSHIRT
+
+- type: marking
+  id: SiberiaPurpleElegantSwimsuitTop
+  bodyPart: UndergarmentTop
+  markingCategory: UndergarmentTop
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  forcedColoring: true
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: '#341255'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Top/elegantswimsuittop.rsi
+    state: color-equipped-UNDERSHIRT
+
+- type: marking
+  id: SiberiaOrangeElegantSwimsuitTop
+  bodyPart: UndergarmentTop
+  markingCategory: UndergarmentTop
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  forcedColoring: true
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: '#F5AA5B'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Top/elegantswimsuittop.rsi
+    state: color-equipped-UNDERSHIRT
+
+- type: marking
+  id: SiberiaUnderTopAzure
+  bodyPart: UndergarmentTop
+  markingCategory: UndergarmentTop
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Top/azuretop.rsi
+    state: equipped-UNDERSHIRT
+
+- type: marking
+  id: SiberiaUnderTopKitsuneArms
+  bodyPart: UndergarmentTop
+  markingCategory: UndergarmentTop
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Top/kitsunearmstop.rsi
+    state: equipped-UNDERSHIRT
+
+- type: marking
+  id: SiberiaUnderBottomWhiteU
+  bodyPart: UndergarmentBottom
+  markingCategory: UndergarmentBottom
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Bottom/whiteunisex.rsi
+    state: equipped-UNDERWEAR
+
+- type: marking
+  id: SiberiaUnderBottomGalaxy
+  bodyPart: UndergarmentBottom
+  markingCategory: UndergarmentBottom
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Bottom/Female/galaxy.rsi
+    state: equipped-UNDERWEAR
+
+- type: marking
+  id: SiberiaUnderBottomNeko
+  bodyPart: UndergarmentBottom
+  markingCategory: UndergarmentBottom
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Bottom/Female/neko.rsi
+    state: equipped-UNDERWEAR
+
+- type: marking
+  id: SiberiaUnderBottomSchool
+  bodyPart: UndergarmentBottom
+  markingCategory: UndergarmentBottom
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Bottom/Female/school.rsi
+    state: equipped-UNDERWEAR
+
+- type: marking
+  id: SiberiaUnderBottomTactic
+  bodyPart: UndergarmentBottom
+  markingCategory: UndergarmentBottom
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Bottom/Female/tacticbottom.rsi
+    state: equipped-UNDERWEAR
+
+- type: marking
+  id: SiberiaUnderBottomSyndicate
+  bodyPart: UndergarmentBottom
+  markingCategory: UndergarmentBottom
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Bottom/Female/lacebottom.rsi
+    state: equipped-UNDERWEAR
+
+- type: marking
+  id: SiberiaUnderBottomHos
+  bodyPart: UndergarmentBottom
+  markingCategory: UndergarmentBottom
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Bottom/Male/HOS.rsi
+    state: equipped-UNDERWEAR
+
+- type: marking
+  id: SiberiaUnderBottomTiger
+  bodyPart: UndergarmentBottom
+  markingCategory: UndergarmentBottom
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Bottom/Female/tiger.rsi
+    state: equipped-UNDERWEAR
+
+- type: marking
+  id: SiberiaUnderBottomBatya
+  bodyPart: UndergarmentBottom
+  markingCategory: UndergarmentBottom
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Bottom/Male/batya.rsi
+    state: equipped-UNDERWEAR
+
+- type: marking
+  id: SiberiaUnderBottomFlower
+  bodyPart: UndergarmentBottom
+  markingCategory: UndergarmentBottom
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Bottom/Male/flower.rsi
+    state: equipped-UNDERWEAR
+
+- type: marking
+  id: SiberiaUnderBottomPinkMan
+  bodyPart: UndergarmentBottom
+  markingCategory: UndergarmentBottom
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Bottom/Male/pink.rsi
+    state: equipped-UNDERWEAR
+
+- type: marking
+  id: SiberiaUnderBottomPantaloons
+  bodyPart: UndergarmentBottom
+  markingCategory: UndergarmentBottom
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Bottom/pantaloons.rsi
+    state: equipped-UNDERWEAR
+
+- type: marking
+  id: SiberiaUnderBottomPink
+  bodyPart: UndergarmentBottom
+  markingCategory: UndergarmentBottom
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Bottom/Female/pinkD.rsi
+    state: equipped-UNDERWEAR
+
+- type: marking
+  id: SiberiaUnderBottomDisco
+  bodyPart: UndergarmentBottom
+  markingCategory: UndergarmentBottom
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Bottom/Female/discobottom.rsi
+    state: equipped-UNDERWEAR
+
+- type: marking
+  id: SiberiaUnderBottomTigerFemale
+  bodyPart: UndergarmentBottom
+  markingCategory: UndergarmentBottom
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Bottom/Female/tigerbottom.rsi
+    state: equipped-UNDERWEAR
+
+- type: marking
+  id: SiberiaUnderBottomSanta
+  bodyPart: UndergarmentBottom
+  markingCategory: UndergarmentBottom
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Bottom/Female/santabottom.rsi
+    state: equipped-UNDERWEAR
+
+- type: marking
+  id: SiberiaUnderBottomBlackPanties
+  bodyPart: UndergarmentBottom
+  markingCategory: UndergarmentBottom
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Bottom/Male/blackpanties.rsi
+    state: equipped-UNDERWEAR
+
+- type: marking
+  id: SiberiaUnderBottomWhitePanties
+  bodyPart: UndergarmentBottom
+  markingCategory: UndergarmentBottom
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Bottom/Male/whitepanties.rsi
+    state: equipped-UNDERWEAR
+
+- type: marking
+  id: SiberiaBottomZebra
+  bodyPart: UndergarmentBottom
+  markingCategory: UndergarmentBottom
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Bottom/zebra.rsi
+    state: equipped-UNDERWEAR
+
+- type: marking
+  id: SiberiaBottomElephant
+  bodyPart: UndergarmentBottom
+  markingCategory: UndergarmentBottom
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Bottom/elephant.rsi
+    state: equipped-UNDERWEAR
+
+- type: marking
+  id: SiberiaBottomLether
+  bodyPart: UndergarmentBottom
+  markingCategory: UndergarmentBottom
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Bottom/lether.rsi
+    state: equipped-UNDERWEAR
+
+- type: marking
+  id: SiberiaBottomMice
+  bodyPart: UndergarmentBottom
+  markingCategory: UndergarmentBottom
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Bottom/mice.rsi
+    state: equipped-UNDERWEAR
+
+- type: marking
+  id: SiberiaBottomSailor
+  bodyPart: UndergarmentBottom
+  markingCategory: UndergarmentBottom
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Bottom/sailor.rsi
+    state: equipped-UNDERWEAR
+
+- type: marking
+  id: SiberiaBottomSailorSpecial
+  bodyPart: UndergarmentBottom
+  markingCategory: UndergarmentBottom
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Bottom/sailor-special.rsi
+    state: equipped-UNDERWEAR
+
+- type: marking
+  id: SiberiaBlackPiquantBottom
+  bodyPart: UndergarmentBottom
+  markingCategory: UndergarmentBottom
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  forcedColoring: true
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+    layers:
+      color-equipped-UNDERWEAR:
+        type:
+          !type:SimpleColoring
+            color: '#28273A'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Bottom/piquantbottom.rsi
+    state: color-equipped-UNDERWEAR
+  - sprite: _Siberia/Clothing/Under/Bottom/piquantbottom.rsi
+    state: equipped-UNDERWEAR
+
+- type: marking
+  id: SiberiaRedPiquantBottom
+  bodyPart: UndergarmentBottom
+  markingCategory: UndergarmentBottom
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  forcedColoring: true
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+    layers:
+      color-equipped-UNDERWEAR:
+        type:
+          !type:SimpleColoring
+            color: '#910000'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Bottom/piquantbottom.rsi
+    state: color-equipped-UNDERWEAR
+  - sprite: _Siberia/Clothing/Under/Bottom/piquantbottom.rsi
+    state: equipped-UNDERWEAR
+
+- type: marking
+  id: SiberiaBluePiquantBottom
+  bodyPart: UndergarmentBottom
+  markingCategory: UndergarmentBottom
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  forcedColoring: true
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+    layers:
+      color-equipped-UNDERWEAR:
+        type:
+          !type:SimpleColoring
+            color: '#416DAF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Bottom/piquantbottom.rsi
+    state: color-equipped-UNDERWEAR
+  - sprite: _Siberia/Clothing/Under/Bottom/piquantbottom.rsi
+    state: equipped-UNDERWEAR
+
+- type: marking
+  id: SiberiaPurplePiquantBottom
+  bodyPart: UndergarmentBottom
+  markingCategory: UndergarmentBottom
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  forcedColoring: true
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+    layers:
+      color-equipped-UNDERWEAR:
+        type:
+          !type:SimpleColoring
+            color: '#341255'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Bottom/piquantbottom.rsi
+    state: color-equipped-UNDERWEAR
+  - sprite: _Siberia/Clothing/Under/Bottom/piquantbottom.rsi
+    state: equipped-UNDERWEAR
+
+- type: marking
+  id: SiberiaOrangePiquantBottom
+  bodyPart: UndergarmentBottom
+  markingCategory: UndergarmentBottom
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  forcedColoring: true
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+    layers:
+      color-equipped-UNDERWEAR:
+        type:
+          !type:SimpleColoring
+            color: '#F5AA5B'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Bottom/piquantbottom.rsi
+    state: color-equipped-UNDERWEAR
+  - sprite: _Siberia/Clothing/Under/Bottom/piquantbottom.rsi
+    state: equipped-UNDERWEAR
+
+- type: marking
+  id: SiberiaUnderBottomKitsuneArms
+  bodyPart: UndergarmentBottom
+  markingCategory: UndergarmentBottom
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Bottom/kitsunearmsbottom.rsi
+    state: equipped-UNDERWEAR
+
+- type: marking
+  id: SiberiaBlackElegantSwimsuitBottom
+  bodyPart: UndergarmentBottom
+  markingCategory: UndergarmentBottom
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  forcedColoring: true
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: '#212030'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Bottom/elegantswimsuitbottom.rsi
+    state: color-equipped-UNDERWEAR
+
+- type: marking
+  id: SiberiaRedElegantSwimsuitBottom
+  bodyPart: UndergarmentBottom
+  markingCategory: UndergarmentBottom
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  forcedColoring: true
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: '#680000'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Bottom/elegantswimsuitbottom.rsi
+    state: color-equipped-UNDERWEAR
+
+- type: marking
+  id: SiberiaGreenElegantSwimsuitBottom
+  bodyPart: UndergarmentBottom
+  markingCategory: UndergarmentBottom
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  forcedColoring: true
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: '#1B5437'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Bottom/elegantswimsuitbottom.rsi
+    state: color-equipped-UNDERWEAR
+
+- type: marking
+  id: SiberiaBlueElegantSwimsuitBottom
+  bodyPart: UndergarmentBottom
+  markingCategory: UndergarmentBottom
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  forcedColoring: true
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: '#416DAF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Bottom/elegantswimsuitbottom.rsi
+    state: color-equipped-UNDERWEAR
+
+- type: marking
+  id: SiberiaPurpleElegantSwimsuitBottom
+  bodyPart: UndergarmentBottom
+  markingCategory: UndergarmentBottom
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  forcedColoring: true
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: '#341255'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Bottom/elegantswimsuitbottom.rsi
+    state: color-equipped-UNDERWEAR
+
+- type: marking
+  id: SiberiaOrangeElegantSwimsuitBottom
+  bodyPart: UndergarmentBottom
+  markingCategory: UndergarmentBottom
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  forcedColoring: true
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: '#F5AA5B'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Bottom/elegantswimsuitbottom.rsi
+    state: color-equipped-UNDERWEAR
+
+- type: marking
+  id: SiberiaUnderBottomAzure
+  bodyPart: UndergarmentBottom
+  markingCategory: UndergarmentBottom
+  speciesRestriction: [Arachnid, Diona, Dwarf, Gingerbread, Harpy, Human, Moth, Reptilian, Resomi, Rodentia, SlimePerson, Tajaran, Vox, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Bottom/azurebottom.rsi
+    state: equipped-UNDERWEAR
