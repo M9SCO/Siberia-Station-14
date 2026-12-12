@@ -80,6 +80,9 @@
     UndergarmentBottom:
       points: 1
       required: false
+    Socks:
+      points: 1
+      required: false
     UndergarmentTop:
       points: 1
       required: false

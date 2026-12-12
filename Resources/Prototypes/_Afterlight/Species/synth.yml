@@ -77,6 +77,9 @@
       required: true
       defaultMarkings: [ SynthTail ]
 
+    Socks:
+      points: 1
+      required: false
 - type: humanoidBaseSprite
   id: MobSynthHead
   baseSprite:

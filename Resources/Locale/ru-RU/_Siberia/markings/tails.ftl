@@ -1,7 +1,8 @@
-marking-FoxTail-equipped-NECKindexbrown = Коричневый
-marking-FoxTail-equipped-NECKindexorange = Оранжевый
-marking-FoxTail-equipped-NECKindexcarrot = Морковный
-marking-FoxTail-equipped-NECKindexwhite = Белый
+marking-SiberiaFoxTail = Лисий хвост
+marking-SiberiaFoxTail-equipped-NECKindexbrown = Коричневый
+marking-SiberiaFoxTail-equipped-NECKindexorange = Оранжевый
+marking-SiberiaFoxTail-equipped-NECKindexcarrot = Морковный
+marking-SiberiaFoxTail-equipped-NECKindexwhite = Белый
 
 marking-TifTail = Восточный хвост
 marking-TifTail-tif_Easterntail_w = Хвост

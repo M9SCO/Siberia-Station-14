@@ -76,6 +76,9 @@
     UndergarmentBottom:
       points: 8
       required: false
+    Socks:
+      points: 1
+      required: false
     HeadSide:
       points: 8
       required: false

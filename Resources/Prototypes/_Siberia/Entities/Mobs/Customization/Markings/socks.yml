@@ -1,0 +1,343 @@
+# SPDX-FileCopyrightText: 2026 Space Station 14 Contributors
+#
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+# Siberia socks, stockings, and tights markings
+
+- type: marking
+  id: SiberiaUnderSocksBlack
+  bodyPart: UndergarmentBottom
+  markingCategory: Socks
+  speciesRestriction: [Arachnid, Chitinid, Diona, Dwarf, Felinid, Feroxi, Gingerbread, Harpy, Human, Hydrakin, Moth, Oni, Reptilian, Resomi, Rodentia, Shadowkin, SlimePerson, Synth, Tajaran, Vox, Vulpkanin, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Socks/black.rsi
+    state: equipped-SOCKS
+
+- type: marking
+  id: SiberiaUnderSocksBlue
+  bodyPart: UndergarmentBottom
+  markingCategory: Socks
+  speciesRestriction: [Arachnid, Chitinid, Diona, Dwarf, Felinid, Feroxi, Gingerbread, Harpy, Human, Hydrakin, Moth, Oni, Reptilian, Resomi, Rodentia, Shadowkin, SlimePerson, Synth, Tajaran, Vox, Vulpkanin, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Socks/blue.rsi
+    state: equipped-SOCKS
+
+- type: marking
+  id: SiberiaUnderSocksBrown
+  bodyPart: UndergarmentBottom
+  markingCategory: Socks
+  speciesRestriction: [Arachnid, Chitinid, Diona, Dwarf, Felinid, Feroxi, Gingerbread, Harpy, Human, Hydrakin, Moth, Oni, Reptilian, Resomi, Rodentia, Shadowkin, SlimePerson, Synth, Tajaran, Vox, Vulpkanin, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Socks/brown.rsi
+    state: equipped-SOCKS
+
+- type: marking
+  id: SiberiaUnderSocksGreen
+  bodyPart: UndergarmentBottom
+  markingCategory: Socks
+  speciesRestriction: [Arachnid, Chitinid, Diona, Dwarf, Felinid, Feroxi, Gingerbread, Harpy, Human, Hydrakin, Moth, Oni, Reptilian, Resomi, Rodentia, Shadowkin, SlimePerson, Synth, Tajaran, Vox, Vulpkanin, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Socks/green.rsi
+    state: equipped-SOCKS
+
+- type: marking
+  id: SiberiaUnderSocksMime
+  bodyPart: UndergarmentBottom
+  markingCategory: Socks
+  speciesRestriction: [Arachnid, Chitinid, Diona, Dwarf, Felinid, Feroxi, Gingerbread, Harpy, Human, Hydrakin, Moth, Oni, Reptilian, Resomi, Rodentia, Shadowkin, SlimePerson, Synth, Tajaran, Vox, Vulpkanin, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Socks/mime.rsi
+    state: equipped-SOCKS
+
+- type: marking
+  id: SiberiaUnderSocksPink
+  bodyPart: UndergarmentBottom
+  markingCategory: Socks
+  speciesRestriction: [Arachnid, Chitinid, Diona, Dwarf, Felinid, Feroxi, Gingerbread, Harpy, Human, Hydrakin, Moth, Oni, Reptilian, Resomi, Rodentia, Shadowkin, SlimePerson, Synth, Tajaran, Vox, Vulpkanin, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Socks/pink.rsi
+    state: equipped-SOCKS
+
+- type: marking
+  id: SiberiaUnderSocksPurple
+  bodyPart: UndergarmentBottom
+  markingCategory: Socks
+  speciesRestriction: [Arachnid, Chitinid, Diona, Dwarf, Felinid, Feroxi, Gingerbread, Harpy, Human, Hydrakin, Moth, Oni, Reptilian, Resomi, Rodentia, Shadowkin, SlimePerson, Synth, Tajaran, Vox, Vulpkanin, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Socks/purple.rsi
+    state: equipped-SOCKS
+
+- type: marking
+  id: SiberiaUnderSocksRed
+  bodyPart: UndergarmentBottom
+  markingCategory: Socks
+  speciesRestriction: [Arachnid, Chitinid, Diona, Dwarf, Felinid, Feroxi, Gingerbread, Harpy, Human, Hydrakin, Moth, Oni, Reptilian, Resomi, Rodentia, Shadowkin, SlimePerson, Synth, Tajaran, Vox, Vulpkanin, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Socks/red.rsi
+    state: equipped-SOCKS
+
+- type: marking
+  id: SiberiaUnderSocksWhite
+  bodyPart: UndergarmentBottom
+  markingCategory: Socks
+  speciesRestriction: [Arachnid, Chitinid, Diona, Dwarf, Felinid, Feroxi, Gingerbread, Harpy, Human, Hydrakin, Moth, Oni, Reptilian, Resomi, Rodentia, Shadowkin, SlimePerson, Synth, Tajaran, Vox, Vulpkanin, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Socks/white.rsi
+    state: equipped-SOCKS
+
+- type: marking
+  id: SiberiaUnderStockingsBlue
+  bodyPart: UndergarmentBottom
+  markingCategory: Socks
+  speciesRestriction: [Arachnid, Chitinid, Diona, Dwarf, Felinid, Feroxi, Gingerbread, Harpy, Human, Hydrakin, Moth, Oni, Reptilian, Resomi, Rodentia, Shadowkin, SlimePerson, Synth, Tajaran, Vox, Vulpkanin, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Socks/Stockings/blue.rsi
+    state: equipped-SOCKS
+
+- type: marking
+  id: SiberiaUnderStockingsBrown
+  bodyPart: UndergarmentBottom
+  markingCategory: Socks
+  speciesRestriction: [Arachnid, Chitinid, Diona, Dwarf, Felinid, Feroxi, Gingerbread, Harpy, Human, Hydrakin, Moth, Oni, Reptilian, Resomi, Rodentia, Shadowkin, SlimePerson, Synth, Tajaran, Vox, Vulpkanin, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Socks/Stockings/brown.rsi
+    state: equipped-SOCKS
+
+- type: marking
+  id: SiberiaUnderStockingsFlesh
+  bodyPart: UndergarmentBottom
+  markingCategory: Socks
+  speciesRestriction: [Arachnid, Chitinid, Diona, Dwarf, Felinid, Feroxi, Gingerbread, Harpy, Human, Hydrakin, Moth, Oni, Reptilian, Resomi, Rodentia, Shadowkin, SlimePerson, Synth, Tajaran, Vox, Vulpkanin, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Socks/Stockings/flesh.rsi
+    state: equipped-SOCKS
+
+- type: marking
+  id: SiberiaUnderStockingsGreen
+  bodyPart: UndergarmentBottom
+  markingCategory: Socks
+  speciesRestriction: [Arachnid, Chitinid, Diona, Dwarf, Felinid, Feroxi, Gingerbread, Harpy, Human, Hydrakin, Moth, Oni, Reptilian, Resomi, Rodentia, Shadowkin, SlimePerson, Synth, Tajaran, Vox, Vulpkanin, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Socks/Stockings/green.rsi
+    state: equipped-SOCKS
+
+- type: marking
+  id: SiberiaUnderStockingsMesh
+  bodyPart: UndergarmentBottom
+  markingCategory: Socks
+  speciesRestriction: [Arachnid, Chitinid, Diona, Dwarf, Felinid, Feroxi, Gingerbread, Harpy, Human, Hydrakin, Moth, Oni, Reptilian, Resomi, Rodentia, Shadowkin, SlimePerson, Synth, Tajaran, Vox, Vulpkanin, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Socks/Stockings/mesh.rsi
+    state: equipped-SOCKS
+
+- type: marking
+  id: SiberiaUnderStockingsRed
+  bodyPart: UndergarmentBottom
+  markingCategory: Socks
+  speciesRestriction: [Arachnid, Chitinid, Diona, Dwarf, Felinid, Feroxi, Gingerbread, Harpy, Human, Hydrakin, Moth, Oni, Reptilian, Resomi, Rodentia, Shadowkin, SlimePerson, Synth, Tajaran, Vox, Vulpkanin, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Socks/Stockings/red.rsi
+    state: equipped-SOCKS
+
+- type: marking
+  id: SiberiaUnderStockingsWhite
+  bodyPart: UndergarmentBottom
+  markingCategory: Socks
+  speciesRestriction: [Arachnid, Chitinid, Diona, Dwarf, Felinid, Feroxi, Gingerbread, Harpy, Human, Hydrakin, Moth, Oni, Reptilian, Resomi, Rodentia, Shadowkin, SlimePerson, Synth, Tajaran, Vox, Vulpkanin, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Socks/Stockings/white.rsi
+    state: equipped-SOCKS
+
+- type: marking
+  id: SiberiaUnderStockingsWhiteBlack
+  bodyPart: UndergarmentBottom
+  markingCategory: Socks
+  speciesRestriction: [Arachnid, Chitinid, Diona, Dwarf, Felinid, Feroxi, Gingerbread, Harpy, Human, Hydrakin, Moth, Oni, Reptilian, Resomi, Rodentia, Shadowkin, SlimePerson, Synth, Tajaran, Vox, Vulpkanin, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Socks/Stockings/white-black.rsi
+    state: equipped-SOCKS
+
+- type: marking
+  id: SiberiaUnderTightsBlack
+  bodyPart: UndergarmentBottom
+  markingCategory: Socks
+  speciesRestriction: [Arachnid, Chitinid, Diona, Dwarf, Felinid, Feroxi, Gingerbread, Harpy, Human, Hydrakin, Moth, Oni, Reptilian, Resomi, Rodentia, Shadowkin, SlimePerson, Synth, Tajaran, Vox, Vulpkanin, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Socks/Tights/black.rsi
+    state: equipped-SOCKS
+
+- type: marking
+  id: SiberiaUnderTightsBlue
+  bodyPart: UndergarmentBottom
+  markingCategory: Socks
+  speciesRestriction: [Arachnid, Chitinid, Diona, Dwarf, Felinid, Feroxi, Gingerbread, Harpy, Human, Hydrakin, Moth, Oni, Reptilian, Resomi, Rodentia, Shadowkin, SlimePerson, Synth, Tajaran, Vox, Vulpkanin, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Socks/Tights/blue.rsi
+    state: equipped-SOCKS
+
+- type: marking
+  id: SiberiaUnderTightsBrown
+  bodyPart: UndergarmentBottom
+  markingCategory: Socks
+  speciesRestriction: [Arachnid, Chitinid, Diona, Dwarf, Felinid, Feroxi, Gingerbread, Harpy, Human, Hydrakin, Moth, Oni, Reptilian, Resomi, Rodentia, Shadowkin, SlimePerson, Synth, Tajaran, Vox, Vulpkanin, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Socks/Tights/brown.rsi
+    state: equipped-SOCKS
+
+- type: marking
+  id: SiberiaUnderTightsFlesh
+  bodyPart: UndergarmentBottom
+  markingCategory: Socks
+  speciesRestriction: [Arachnid, Chitinid, Diona, Dwarf, Felinid, Feroxi, Gingerbread, Harpy, Human, Hydrakin, Moth, Oni, Reptilian, Resomi, Rodentia, Shadowkin, SlimePerson, Synth, Tajaran, Vox, Vulpkanin, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Socks/Tights/flesh.rsi
+    state: equipped-SOCKS
+
+- type: marking
+  id: SiberiaUnderTightsGreen
+  bodyPart: UndergarmentBottom
+  markingCategory: Socks
+  speciesRestriction: [Arachnid, Chitinid, Diona, Dwarf, Felinid, Feroxi, Gingerbread, Harpy, Human, Hydrakin, Moth, Oni, Reptilian, Resomi, Rodentia, Shadowkin, SlimePerson, Synth, Tajaran, Vox, Vulpkanin, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Socks/Tights/green.rsi
+    state: equipped-SOCKS
+
+- type: marking
+  id: SiberiaUnderTightsRed
+  bodyPart: UndergarmentBottom
+  markingCategory: Socks
+  speciesRestriction: [Arachnid, Chitinid, Diona, Dwarf, Felinid, Feroxi, Gingerbread, Harpy, Human, Hydrakin, Moth, Oni, Reptilian, Resomi, Rodentia, Shadowkin, SlimePerson, Synth, Tajaran, Vox, Vulpkanin, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Socks/Tights/red.rsi
+    state: equipped-SOCKS
+
+- type: marking
+  id: SiberiaUnderTightsWhite
+  bodyPart: UndergarmentBottom
+  markingCategory: Socks
+  speciesRestriction: [Arachnid, Chitinid, Diona, Dwarf, Felinid, Feroxi, Gingerbread, Harpy, Human, Hydrakin, Moth, Oni, Reptilian, Resomi, Rodentia, Shadowkin, SlimePerson, Synth, Tajaran, Vox, Vulpkanin, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Socks/Tights/white.rsi
+    state: equipped-SOCKS
+
+- type: marking
+  id: SiberiaUnderSocksNeko
+  bodyPart: UndergarmentBottom
+  markingCategory: Socks
+  speciesRestriction: [Arachnid, Chitinid, Diona, Dwarf, Felinid, Feroxi, Gingerbread, Harpy, Human, Hydrakin, Moth, Oni, Reptilian, Resomi, Rodentia, Shadowkin, SlimePerson, Synth, Tajaran, Vox, Vulpkanin, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Socks/neko.rsi
+    state: equipped-SOCKS
+
+- type: marking
+  id: SiberiaUnderSocksMegu
+  bodyPart: UndergarmentBottom
+  markingCategory: Socks
+  speciesRestriction: [Arachnid, Chitinid, Diona, Dwarf, Felinid, Feroxi, Gingerbread, Harpy, Human, Hydrakin, Moth, Oni, Reptilian, Resomi, Rodentia, Shadowkin, SlimePerson, Synth, Tajaran, Vox, Vulpkanin, Yowie]
+  coloring:
+    default:
+      type: null
+      fallbackColor: '#FFFFFF'
+  sprites:
+  - sprite: _Siberia/Clothing/Under/Socks/meguminsocks.rsi
+    state: equipped-SOCKS
