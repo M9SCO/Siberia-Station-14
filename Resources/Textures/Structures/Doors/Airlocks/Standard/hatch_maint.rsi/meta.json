@@ -1,7 +1,7 @@
 {
   "version": 1,
   "license": "CC-BY-SA-3.0",
-  "copyright": "Taken from paradise station at commit https://github.com/ParadiseSS13/Paradise/commit/9312f1fb7dcdf1c195e255a528f31092613fb60d. Modified by Hyenh",
+  "copyright": "Taken from paradise station at commit https://github.com/ParadiseSS13/Paradise/commit/9312f1fb7dcdf1c195e255a528f31092613fb60d, Resprite by KREKS | Goob: Taken from paradise station at commit https://github.com/ParadiseSS13/Paradise/commit/9312f1fb7dcdf1c195e255a528f31092613fb60d. Modified by Hyenh",
   "size": {
     "x": 32,
     "y": 32
@@ -53,18 +53,12 @@
           0.1,
           0.1,
           0.1,
-          0.1,
           0.1
         ]
       ]
     },
     {
-      "name": "open",
-      "delays": [
-        [
-          1
-        ]
-      ]
+      "name": "open"
     },
     {
       "name": "opening",
@@ -106,12 +100,7 @@
       ]
     },
     {
-      "name": "panel_open",
-      "delays": [
-        [
-          1
-        ]
-      ]
+      "name": "panel_open"
     },
     {
       "name": "panel_opening",
@@ -149,9 +138,7 @@
           0.1,
           0.1,
           0.1,
-          0.1,
-          0.1,
-          0.1
+          1.7
         ]
       ]
     },
@@ -164,8 +151,7 @@
           0.1,
           0.1,
           0.1,
-          0.1,
-          1.7
+          0.1
         ]
       ]
     },
@@ -189,10 +175,22 @@
       "name": "emergency_unlit",
       "delays": [
         [
-          0.4,
-          0.4
+          1.2,
+          1.2
         ]
       ]
+    },
+    {
+      "name": "bolted_open_unlit"
+    },
+    {
+      "name": "open_unlit"
+    },
+    {
+      "name": "panel_closed"
+    },
+    {
+      "name": "emergency_open_unlit"
     }
   ]
 }

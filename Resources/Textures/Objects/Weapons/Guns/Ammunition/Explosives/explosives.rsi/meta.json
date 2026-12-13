@@ -58,17 +58,17 @@
     {
       "name": "flash-spent"
     },
-	{
-	  "name": "slug"
-	},
-	{
-	  "name": "slug-spent"
-	},
-	{
-	  "name": "beanbag"
-	},
-	{
-	  "name": "beanbag-spent"
-	}
+    {
+      "name": "slug"
+    },
+    {
+      "name": "slug-spent"
+    },
+    {
+      "name": "beanbag"
+    },
+    {
+      "name": "beanbag-spent"
+    }
   ]
 }
