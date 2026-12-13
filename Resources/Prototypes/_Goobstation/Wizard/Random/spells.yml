@@ -41,7 +41,7 @@
     ActionTeleportWizard: 2
     ActionSwapSpell: 1
     ActionKnock: 1
-    ActionRathenSpell: 1
+#    ActionRathenSpell: 1 # Siberia: пуки вырезаны
 
 - type: weightedRandomEntity
   id: FullRandomSpellTable
