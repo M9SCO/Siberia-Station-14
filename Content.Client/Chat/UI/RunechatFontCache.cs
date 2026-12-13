@@ -9,6 +9,8 @@ public sealed class RunechatFontCache
 {
     [Dependency] private IResourceCache _resources = default!;
 
+    private const string FallbackPath = "/Fonts/unifont-17.0.03.otf";
+
     private readonly Dictionary<(string, int), Font> _fonts = new();
     private readonly Dictionary<(string, int), Stylesheet> _sheets = new();
 
@@ -17,7 +19,10 @@ public sealed class RunechatFontCache
         if (_fonts.TryGetValue((path, size), out var font))
             return font;
 
-        font = new VectorFont(_resources.GetResource<FontResource>(path), size);
+        // Orion: в пиксельных шрифтах рунчата нет кириллицы, недостающие буквы берём из unifont (тоже пиксельный)
+        font = new StackedFont(
+            new VectorFont(_resources.GetResource<FontResource>(path), size),
+            new VectorFont(_resources.GetResource<FontResource>(FallbackPath), size));
         _fonts[(path, size)] = font;
         return font;
     }
