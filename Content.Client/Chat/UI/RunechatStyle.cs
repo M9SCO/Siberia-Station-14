@@ -5,8 +5,9 @@ namespace Content.Client.Chat.UI;
 
 public static class RunechatStyle
 {
-    public const string FontPath = "/Fonts/_ES/Grand9KPixelRegular.ttf";
-    public const string WhisperFontPath = "/Fonts/_ES/Wormtown9k-Small.ttf";
+    // Orion-Edit: JetBrains Mono вместо пиксельных Grand9K и Wormtown9k: в нём есть кириллица, русский и английский одним шрифтом
+    public const string FontPath = "/Fonts/_Orion/JetBrainsMono/JetBrainsMonoNL-Regular.ttf";
+    public const string WhisperFontPath = "/Fonts/_Orion/JetBrainsMono/JetBrainsMonoNL-Italic.ttf";
     public const int MinFontSize = 6;
     public const int MaxFontSize = 24;
     private const float DesignPixelsPerEm = 8f;

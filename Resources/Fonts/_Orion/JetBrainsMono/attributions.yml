@@ -1,0 +1,4 @@
+- files: ["JetBrainsMonoNL-Regular.ttf", "JetBrainsMonoNL-Italic.ttf"]
+  license: "OFL-1.1"
+  copyright: "Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)"
+  source: "https://github.com/JetBrains/JetBrainsMono/releases/tag/v2.304"
