@@ -1,10 +1,12 @@
 {
   "version": 1,
   "license": "CC-BY-SA-3.0",
-  "copyright": "Made by PixelTheKermit (github) for SS14",
-  "size": {"x": 32, "y": 32},
-  "states":
-  [
+  "copyright": "Resprited by @mishutka09 (discord:1152277579206774854) | Goob: Made by PixelTheKermit (github) for SS14",
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "states": [
     {
       "name": "icon"
     },

@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "license": "CC-BY-NC-SA-3.0",
-  "copyright": "mirrorcult, texturized by aexxie",
+  "license": "CC-BY-SA-3.0",
+  "copyright": "WalterJe | Goob: mirrorcult, texturized by aexxie",
   "size": {
     "x": 32,
     "y": 32
   },
   "states": [
-	{
+    {
       "name": "fulltile_overlay"
     },
     {

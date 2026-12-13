@@ -28,6 +28,14 @@
     {
       "name": "shield-inhand-left",
       "directions": 4
+    },
+    {
+      "name": "inhand-right-shield",
+      "directions": 4
+    },
+    {
+      "name": "inhand-left-shield",
+      "directions": 4
     }
   ]
 }
