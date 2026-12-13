@@ -178,7 +178,7 @@
   - type: TemperatureSpeed
     thresholds:
       243: 0.8
-  - type: Fart
+#  - type: Fart # Siberia: пуки вырезаны
     gas: Plasma
   # Goobstation start.  Passive body glow: tinted with the body color and dimmed by worn clothing.
   - type: PointLight

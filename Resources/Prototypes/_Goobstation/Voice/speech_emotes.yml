@@ -2,6 +2,7 @@
 
 - type: emote
   id: Fart
+  available: false # Siberia: пуки вырезаны
   name: chat-emote-name-fart
   category: Farts
   icon: _Goobstation/Interface/Emotes/fart.png
@@ -68,6 +69,7 @@
 
 - type: emote
   id: FartInhale
+  available: false # Siberia: пуки вырезаны
   name: chat-emote-name-fart-inhale
   category: Farts
   icon: _Goobstation/Interface/Emotes/fart-in.png
@@ -109,6 +111,7 @@
 
 - type: emote
   id: FartSuper
+  available: false # Siberia: пуки вырезаны
   name: chat-emote-name-fart-super
   category: Farts
   icon: _Goobstation/Interface/Emotes/fart-super.png
