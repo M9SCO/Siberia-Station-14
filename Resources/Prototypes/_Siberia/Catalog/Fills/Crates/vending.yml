@@ -8,7 +8,8 @@
   name: ящик пополнения дизайнерской одежды
   description: Содержит два набора пополнения вендомата дизайнерской одежды.
   components:
-    - type: StorageFill
-      contents:
-      - id: SiberiaVendingMachineRestockClothes
-      - id: SiberiaVendingMachineRestockClothes
+    - type: EntityTableContainerFill
+      containers:
+        entity_storage:
+          id: SiberiaVendingMachineRestockClothes
+          amount: 2

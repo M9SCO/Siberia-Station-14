@@ -19,7 +19,7 @@ public sealed class MegafaunaNumberSelectorTypeSerializer :
         ISerializationContext? context = null)
     {
         // ConstantMegafaunaNumberSelector validation
-        if (float.TryParse(node.Value, out _))
+        if (float.TryParse(node.Value, CultureInfo.InvariantCulture, out _)) // Orion-Edit: с культурой ru-RU "0.5" не разбиралась
             return new ValidatedValueNode(node);
 
         // RangeMegafaunaNumberSelector validation
