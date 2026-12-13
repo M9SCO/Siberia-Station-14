@@ -39,7 +39,8 @@ public abstract partial class SharedChatSystem : EntitySystem
     public const char WhisperPrefix = ',';
     public const char TelepathicPrefix = '='; //Nyano - Summary: Adds the telepathic channel's prefix.
     public const char CollectiveMindPrefix = '+'; // Goobstation - Starlight collective mind port
-    public const char DefaultChannelKey = 'h';
+    public const char DefaultChannelKey = 'р'; // Orion-Edit: :р, как в гайдбуке и на вики
+    private const char DefaultChannelKeyLatin = 'h'; // Orion-Edit: старый :h тоже работает
 
     public const int VoiceRange = 10; // how far voice goes in world units
     public const int WhisperClearRange = 2; // how far whisper goes while still being understandable, in world units
@@ -206,7 +207,7 @@ public abstract partial class SharedChatSystem : EntitySystem
         channelKey = char.ToLower(channelKey);
         output = SanitizeMessageCapital(input[2..].TrimStart());
 
-        if (channelKey == DefaultChannelKey)
+        if (channelKey == DefaultChannelKey || channelKey == DefaultChannelKeyLatin) // Orion-Edit
         {
             var ev = new GetDefaultRadioChannelEvent();
             RaiseLocalEvent(source, ev);
