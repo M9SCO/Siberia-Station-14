@@ -8,6 +8,6 @@
     sprite: Objects/Specific/Service/vending_machine_restock.rsi
     state: base
   product: CrateVendingMachineRestockSiberiaClothingFilled
-  cost: 6550
+  cost: 9200 # было 6550: два пополнения продаются за 9120, тест NoCargoOrderArbitrage
   category: cargoproduct-category-name-service
   group: market
