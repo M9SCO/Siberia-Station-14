@@ -1,0 +1,51 @@
+<!--
+SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+
+<Document>
+  # Портативные генераторы
+
+  Портативные генераторы линейки «П.А.К.М.А.Н.» служат для аварийного или дополнительного питания ключевых помещений, зон и даже целых отделов.
+  Их легко устанавливать и обслуживать, и они могут питать критически важные системы и зоны при отключении электроэнергии.
+
+  <Box>
+    <GuideEntityEmbed Entity="PortableGeneratorJrPacman" Caption="М.И.Н.И.П.А.К.М.А.Н." />
+    <GuideEntityEmbed Entity="PortableGeneratorPacman" Caption="П.А.К.М.А.Н." />
+    <GuideEntityEmbed Entity="PortableGeneratorSuperPacman" Caption="С.У.П.Е.Р.П.А.К.М.А.Н." />
+  </Box>
+
+  # Младший
+
+  <Box>
+    <GuideEntityEmbed Entity="PortableGeneratorJrPacman" Caption="М.И.Н.И.П.А.К.М.А.Н." />
+    <GuideEntityEmbed Entity="WeldingFuelTank" />
+  </Box>
+
+  М.И.Н.И.П.А.К.М.А.Н. можно найти по всей станции в технических туннелях, и он идеально подходит для того, чтобы экипаж сам запускал его при неполадках с питанием.
+  Его мощности — до [color=orange][protodata="PortableGeneratorJrPacman" comp="FuelGenerator" member="MaxTargetPower" format="N0"/] Вт[/color] — хватает на одно-два помещения, что может оказаться бесценным в таких местах, как медотсек или химическая лаборатория медицинского отдела.
+
+  Установить его невероятно просто: прикрутите его гаечным ключом над силовым кабелем [color=green]НВ[/color], залейте немного сварочного топлива и запустите.
+
+  Сварочное топливо — единственное, на чём работает М.И.Н.И.П.А.К.М.А.Н.; его можно найти в топливных резервуарах по всей станции, чаще всего в технических туннелях.
+
+  # Большие
+
+  <Box>
+    <GuideEntityEmbed Entity="PortableGeneratorPacman" Caption="П.А.К.М.А.Н." />
+    <GuideEntityEmbed Entity="SheetPlasma" />
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="PortableGeneratorSuperPacman" Caption="С.У.П.Е.Р.П.А.К.М.А.Н." />
+    <GuideEntityEmbed Entity="SheetUranium" />
+  </Box>
+
+  П.А.К.М.А.Н. и С.У.П.Е.Р.П.А.К.М.А.Н. предназначены для инженерного отдела — на случай крупных отключений и для восполнения нехватки энергии.
+  С их помощью запускают большие [textlink="двигатели" link="SingularityTeslaEngine"], питают отделы и так далее.
+
+  С.У.П.Е.Р.П.А.К.М.А.Н. может похвастаться большей мощностью (до [color=orange][protodata="PortableGeneratorSuperPacman" comp="FuelGenerator" member="MaxTargetPower" format="N0"/] Вт[/color]) и более долгой работой на максимальной мощности, но на пониженной мощности он работает менее эффективно.
+
+  Они подключаются напрямую к [textlink="силовым кабелям" link="VoltageNetworks"] [color=yellow]СВ[/color] или [color=orange]ВВ[/color] и для гибкости умеют переключаться между ними.
+
+  С.У.П.Е.Р.П.А.К.М.А.Н. и П.А.К.М.А.Н. работают на листах урана и листах плазмы соответственно.
+</Document>

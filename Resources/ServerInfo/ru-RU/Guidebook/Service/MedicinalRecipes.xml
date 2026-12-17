@@ -1,0 +1,13 @@
+<!--
+SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+
+<Document>
+
+# Лечебные рецепты
+
+Эти блюда обладают интересными лечебными эффектами, а некоторые и вовсе самые настоящие лекарства.
+
+<GuideMicrowaveGroupEmbed Group="Medicinal"/>
+
+</Document>

@@ -74,3 +74,7 @@ ent-XenoborgLaserGun = лазерная пушка ксеноборга
     .desc = { ent-WeaponAdvancedLaser.desc }
 ent-XenoborgHeavyLaserGun = тяжёлая лазерная пушка ксеноборга
     .desc = { ent-WeaponAdvancedLaser.desc }
+ent-WeaponEnergyMagnum = энергетический магнум
+    .desc = Мощный самозаряжающийся энергетический пистолет, созданный для элитных сотрудников службы безопасности. Имеет три режима огня: высокий урон, пробивание окон и нелетальное обезвреживание.
+ent-WeaponLaserGunXenoborg = лазерный пистолет ксеноборга
+ent-WeaponLaserCannonXenoborg = лазерная пушка ксеноборга

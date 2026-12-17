@@ -1,0 +1,11 @@
+ent-ClothingNeckGangTophatBase = бандитский цилиндр
+    .desc = Стильный цилиндр. Используйте баллончик с краской, чтобы показать цвета своей банды.
+ent-ClothingShoesGangDameDane = бандитские туфли якудзы
+    .desc = В конце концов... цвета вашей банды наконец-то видны.
+    .suffix = Банда
+ent-ClothingOuterGangDameDane = бандитское пальто якудзы
+    .desc = Пятница... в стиле вашей банды.
+    .suffix = Банда
+ent-ClothingUniformGangDameDane = бандитский костюм якудзы
+    .desc = Какой же я дурак... зато в цветах своей банды.
+    .suffix = Банда

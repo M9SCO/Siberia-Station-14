@@ -58,3 +58,6 @@ ent-MindRoleInitialInfected = Роль нулевой пациент
     .desc = { ent-BaseMindRoleAntag.desc }
 ent-MindRoleZombie = Роль зомби
     .desc = { ent-MindRoleGhostRoleTeamAntagonistFlock.desc }
+ent-MindRoleSurvivor = Роль выживший
+ent-MindRoleMothershipCore = Роль ядро материнского корабля
+ent-MindRoleXenoborg = Роль ксеноборг

@@ -117,7 +117,7 @@
         - ReagentId: SpaceCleaner
           Quantity: 100
   - type: Label
-    currentLabel: space cleaner
+    currentLabel: reagent-name-space-cleaner # Orion-Edit: локализация
   - type: Tag
     tags:
       - Spray
@@ -137,7 +137,7 @@
         - ReagentId: SpaceCleaner
           Quantity: 250
   - type: Label
-    currentLabel: space cleaner
+    currentLabel: reagent-name-space-cleaner # Orion-Edit: локализация
 
 - type: entity
   parent: SprayBottle

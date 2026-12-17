@@ -1,2 +1,15 @@
 ent-HitscanEffect = { "" }
     .desc = { "" }
+ent-BasicHitscan = базовый лазерный луч
+ent-RedLightLaser = красный слабый лазерный луч
+ent-RedLaser = красный лазерный луч
+ent-RedMediumLaser = красный усиленный лазерный луч
+ent-RedHeavyLaser = красный высокоэнергетический лазерный луч
+ent-RedLaserPractice = красный тренировочный лазерный луч
+ent-XrayLaser = рентгеновский импульсный луч
+ent-Pulse = синий высокоэнергетический лазерный луч
+ent-RedShuttleLaser = красный лазерный луч шаттлового класса
+ent-DebugLaser = отладочный лазерный луч
+    .suffix = ДЕБАГ
+ent-DebugLaserGib = отладочный гибающий луч
+    .suffix = ДЕБАГ

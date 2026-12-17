@@ -64,7 +64,7 @@
   - type: ItemSlots
     slots:
       vinyl:
-        name: vinyl
+        name: item-slot-name-vinyl # Orion-Edit: локализация
         insertSound: /Audio/_Goobstation/RadioStation/vinyl/vinylEject.ogg
         ejectSound: /Audio/_Goobstation/RadioStation/vinyl/vinylInsert.ogg
         whitelist:

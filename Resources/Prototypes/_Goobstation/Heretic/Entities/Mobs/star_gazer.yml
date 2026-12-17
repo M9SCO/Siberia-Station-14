@@ -108,7 +108,7 @@
   - type: StarGazer
   - type: WarpPoint
     follow: true
-    location: star gazer
+    location: warp-point-star-gazer # Orion-Edit: локализация
   - type: NightVision
     color: white
     activateSound: null

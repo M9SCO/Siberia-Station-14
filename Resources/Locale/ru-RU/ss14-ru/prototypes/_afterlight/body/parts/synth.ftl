@@ -1,0 +1,12 @@
+ent-PartSynth = часть тела синта
+ent-ChestSynth = грудь синта
+ent-GroinSynth = живот синта
+ent-HeadSynth = голова синта
+ent-LeftArmSynth = левая рука синта
+ent-RightArmSynth = правая рука синта
+ent-LeftHandSynth = левая кисть синта
+ent-RightHandSynth = правая кисть синта
+ent-LeftLegSynth = левая нога синта
+ent-RightLegSynth = правая нога синта
+ent-LeftFootSynth = левая стопа синта
+ent-RightFootSynth = правая стопа синта

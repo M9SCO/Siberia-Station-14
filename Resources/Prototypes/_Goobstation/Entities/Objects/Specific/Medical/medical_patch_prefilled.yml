@@ -32,7 +32,7 @@
   suffix: Bicaridine
   components:
   - type: Label
-    currentLabel: Bicaridine 30u
+    currentLabel: label-preset-bicaridine-30u # Orion-Edit: локализация
   - type: SolutionContainerManager
     solutions:
       drink:
@@ -48,7 +48,7 @@
   suffix: Dermaline
   components:
   - type: Label
-    currentLabel: Dermaline 30u
+    currentLabel: label-preset-dermaline-30u # Orion-Edit: локализация
   - type: SolutionContainerManager
     solutions:
       drink:

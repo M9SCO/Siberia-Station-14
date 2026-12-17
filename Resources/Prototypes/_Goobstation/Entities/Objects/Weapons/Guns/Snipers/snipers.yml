@@ -41,7 +41,7 @@
   - type: ItemSlots
     slots:
       gun_chamber:
-        name: Chamber
+        name: item-slot-name-chamber # Orion-Edit: локализация
         startingItem: CartridgeG8Demolishing
         priority: 1
         whitelist:

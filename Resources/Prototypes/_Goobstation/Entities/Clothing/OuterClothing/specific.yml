@@ -58,7 +58,7 @@
       networkSet: true
       nameSet: True
       mobile: True  # Goobstation - mobile cameras fix
-      id: NoPro Camera
+      id: "Камера NOPRO" # Orion-Edit: локализация
     - type: Eye
     - type: WirelessNetworkConnection
       range: 200

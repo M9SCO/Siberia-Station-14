@@ -130,7 +130,9 @@ public abstract class SharedPinpointerSystem : EntitySystem
         if (!component.CanExamine || !args.IsInDetailsRange || component.TargetName == null) // WD EDIT
             return;
 
-        args.PushMarkup(Loc.GetString("examine-pinpointer-linked", ("target", component.TargetName)));
+        // Orion-Edit: локализация - prototypes may set TargetName to a loc key
+        var targetName = Loc.TryGetString(component.TargetName, out var localizedTarget) ? localizedTarget : component.TargetName;
+        args.PushMarkup(Loc.GetString("examine-pinpointer-linked", ("target", targetName)));
     }
 
     /// <summary>

@@ -219,7 +219,7 @@ public sealed class RevolutionaryRuleSystem : GameRuleSystem<RevolutionaryRuleCo
             HasComp<AntagImmuneComponent>(ev.Target)) // Antag immune MEANS antag immune.
         {
             if (ev.User != null)
-                _popup.PopupEntity("The conversion failed!", ev.User.Value, ev.User.Value);
+                _popup.PopupEntity(Loc.GetString("rev-conversion-failed-popup"), ev.User.Value, ev.User.Value); // Orion-Edit: локализация
 
             return;
         }
@@ -228,7 +228,7 @@ public sealed class RevolutionaryRuleSystem : GameRuleSystem<RevolutionaryRuleCo
         if (convEv.Blocked)
         {
             if (ev.User != null)
-                _popup.PopupEntity("The conversion failed!", ev.User.Value, ev.User.Value);
+                _popup.PopupEntity(Loc.GetString("rev-conversion-failed-popup"), ev.User.Value, ev.User.Value); // Orion-Edit: локализация
 
             return;
         }

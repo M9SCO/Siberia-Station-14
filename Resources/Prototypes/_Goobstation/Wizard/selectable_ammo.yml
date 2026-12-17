@@ -2,7 +2,7 @@
 
 - type: selectableAmmo
   id: ProjectileFireball
-  desc: Fireball. Fires exploding fireball.
+  desc: selectable-ammo-projectile-fireball-desc # Orion-Edit
   icon:
     sprite: Objects/Magic/magicactions.rsi
     state: fireball
@@ -16,7 +16,7 @@
 
 - type: selectableAmmo
   id: ProjectileHealingBolt
-  desc: Healing. Heals the living, kills undead.
+  desc: selectable-ammo-projectile-healing-bolt-desc # Orion-Edit
   icon:
     sprite: _Goobstation/Wizard/Objects/Weapons/Staves/healing.rsi
     state: healing
@@ -30,7 +30,7 @@
 
 - type: selectableAmmo
   id: ProjectileSpellCardPurpleSpread
-  desc: Spell Cards. Fires a burst of spell cards.
+  desc: selectable-ammo-projectile-spell-card-purple-spread-desc # Orion-Edit
   icon:
     sprite: _Goobstation/Wizard/Projectiles/spellcard.rsi
     state: purple
@@ -44,7 +44,7 @@
 
 - type: selectableAmmo
   id: ProjectileTeleBolt
-  desc: Teleportation. Teleports the target randomly.
+  desc: selectable-ammo-projectile-tele-bolt-desc # Orion-Edit
   icon:
     sprite: Objects/Magic/magicactions.rsi
     state: blink
@@ -58,7 +58,7 @@
 
 - type: selectableAmmo
   id: ProjectileFieryBolt
-  desc: Fiery. Ignites the target.
+  desc: selectable-ammo-projectile-fiery-bolt-desc # Orion-Edit
   icon:
     sprite: _Goobstation/Wizard/Icons/ammo_selector.rsi
     state: sacredflame
@@ -72,7 +72,7 @@
 
 - type: selectableAmmo
   id: ProjectileSwapBolt
-  desc: Swap. Swap positions with the target. Penetrates walls.
+  desc: selectable-ammo-projectile-swap-bolt-desc # Orion-Edit
   icon:
     sprite: _Goobstation/Wizard/Icons/ammo_selector.rsi
     state: voidblink
@@ -86,7 +86,7 @@
 
 - type: selectableAmmo
   id: ProjectileBeeBolt
-  desc: Bee. Unleashes a swarm of angry bees.
+  desc: selectable-ammo-projectile-bee-bolt-desc # Orion-Edit
   icon:
     sprite: _Goobstation/Objects/Weapons/Grenades/beenades.rsi
     state: icon
@@ -100,7 +100,7 @@
 
 - type: selectableAmmo
   id: ProjectileDeathBolt
-  desc: Death. Kills the living, heals undead.
+  desc: selectable-ammo-projectile-death-bolt-desc # Orion-Edit
   icon:
     sprite: _Goobstation/Wizard/Icons/ammo_selector.rsi
     state: skeleton
@@ -114,7 +114,7 @@
 
 - type: selectableAmmo
   id: ProjectileIceCubeBolt
-  desc: Ice. Freezes the target into an ice cube.
+  desc: selectable-ammo-projectile-ice-cube-bolt-desc # Orion-Edit
   icon:
     sprite: _Goobstation/Wizard/Effects/effects.rsi
     state: ice_cube
@@ -128,7 +128,7 @@
 
 - type: selectableAmmo
   id: ProjectileXRayBolt
-  desc: X-Ray. Pierces through anything.
+  desc: selectable-ammo-projectile-xray-bolt-desc # Orion-Edit
   icon:
     sprite: Objects/Weapons/Guns/Battery/xray.rsi
     state: icon
@@ -142,7 +142,7 @@
 
 - type: selectableAmmo
   id: ProjectileEmpBolt
-  desc: Emp. Disables technology.
+  desc: selectable-ammo-projectile-emp-bolt-desc # Orion-Edit
   icon:
     sprite: _Goobstation/Wizard/Icons/ammo_selector.rsi
     state: emp
@@ -156,7 +156,7 @@
 
 - type: selectableAmmo
   id: ProjectileSmokeBolt
-  desc: Smoke. Releases a cloud of choking smoke.
+  desc: selectable-ammo-projectile-smoke-bolt-desc # Orion-Edit
   icon:
     sprite: _Goobstation/Wizard/Icons/ammo_selector.rsi
     state: smoke
@@ -170,7 +170,7 @@
 
 - type: selectableAmmo
   id: ProjectileBlindingBolt
-  desc: Blinding. Blinds the target temporarily.
+  desc: selectable-ammo-projectile-blinding-bolt-desc # Orion-Edit
   icon:
     sprite: _Goobstation/Wizard/Icons/ammo_selector.rsi
     state: eye
@@ -184,7 +184,7 @@
 
 - type: selectableAmmo
   id: ProjectileVampiricBolt
-  desc: Vampiric. Steals health and blood.
+  desc: selectable-ammo-projectile-vampiric-bolt-desc # Orion-Edit
   icon:
     sprite: _Goobstation/Wizard/Icons/ammo_selector.rsi
     state: blood_siphon
@@ -198,7 +198,7 @@
 
 - type: selectableAmmo
   id: ProjectileMagicMissileLesser
-  desc: Lesser Magic Missile. Stuns in two hits.
+  desc: selectable-ammo-projectile-magic-missile-lesser-desc # Orion-Edit
   icon:
     sprite: _Goobstation/Wizard/Icons/ammo_selector.rsi
     state: magicm

@@ -80,7 +80,7 @@
   - type: ItemSlots
     slots:
       item:
-        name: CaneBlade
+        name: item-slot-name-cane-blade # Orion-Edit: локализация
         insertVerbText: sheath-insert-verb
         ejectVerbText: sheath-eject-verb
         whitelist:

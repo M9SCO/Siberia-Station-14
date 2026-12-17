@@ -179,7 +179,7 @@ public sealed partial class ShadowlingAscensionEggSystem : EntitySystem
             "shadowling-ascension-message",
             ("location", FormattedMessage.RemoveMarkupPermissive(_navMap.GetNearestBeaconString(position))));
 
-        _chatSystem.DispatchStationAnnouncement(eggUid, message, "Central Command", false, null, Color.Red);
+        _chatSystem.DispatchStationAnnouncement(eggUid, message, Loc.GetString("comms-console-announcement-title-centcom"), false, null, Color.Red); // Orion-Edit: локализация
 
         var stationUid = _station.GetStationInMap(Transform(uid).MapID);
         if (stationUid != null)

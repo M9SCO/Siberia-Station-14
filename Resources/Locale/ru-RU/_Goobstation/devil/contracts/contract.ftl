@@ -38,3 +38,36 @@ default-contract-content =
     
     { "[" }italic]Все пункты вступают в силу после подписания этого документа обеими сторонами.{ "[" }/italic]
     { "[" }italic]{ "[" }color=#ac3a0d]Пункты не могут быть нарушены. Никогда.{ "[" }/color]{ "[" }/italic]
+
+# Orion: названия пунктов контракта; по ним сервер распознаёт пункт, написанный в контракте
+devil-clause-name-mortality = Смертность
+devil-clause-name-weakness = Слабость
+devil-clause-name-fearofdeath = Страх смерти
+devil-clause-name-death = Смерть
+devil-clause-name-shadows = Тени
+devil-clause-name-brokeness = Нищета
+devil-clause-name-fearoffire = Страх огня
+devil-clause-name-chance = Случай
+devil-clause-name-fearoflight = Страх света
+devil-clause-name-fearofelectricity = Страх электричества
+devil-clause-name-gluttony = Чревоугодие
+devil-clause-name-fearofdrowning = Страх утонуть
+devil-clause-name-fearofclowns = Страх клоунов
+devil-clause-name-fearofcrushing = Страх быть раздавленным
+devil-clause-name-fearoffreezing = Страх замёрзнуть
+devil-clause-name-greed = Жадность
+devil-clause-name-pain = Боль
+devil-clause-name-innerpeace = Душевный покой
+devil-clause-name-voice = Голос
+devil-clause-name-ahand = Рука
+devil-clause-name-aleg = Нога
+devil-clause-name-soulownership = Право владения душой
+devil-clause-name-strength = Сила
+devil-clause-name-coherence = Связность
+devil-clause-name-awake = Бодрствование
+devil-clause-name-anorgan = Орган
+devil-clause-name-legs = Ноги
+devil-clause-name-sight = Зрение
+devil-clause-name-willtofight = Воля к борьбе
+devil-clause-name-humanity = Человечность
+devil-clause-name-time = Время

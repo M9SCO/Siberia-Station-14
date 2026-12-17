@@ -152,7 +152,7 @@
   - type: ItemSlots
     slots:
       disk_slot:
-        name: Disk
+        name: item-slot-name-disk # Orion-Edit: локализация
         insertSound:
           path: /Audio/Machines/terminal_insert_disc.ogg
         ejectSound:
@@ -1707,7 +1707,7 @@
   - type: ItemSlots
     slots:
       circuit_holder:
-        name: circuit-holder
+        name: item-slot-name-circuit-board # Orion-Edit: локализация
         insertSuccessPopup: silicon-laws-updated
         whitelist:
           requireAll: true

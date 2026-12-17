@@ -1,0 +1,41 @@
+<!--
+SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+
+<Document>
+# Химические вещества
+
+Химикаты — мощный инструмент: при употреблении они вызывают самые разные эффекты. Одни можно найти в растениях, другие — купить через отдел снабжения или синтезировать, смешивая с другими химикатами.
+
+Знать разные виды химикатов и их эффекты важно, чтобы справляться с травмами и опасностями.
+
+## Элементы
+<GuideReagentGroupEmbed Group="Elements"/>
+
+## Медицина
+<GuideReagentGroupEmbed Group="Medicine"/>
+
+## Наркотики
+<GuideReagentGroupEmbed Group="Narcotics"/>
+
+## Пиротехника
+<GuideReagentGroupEmbed Group="Pyrotechnic"/>
+
+## Токсины
+<GuideReagentGroupEmbed Group="Toxins"/>
+
+## Пищевые
+<GuideReagentGroupEmbed Group="Foods"/>
+
+## Ботанические
+<GuideReagentGroupEmbed Group="Botanical"/>
+
+## Биологические
+<GuideReagentGroupEmbed Group="Biological"/>
+
+## Специальное
+<GuideReagentGroupEmbed Group="Special"/>
+
+## Другие
+<GuideReagentGroupEmbed Group="Unknown"/>
+</Document>

@@ -55,7 +55,7 @@ public sealed class AbductorConsoleBui : BoundUserInterface
         if (_window != null) return;
         _window = new AbductorConsoleWindow();
         _window.OnClose += Close;
-        _window.Title = "console";
+        _window.Title = Loc.GetString("abductors-ui-console-title"); // Orion-Edit: локализация
 
         _window.TeleportTabButton.OnPressed += _ => View(ViewType.Teleport);
 

@@ -1,0 +1,15 @@
+<!--
+SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+
+<Document>
+# Напитки
+Важно уметь приготовить напиток, который у вас попросили. Вот какие напитки есть в игре, вместе с их рецептами:
+
+## Алкогольные напитки
+<GuideReagentGroupEmbed Group="AlcoholicDrinks"/>
+
+## Безалкогольные напитки
+<GuideReagentGroupEmbed Group="NonAlcoholicDrinks"/>
+<!-- Goobstation - Split the drinks page into separte 'Alcoholic' and 'Non-alcoholic' categories-->
+</Document>

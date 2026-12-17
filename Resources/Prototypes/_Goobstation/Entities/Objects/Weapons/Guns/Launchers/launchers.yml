@@ -25,7 +25,7 @@
   - type: ItemSlots
     slots:
       gun_chamber:
-        name: Chamber
+        name: item-slot-name-chamber # Orion-Edit: локализация
         priority: 1
         whitelist:
           tags:

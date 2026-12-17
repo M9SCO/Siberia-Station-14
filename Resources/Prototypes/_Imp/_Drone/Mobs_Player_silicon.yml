@@ -224,7 +224,7 @@
     sprite:
       sprite: _Imp/Drone/drone.rsi
       state: shell
-    name: drone
+    name: borg-transponder-name-drone # Orion-Edit: локализация
   - type: MovementAlwaysTouching
   - type: Fixtures
     fixtures:

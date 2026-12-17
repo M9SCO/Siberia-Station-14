@@ -93,7 +93,7 @@
     - type: ItemSlots
       slots:
         item:
-          name: Baton
+          name: item-slot-name-baton # Orion-Edit: локализация
           insertVerbText: sheath-insert-verb
           ejectVerbText: sheath-eject-verb
           insertSound: /Audio/Items/sheath.ogg

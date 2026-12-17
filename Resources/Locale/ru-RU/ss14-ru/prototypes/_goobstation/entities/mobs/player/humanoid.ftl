@@ -95,3 +95,5 @@ ent-RandomHumanoidSpawnerERTMedicalEVANoReq = ОБР медик
 ent-RandomHumanoidSpawnerCBURNUnitNoReq = Агент РХБЗЗ
     .suffix = Роль ОБР, Нет требований
     .desc = { "" }
+ent-MobHydrakinRandom = Урист МакГидра
+    .suffix = Случайная внешность

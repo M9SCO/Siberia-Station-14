@@ -1,0 +1,20 @@
+<!--
+SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+
+<Document>
+  # Клапаны
+  Клапаны — это быстрый способ перекрыть или открыть поток газа через [textlink="сеть труб" link="PipeNetworks"].
+  <Box>
+    <GuideEntityEmbed Entity="GasValve"/>
+    <GuideEntityEmbed Entity="SignalControlledValve"/>
+    <GuideEntityEmbed Entity="PressureControlledValve"/>
+    <GuideEntityEmbed Entity="GasPassiveGate"/>
+    <GuideEntityEmbed Entity="GasPressureRegulator"/>
+  </Box>
+  Ни одному клапану для работы не нужно [textlink="электропитание" link="Power"].
+
+  Клапаны могут казаться простыми, но с их помощью можно строить самые разные сложные системы труб, в том числе:
+  - Сигнальные клапаны, реагирующие на выходы воздушной сигнализации или логических элементов
+  - Пневматические клапаны, регулирующие сброс отработанных газов из камеры сгорания
+</Document>

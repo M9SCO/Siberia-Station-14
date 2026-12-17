@@ -126,10 +126,10 @@
   - type: StaticPrice
     price: 800
   - type: WarpPoint
-    location: Mothership Core
+    location: warp-point-mothership-core # Orion-Edit: локализация
     follow: true
   - type: VoiceOverride
-    nameOverride: MOTHERSHIP CORE
+    nameOverride: "ЯДРО МАТЕРИНСКОГО КОРАБЛЯ" # Orion-Edit: локализация
   - type: TypingIndicator
     proto: xenoborg
   - type: Speech

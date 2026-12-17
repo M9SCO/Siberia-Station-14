@@ -40,3 +40,5 @@ ent-ClothingModsuitCaptain = контроллер скафандра MOD "Маг
 ent-ClothingModsuitCaptainPowerCell = { ent-ClothingModsuitCaptain }
     .suffix = батарея высокой ёмкости
     .desc = { ent-ClothingModsuitCaptain.desc }
+ent-ClothingModsuitBrigMed = контроллер скафандра MOD бригмедика
+    .desc = Крепкий блок управления модульным скафандром, чтобы лечить коммуняк в космосе.

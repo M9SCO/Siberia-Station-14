@@ -29,5 +29,5 @@ public sealed partial class SpillBlood : EntityEffectBase<SpillBlood>
     public FixedPoint2 Amount;
 
     public override string? EntityEffectGuidebookText(IPrototypeManager prototype, IEntitySystemManager entSys)
-        => "Spills target blood.";
+        => Loc.GetString("entity-effect-guidebook-spill-blood"); // Orion-Edit: локализация
 }

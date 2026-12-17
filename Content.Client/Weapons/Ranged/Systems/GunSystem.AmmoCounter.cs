@@ -192,7 +192,7 @@ public sealed partial class GunSystem
                             }),
                             (_noMagazineLabel = new Label
                             {
-                                Text = "No Magazine!",
+                                Text = Loc.GetString("gun-ammo-counter-no-magazine"), // Orion-Edit: локализация
                                 StyleClasses = {StyleClass.ItemStatus}
                             })
                         }

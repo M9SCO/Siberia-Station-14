@@ -89,3 +89,7 @@ slasher-fear-music-unmuted = Ваша тема снова играет.
 
 alerts-slasher-fear-victim-name = Страх
 alerts-slasher-fear-victim-desc = Ужас, терзающий ваш разум, пока мясник охотится на вас. Чем выше он поднимается, тем сильнее он замедляет и ранит вас. Скройтесь из его поля зрения, чтобы он угас.
+slasher-relentless-grab-fail = Вы не можете это схватить.
+slasher-relentless-grab-door-welded = Дверь заварена.
+alerts-slasher-soul-bonus-name = Бонус душ
+alerts-slasher-soul-bonus-desc = Бонусы, полученные за сбор душ. Верхняя строка — дополнительный урон, нижняя — дополнительная защита.

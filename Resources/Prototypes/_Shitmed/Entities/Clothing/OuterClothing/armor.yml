@@ -16,7 +16,7 @@
     state: stealth
     states:
       Stealth: !type:ItemSwitchState
-        verb: Stealth
+        verb: item-switch-verb-stealth # Orion-Edit: локализация
         hidden: true
         sprite:
           sprite: _Shitmed/Clothing/OuterClothing/Armor/abductor.rsi
@@ -53,7 +53,7 @@
           - outerClothing
 
       Combat: !type:ItemSwitchState
-        verb: Combat
+        verb: item-switch-verb-combat # Orion-Edit: локализация
         hidden: true
         sprite:
           sprite: _Shitmed/Clothing/OuterClothing/Armor/abductor.rsi

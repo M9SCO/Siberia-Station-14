@@ -15,3 +15,5 @@ ent-CableApcExtension = НВ кабель
 ent-CableApcExtensionUncuttable = { ent-CableApcExtension }
     .suffix = Невозможно перерезать
     .desc = { ent-CableApcExtension.desc }
+ent-CableDet = детонирующий шнур
+    .desc = Спагетти для тех, кто ненавидит стены.

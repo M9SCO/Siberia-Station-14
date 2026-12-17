@@ -1,2 +1,12 @@
 ent-SpawnMobHierophant = спавнер Иерофанта
     .desc = { ent-MarkerBase.desc }
+ent-SpawnMobMegafaunaHierophant = спавнер Иерофант
+ent-SpawnMobMegafaunaAshDrake = спавнер пепельный дрейк
+ent-SpawnMobMegafaunaBubblegum = спавнер Бабблгам
+ent-SpawnMobMegafaunaChildishOni = спавнер ребячливая они
+ent-SpawnMobMegafaunaColossus = спавнер Колосс
+ent-SpawnMobMegafaunaMegaLegion = спавнер Легион
+ent-SpawnMobMegafaunaSerpentGod = спавнер Змеиный бог
+ent-SpawnMobMegafaunaVileDragon = спавнер Мерзкий
+ent-SpawnMobMegafaunaORT = спавнер Паук Меркурия
+ent-SpawnMobMegafaunaORTXibalba = спавнер Абсолют

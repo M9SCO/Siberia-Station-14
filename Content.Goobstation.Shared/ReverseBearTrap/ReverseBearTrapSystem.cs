@@ -133,7 +133,7 @@ public sealed partial class ReverseBearTrapSystem : EntitySystem
                 {
                     Act = () => AttemptEscape(uid, trap, args.User),
                     DoContactInteraction = true,
-                    Text = "Attempt escape"
+                    Text = Loc.GetString("reverse-bear-trap-verb-attempt-escape") // Orion-Edit: локализация
                 });
             }
             else
@@ -141,7 +141,7 @@ public sealed partial class ReverseBearTrapSystem : EntitySystem
                 args.Verbs.Add(new Verb()
                 {
                     DoContactInteraction = true,
-                    Text = "Remove trap",
+                    Text = Loc.GetString("reverse-bear-trap-verb-remove"), // Orion-Edit: локализация
                     Disabled = !activeItem.HasValue || !_toolSystem.HasQuality(activeItem.Value, "Welding"),
                     Act = () =>
                     {
@@ -169,7 +169,7 @@ public sealed partial class ReverseBearTrapSystem : EntitySystem
                 args.Verbs.Add(new Verb()
                 {
                     DoContactInteraction = true,
-                    Text = "Unlock trap",
+                    Text = Loc.GetString("reverse-bear-trap-verb-unlock"), // Orion-Edit: локализация
                     Act = () =>
                     {
                         var user = args.User;

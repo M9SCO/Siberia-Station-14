@@ -244,7 +244,7 @@
     state: link
     states:
       link: !type:ItemSwitchState
-        verb: link
+        verb: item-switch-verb-link # Orion-Edit: локализация
         sprite:
           sprite: _Shitmed/Objects/Specific/Abductor/multitool.rsi
           state: abductor
@@ -261,7 +261,7 @@
             volume: -5
 
       hijack: !type:ItemSwitchState
-        verb: hijack
+        verb: item-switch-verb-hijack # Orion-Edit: локализация
         sprite:
           sprite: _Shitmed/Objects/Specific/Abductor/multitool.rsi
           state: override-abductor

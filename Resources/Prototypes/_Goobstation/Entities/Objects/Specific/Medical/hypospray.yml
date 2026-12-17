@@ -35,7 +35,7 @@
   - type: ItemSlots
     slots:
       item:
-        name: Cartridge
+        name: item-slot-name-cartridge # Orion-Edit: локализация
         whitelist:
           tags:
           - AutoinjectorCartridge
@@ -106,7 +106,7 @@
   - type: ItemSlots
     slots:
       item:
-        name: Cartridge
+        name: item-slot-name-cartridge # Orion-Edit: локализация
         whitelist:
           tags:
           - AutoinjectorCartridge

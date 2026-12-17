@@ -281,7 +281,7 @@ public sealed class WizardRuleSystem : GameRuleSystem<WizardRuleComponent>
 
     public bool MakeWizard(EntityUid target, WizardRuleComponent rule)
     {
-        var station = (rule.TargetStation is not null) ? Name(rule.TargetStation.Value) : "the station";
+        var station = (rule.TargetStation is not null) ? Name(rule.TargetStation.Value) : Loc.GetString("wizard-briefing-fallback-station"); // Orion-Edit: локализация
 
         _antag.SendBriefing(target, Loc.GetString("wizard-role-greeting", ("station", station)), Color.Cyan, null);
 

@@ -1,0 +1,56 @@
+<!--
+SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+
+<Document>
+
+# Рецепты для микроволновки
+
+Перед вами последнее опубликованное издание сборника рецептов Kitchen de Cuisine Центрального командования НаноТрейзен, предназначенного для шеф-поваров на объектах НаноТрейзен.
+
+## Пиццы
+<GuideMicrowaveGroupEmbed Group="Pizza"/>
+
+## Солёно-пряное
+<GuideMicrowaveGroupEmbed Group="Savory"/>
+
+## Хлеба
+<GuideMicrowaveGroupEmbed Group="Breads"/>
+
+## Завтраки
+<GuideMicrowaveGroupEmbed Group="Breakfast"/>
+
+## Еда для молей
+<GuideMicrowaveGroupEmbed Group="Moth"/>
+
+## Паста и лапша
+<GuideMicrowaveGroupEmbed Group="Pasta"/>
+
+## Десерты и выпечка
+<GuideMicrowaveGroupEmbed Group="Dessert"/>
+
+## Супы и рагу
+<GuideMicrowaveGroupEmbed Group="Soup"/>
+
+## Пироги и тарты
+<GuideMicrowaveGroupEmbed Group="Pie"/>
+
+## Плитки и пряники
+<GuideMicrowaveGroupEmbed Group="BarsAndCookies"/>
+
+## Торты
+<GuideMicrowaveGroupEmbed Group="Cake"/>
+
+## Салаты
+<GuideMicrowaveGroupEmbed Group="Salad"/>
+
+## Лечебные
+<GuideMicrowaveGroupEmbed Group="Medicinal"/>
+
+## Другие
+<GuideMicrowaveGroupEmbed Group="Other"/>
+
+## Секретные
+<GuideMicrowaveGroupEmbed Group="Secret"/>
+
+</Document>

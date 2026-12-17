@@ -1,0 +1,9 @@
+<!--
+SPDX-License-Identifier: MIT
+-->
+
+<Document>
+# Наркотики
+В эту категорию входят реагенты-стимуляторы, галлюциногены и вещества с другими наркотическими эффектами.
+<GuideReagentGroupEmbed Group="Narcotics"/>
+</Document>

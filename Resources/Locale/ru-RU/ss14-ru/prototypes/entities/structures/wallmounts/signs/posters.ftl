@@ -266,3 +266,5 @@ ent-PosterMapWaystation = карта Waystation
     .desc = Карта станции Waystation... подожди, разве это не перевёрнутая Packed??
 ent-PosterMapOrigin = карта Origin
     .desc = Карта станции Origin.
+ent-PosterLegitBotanyFear = Страх перед гидропоникой
+    .desc = Трижды подумай, прежде чем открывать шлюз в гидропонику: там может таиться красная угроза.

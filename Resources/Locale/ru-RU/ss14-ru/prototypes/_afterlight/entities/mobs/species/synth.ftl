@@ -1,0 +1,1 @@
+ent-BaseMobSynth = Урист МакБипер

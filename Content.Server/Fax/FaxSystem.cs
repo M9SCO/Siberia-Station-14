@@ -176,6 +176,10 @@ public sealed class FaxSystem : EntitySystem
 
     private void OnMapInit(EntityUid uid, FaxMachineComponent component, MapInitEvent args)
     {
+        // Orion-Edit: локализация - prototypes may set FaxName to a loc key
+        if (Loc.TryGetString(component.FaxName, out var localizedName))
+            component.FaxName = localizedName;
+
         // Load all faxes on map in cache each other to prevent taking same name by user created fax
         Refresh(uid, component);
     }

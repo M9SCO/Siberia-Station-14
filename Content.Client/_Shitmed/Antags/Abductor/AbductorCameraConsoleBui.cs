@@ -40,7 +40,7 @@ public sealed class AbductorCameraConsoleBui : BoundUserInterface
         if (_window != null) return;
         _window = new AbductorCameraConsoleWindow();
         _window.OnClose += Close;
-        _window.Title = "Intercepted cameras.";
+        _window.Title = Loc.GetString("abductors-ui-camera-console-title"); // Orion-Edit: локализация
 
         _window.StationsButton.OnPressed += _ =>
         {
@@ -112,8 +112,8 @@ public sealed class AbductorCameraConsoleBui : BoundUserInterface
         _window.Title = State is not AbductorCameraConsoleBuiState state
             || _station == null
             || !state.Stations.TryGetValue(_station.Value, out var station)
-            ? "Stations"
-            : $"Station - {station.Name}";
+            ? Loc.GetString("abductors-ui-camera-stations-title") // Orion-Edit: локализация
+            : Loc.GetString("abductors-ui-camera-station-title", ("name", station.Name)); // Orion-Edit: локализация
     }
 
     private enum ViewType

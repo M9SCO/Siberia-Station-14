@@ -72,3 +72,5 @@ ent-ClothingBackpackDuffelSyndicateFilledStarterKit = { ent-ClothingBackpackDuff
 ent-ClothingBackpackDuffelSyndicateDecoyKitFilled = { ent-ClothingBackpackDuffelSyndicate }
     .desc = { ent-ClothingBackpackDuffelSyndicate.desc }
     .suffix = Набор обманок
+ent-ClothingBackpackDuffelSyndicateFilledMedicine = вещмешок Синдиката с медикаментами
+    .desc = Большой вещмешок, содержащий необходимые лекарственные реагенты.

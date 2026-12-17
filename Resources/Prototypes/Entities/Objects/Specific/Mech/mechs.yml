@@ -148,8 +148,8 @@
           Invoice: { state: invoice }
   - type: PaperLabel
     labelSlot:
-      insertVerbText: Attach Label
-      ejectVerbText: Remove Label
+      insertVerbText: comp-paper-label-insert # Orion-Edit: локализация
+      ejectVerbText: comp-paper-label-eject # Orion-Edit: локализация
       whitelist:
         components:
         - Paper

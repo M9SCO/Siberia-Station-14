@@ -1,0 +1,35 @@
+<!--
+SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+
+<Document>
+  # Инженерное дело
+  [color=#f39f27]Инженерное дело[/color] — это сочетание [textlink="строительных" link="Construction"] и [textlink="ремонтных" link="ExpandingRepairingStation"] работ, обслуживания машины смерти, которая заодно вырабатывает [textlink="электроэнергию" link="Power"], и заботы о том, чтобы на станции был [textlink="пригодный для дыхания воздух" link="Atmospherics"].
+
+  ## Персонал
+  Штат [color=#f39f27]инженерного отдела[/color] состоит из технических ассистентов, инженеров и атмосферных техников.
+  Инженерным отделом руководит старший инженер.
+
+  <Box>
+    <GuideEntityEmbed Entity="ToyFigurineEngineer" Caption="Инженер"/>
+    <GuideEntityEmbed Entity="ToyFigurineAtmosTech" Caption="Атмосферный техник"/>
+    <GuideEntityEmbed Entity="ToyFigurineChiefEngineer" Caption="СИ"/>
+  </Box>
+
+  ## Инструменты
+  <Box>
+    <GuideEntityEmbed Entity="Wrench"/>
+    <GuideEntityEmbed Entity="Crowbar"/>
+    <GuideEntityEmbed Entity="Screwdriver"/>
+    <GuideEntityEmbed Entity="Wirecutter"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="Welder"/>
+    <GuideEntityEmbed Entity="Multitool"/>
+    <GuideEntityEmbed Entity="NetworkConfigurator"/>
+  </Box>
+  Ваш основной набор — это несколько разных инструментов.
+  Если вы инженер, у вас на поясе должен быть ремень, в котором лежит по одному инструменту каждого вида; если нет, их, скорее всего, удастся найти в технических туннелях и на складе инструментов — в ящиках для инструментов и торговых автоматах.
+
+  У большинства задач есть подсказки по выполнению, которые видны при осмотре: например, если вы [textlink="строите" link="Construction"] стену, то, осмотрев её повнимательнее, узнаете следующий шаг.
+</Document>

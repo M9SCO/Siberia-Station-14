@@ -1,0 +1,101 @@
+<!--
+SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+
+<Document>
+  # Сингулярность / Тесла
+
+  Сингулярный двигатель или двигатель Теслы способен давать [color=#a4885c]бесконечную энергию[/color] всю смену, что делает его ценным приобретением для станции.
+
+  С той же лёгкостью он может [color=red]уничтожить всю станцию[/color], поэтому требует тщательной подготовки и присмотра, чтобы не допустить [bold]побега[/bold].
+
+  # Подготовка
+  Оба двигателя запускаются в целом одинаково, но у них разные подсистемы и требования.
+
+  ## Сдерживающее поле
+  Сдерживающее поле — это лучевое поле длиной в несколько тайлов, которое отталкивает сингулярность или теслу и не даёт им вырваться.
+
+  Лазеры эмиттеров и сдерживающие поля могут ранить вас и/или отшвырнуть в открытый космос; [color=#a4885c]не прикасайтесь к ним[/color], пока они активны.
+
+  <Box>
+    <GuideEntityEmbed Entity="Emitter"/>
+    <GuideEntityEmbed Entity="ContainmentFieldGenerator"/>
+    <GuideEntityEmbed Entity="ContainmentField"/>
+  </Box>
+
+  Сдерживающие поля возникают между активными генераторами сдерживающего поля, которые питаются от эмиттеров.
+
+  Генератор сдерживающего поля может создать поле, если:
+  - генератор включён,
+  - в пределах 8 тайлов есть другой генератор поля,
+  - и оба генератора стоят на одной прямой по горизонтали или вертикали.
+
+  Это значит, что максимальная длина сдерживающего поля — 7 тайлов.
+
+  Генератор сдерживающего поля включается взаимодействием с ним через [color=yellow][bold][keybind="Use"][/bold][/color].
+  Выключенные генераторы не будут работать, даже если в них бьёт эмиттер. Не забудьте включить генератор поля!
+
+  У генератора сдерживающего поля есть внутренний запас энергии, который пополняется попаданиями эмиттера. Накопив достаточно энергии, генератор создаёт сдерживающее поле.
+
+  Этот запас энергии постепенно убывает сам по себе, и когда он упадёт до нуля, поле с задержкой исчезнет.
+
+  Пока сдерживающее поле активно, генератор нельзя выключить или открепить. Сначала придётся дождаться, пока поле угаснет.
+
+  <Box>
+    <GuideEntityEmbed Entity="ContainmentFieldGenerator" Caption=""/>
+    <GuideEntityEmbed Entity="ContainmentField" Caption="" Rotation="90" Margin="0"/>
+    <GuideEntityEmbed Entity="ContainmentField" Caption="" Rotation="90" Margin="0"/>
+    <GuideEntityEmbed Entity="ContainmentField" Caption="" Rotation="90" Margin="0"/>
+    <GuideEntityEmbed Entity="ContainmentFieldGenerator" Caption=""/>
+  </Box>
+
+  ## Эмиттеры
+  Эмиттеры — это устройства, питающие генераторы сдерживающего поля.
+
+  <Box>
+    <GuideEntityEmbed Entity="Emitter"/>
+  </Box>
+
+  Эмиттеры подключаются к СВ-кабелям и стреляют лазерами, пока включены и получают питание.
+
+  Рекомендуется [color=#a4885c]блокировать эмиттеры[/color] с помощью [color=yellow][bold][keybind="AltActivateItemInWorld"][/bold][/color], чтобы какой-нибудь забравшийся внутрь вредитель не выпустил сингулярность или теслу, просто отключив поле.
+
+  ## Ускоритель частиц
+  Ускоритель частиц (УЧ) — это конструкция из нескольких тайлов, выпускающая ускоренные частицы из своих излучателей.
+
+  <Box>
+    <GuideEntityEmbed Entity="ParticleAcceleratorEndCap" Caption="" Margin="0"/>
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="ParticleAcceleratorControlBox" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="ParticleAcceleratorFuelChamber" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="CableMV" Caption="" Margin="0"/>
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="ParticleAcceleratorPowerBox" Caption="" Margin="0"/>
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="ParticleAcceleratorEmitterStarboard" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="ParticleAcceleratorEmitterFore" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="ParticleAcceleratorEmitterPort" Caption="" Margin="0"/>
+  </Box>
+
+  На некоторых станциях уже есть недостроенный УЧ.
+  Чтобы достроить его, сначала убедитесь, что под силовой установкой УЧ проложен СВ-кабель, закрепите все части, а затем добавьте в каждую НВ-кабель.
+
+  <Box>
+    <GuideEntityEmbed Entity="CableApcStack"/>
+  </Box>
+
+  После этого закрутите панели отвёрткой.
+  [color=#a4885c]Просканируйте части[/color] с консоли управления УЧ, чтобы проверить, готов ли он к работе (без сканирования УЧ работать не будет!).
+  Если консоль показывает, что ускоритель не собран, осмотрите его и выясните, чего не хватает.
+
+  <Box>
+    <GuideEntityEmbed Entity="ParticleAcceleratorControlBox"/>
+  </Box>
+
+</Document>

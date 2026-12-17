@@ -7,3 +7,6 @@ ent-MeleeDebugGibHoly200 = holy blast stick 200dmg
 ent-MeleeDebugGibHoly200000 = holy smite stick
     .desc = BEGONE SINNER
     .suffix = ДЕБАГ
+ent-WeaponContinuousBeamDebug = бах-лазер
+    .desc = УБИТЬ УБИТЬ УБИТЬ
+    .suffix = ДЕБАГ

@@ -37,3 +37,5 @@ ent-ClothingBackpackSatchelHolding = блюспейс сумка
 ent-ClothingBackpackSatchelAdmin = сумка админа
     .desc = Если вы как-то это увидели, то вам показалось.
     .suffix = Адмем
+ent-ClothingBackpackSatchelNinja = сумка клана Паука
+    .desc = Прочная сумка, чтобы прятать добычу.

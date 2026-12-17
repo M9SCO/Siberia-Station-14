@@ -277,7 +277,7 @@ public sealed partial class RoleLoadout : IEquatable<RoleLoadout>
 
         if (!protoManager.HasIndex(Role))
         {
-            reason = FormattedMessage.FromUnformatted("loadouts-prototype-missing");
+            reason = FormattedMessage.FromUnformatted(Loc.GetString("loadouts-prototype-missing")); // Orion-Edit: локализация
             return false;
         }
 

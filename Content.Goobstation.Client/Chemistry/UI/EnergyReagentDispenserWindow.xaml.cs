@@ -173,7 +173,7 @@ namespace Content.Goobstation.Client.Chemistry.UI
                     continue;
 
                 var totalCost = card.PowerCostPerUnit * _selectedAmount;
-                card.SetDisabled(totalCost > _batteryCharge, "Insufficient energy");
+                card.SetDisabled(totalCost > _batteryCharge, Loc.GetString("energy-reagent-dispenser-insufficient-energy")); // Orion-Edit: локализация
             }
         }
 

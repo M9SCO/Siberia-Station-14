@@ -95,7 +95,7 @@
     blacklist:
       tags:
       - GhostOnlyWarp
-    location: The Unknown
+    location: warp-point-the-unknown # Orion-Edit: локализация
   - type: CosmicGod
   - type: CosmicCultExamine
     cultistText: cosmic-examine-text-god

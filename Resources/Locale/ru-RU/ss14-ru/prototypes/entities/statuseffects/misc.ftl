@@ -14,3 +14,5 @@ ent-StatusEffectDrowsiness = сонливость
     .desc = { ent-MobStatusEffectBase.desc }
 ent-StatusEffectSeeingRainbow = галлюцинации
     .desc = { ent-MobStatusEffectBase.desc }
+ent-StatusEffectWoozy = головокружение
+ent-StatusEffectDrunk = опьянение

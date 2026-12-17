@@ -22,7 +22,7 @@
       - Unimplantable
     currentMode: Draw
     implanterSlot:
-      name: Implant
+      name: item-slot-name-implant # Orion-Edit: локализация
       locked: True
       priority: 0
       whitelist:

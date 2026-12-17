@@ -19,3 +19,5 @@ ent-DebugGyroscope = { ent-BaseThruster }
 ent-ThrusterShuttleEvac = { ent-BaseThruster }
     .desc = { ent-BaseThruster.desc }
     .suffix = Эвакуация, Неоткрепляемый
+ent-RustedThruster = ржавый ракетный двигатель
+    .desc = Не подлежащий ремонту ракетный двигатель, развалившийся от износа. Годится только на металлолом.

@@ -34,8 +34,8 @@
 
 - type: listing
   id: UplinkBoxReagentGrenades
-  name: Box of Reagent Grenades
-  description: Contains 2 Glue grenades and 2 Lube Grenades
+  name: uplink-box-reagent-grenades-name # Orion-Edit
+  description: uplink-box-reagent-grenades-desc # Orion-Edit
   productEntity: BoxReagentGrenades
   cost:
     Telecrystal: 30
@@ -676,8 +676,8 @@
 
 - type: listing
   id: UplinkLubeGrenade
-  name: Lube grenade
-  description: Make the floor slippery!
+  name: uplink-lube-grenade-name # Orion-Edit
+  description: uplink-lube-grenade-desc # Orion-Edit
   productEntity: LubeGrenade
   cost:
     Telecrystal: 14
@@ -692,8 +692,8 @@
 
 - type: listing
   id: UplinkGlueGrenade
-  name: Glue grenade
-  description: Make the floor hard to walk in!
+  name: uplink-glue-grenade-name # Orion-Edit
+  description: uplink-glue-grenade-desc # Orion-Edit
   productEntity: GlueGrenade
   cost:
     Telecrystal: 5

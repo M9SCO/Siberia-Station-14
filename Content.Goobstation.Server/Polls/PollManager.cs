@@ -87,21 +87,21 @@ public sealed partial class PollManager : IPostInjectInit
         var poll = await _db.GetPollAsync(pollId);
 
         if (poll == null)
-            return (false, "Poll not found", null);
+            return (false, Loc.GetString("poll-vote-error-not-found"), null); // Orion-Edit: локализация
 
         if (!poll.Active)
-            return (false, "Poll is not active", null);
+            return (false, Loc.GetString("poll-vote-error-not-active"), null); // Orion-Edit: локализация
 
         if (poll.EndTime < DateTime.UtcNow)
-            return (false, "Poll has ended", null);
+            return (false, Loc.GetString("poll-vote-error-ended"), null); // Orion-Edit: локализация
 
         if (!poll.Options.Any(o => o.Id == optionId))
-            return (false, "Invalid option", null);
+            return (false, Loc.GetString("poll-vote-error-invalid-option"), null); // Orion-Edit: локализация
 
         var success = await _db.AddPollVoteAsync(pollId, optionId, userId);
 
         if (!success)
-            return (false, "Failed to cast vote", null);
+            return (false, Loc.GetString("poll-vote-error-failed-cast"), null); // Orion-Edit: локализация
 
         var updatedPoll = await GetPoll(pollId);
         return (true, null, updatedPoll);
@@ -226,7 +226,7 @@ public sealed partial class PollManager : IPostInjectInit
     {
         if (!_playerManager.TryGetSessionByChannel(msg.MsgChannel, out var session) || session.UserId == default)
         {
-            SendVoteResponse(false, "Not logged in", null, msg.MsgChannel);
+            SendVoteResponse(false, Loc.GetString("poll-vote-error-not-logged-in"), null, msg.MsgChannel); // Orion-Edit: локализация
             return;
         }
 
@@ -241,14 +241,14 @@ public sealed partial class PollManager : IPostInjectInit
     {
         if (!_playerManager.TryGetSessionByChannel(msg.MsgChannel, out var session) || session.UserId == default)
         {
-            SendVoteResponse(false, "Not logged in", null, msg.MsgChannel); // is this even possbile really? dunno but might as well check
+            SendVoteResponse(false, Loc.GetString("poll-vote-error-not-logged-in"), null, msg.MsgChannel); // is this even possbile really? dunno but might as well check // Orion-Edit: локализация
             return;
         }
 
         var success = await RemoveVote(msg.PollId, msg.OptionId, session.UserId);
         var updatedPoll = success ? await GetPoll(msg.PollId) : null;
 
-        SendVoteResponse(success, success ? null : "Failed to remove vote", updatedPoll, msg.MsgChannel);
+        SendVoteResponse(success, success ? null : Loc.GetString("poll-vote-error-failed-remove"), updatedPoll, msg.MsgChannel); // Orion-Edit: локализация
 
         if (success && updatedPoll != null)
             BroadcastPollUpdate(updatedPoll);

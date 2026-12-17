@@ -1,0 +1,99 @@
+<!--
+SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+
+<Document>
+  # Сети напряжения
+  В Space Station 14 распределение электроэнергии разделено на три отдельные сети напряжения.
+  Это сеть [color=green]низкого напряжения[/color] (НВ), сеть [color=Yellow]среднего напряжения[/color] (СВ) и сеть [color=orange]высокого напряжения[/color] (ВВ).
+
+  Эти сети питают разные типы оборудования на станции.
+
+  <Box>
+    <GuideEntityEmbed Entity="CableHVStack"/>
+    <GuideEntityEmbed Entity="CableMVStack"/>
+    <GuideEntityEmbed Entity="CableApcStack"/>
+  </Box>
+
+  ## Сеть низкого напряжения
+  Сеть [color=green]низкого напряжения[/color] питает почти все небольшие машины на станции: освещение, компьютеры и прочие мелкие устройства.
+
+  <Box>
+    <GuideEntityEmbed Entity="PoweredSmallLight" Caption=""/>
+    <GuideEntityEmbed Entity="ComputerShuttleCargo" Caption=""/>
+    <GuideEntityEmbed Entity="ComputerComms" Caption=""/>
+    <GuideEntityEmbed Entity="Autolathe" Caption=""/>
+    <GuideEntityEmbed Entity="VendingMachineEngivend" Caption=""/>
+    <GuideEntityEmbed Entity="VendingMachineMedical" Caption=""/>
+    <GuideEntityEmbed Entity="AlwaysPoweredWallLight" Caption=""/>
+  </Box>
+
+  [color=green]Низкое напряжение[/color] подают ЛКП — настенные устройства, преобразующие энергию из сети [color=Yellow]среднего напряжения[/color] в [color=green]низкое напряжение[/color].
+
+  <Box>
+    <GuideEntityEmbed Entity="APCBasic"/>
+  </Box>
+
+  Кабель [color=green]низкого напряжения[/color] необязательно подводить вплотную к каждой машине: он может питать сразу несколько машин, если проходит достаточно близко к ним.
+  Он питает машины в радиусе 2 тайлов, а по прямой в каждом из четырёх направлений — на расстоянии до 3 тайлов.
+
+  ## Сеть среднего напряжения
+  Сеть [color=Yellow]среднего напряжения[/color] питает ЛКП и прочее энергоёмкое оборудование, которое принимает только [color=Yellow]среднее напряжение[/color].
+  Пример — ускоритель частиц: он работает от [color=Yellow]среднего напряжения[/color].
+
+  <Box>
+    <GuideEntityEmbed Entity="ParticleAcceleratorEndCap" Caption="" Margin="0"/>
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="ParticleAcceleratorControlBox" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="ParticleAcceleratorFuelChamber" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="CableMV" Caption="" Margin="0"/>
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="ParticleAcceleratorPowerBox" Caption="" Margin="0"/>
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="ParticleAcceleratorEmitterStarboard" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="ParticleAcceleratorEmitterFore" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="ParticleAcceleratorEmitterPort" Caption="" Margin="0"/>
+  </Box>
+
+  <Box>
+    [color=#999999][italic]Ускоритель частиц[italic][/color]
+  </Box>
+
+  [color=Yellow]Среднее напряжение[/color] подают подстанции — крупные машины, преобразующие энергию из сети [color=Orange]высокого напряжения[/color] в [color=Yellow]среднее напряжение[/color].
+
+  Для тесных помещений, например шаттлов, существуют и настенные варианты подстанций.
+  <Box HorizontalAlignment="Stretch">
+    <Box>
+      <GuideEntityEmbed Entity="SubstationBasic"/>
+    </Box>
+    <Box>
+      <GuideEntityEmbed Entity="SubstationWallBasic"/>
+    </Box>
+  </Box>
+
+  ## Сеть высокого напряжения
+  Сеть [color=Orange]высокого напряжения[/color] служит для передачи больших объёмов энергии по станции. От неё питается большая часть силового оборудования — например, СМЭСы и подстанции.
+
+  Большинство мощных генераторов выдаёт энергию в сеть [color=Orange]высокого напряжения[/color].
+
+  <Box>
+    <GuideEntityEmbed Entity="SMESBasic"/>
+    <GuideEntityEmbed Entity="RadiationCollector"/>
+    <GuideEntityEmbed Entity="TeslaCoil"/>
+    <GuideEntityEmbed Entity="SubstationBasic"/>
+  </Box>
+
+  ## Урон от удара током
+  Если вас ударит током от кабеля под напряжением, вы получите урон. Его величина зависит от напряжения кабеля, который вас ударил.
+
+  Кабели [color=green]низкого напряжения[/color] наносят меньше урона, чем кабели [color=Yellow]среднего напряжения[/color], а те, в свою очередь, меньше, чем кабели [color=Orange]высокого напряжения[/color].
+
+  Кабели [color=Orange]высокого[/color] и [color=Yellow]среднего напряжения[/color] под током бьют больно, поэтому при работе с ними обязательно надевайте изолированные перчатки.
+
+</Document>

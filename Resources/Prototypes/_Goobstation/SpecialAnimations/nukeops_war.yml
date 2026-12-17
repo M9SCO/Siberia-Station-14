@@ -10,7 +10,7 @@
     fadeOutDuration: 1.6
     startPosition: -500,-400
     endPosition: -500,0
-    text: "WAR DECLARATION"
+    text: special-animation-nukeops-war-text # Orion-Edit
     textPosition: -200,150
     textOverrideColor: Red
     textFontPath: "/Fonts/NotoSans/NotoSans-Bold.ttf"

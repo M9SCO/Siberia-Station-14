@@ -97,7 +97,7 @@
         map: [ "base" ]
         color: "#bfe3ff"
   - type: FaxMachine
-    name: "Central Command"
+    name: fax-machine-name-centcomm # Orion-Edit: локализация
     notifyAdmins: true
 
 - type: entity
@@ -125,7 +125,7 @@
   suffix: NukeCodes
   components:
     - type: FaxMachine
-      name: "Captain's Office"
+      name: fax-machine-name-captain # Orion-Edit: локализация
       receiveNukeCodes: true
     - type: StealTarget
       stealGroup: FaxMachineCaptain

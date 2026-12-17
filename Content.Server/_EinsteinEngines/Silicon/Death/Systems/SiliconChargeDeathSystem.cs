@@ -91,7 +91,7 @@ public sealed class SiliconDeathSystem : SharedSiliconDeathSystem
             return;
 
         // todo goobstation ftl this and refactor this fucking mess.
-        _popup.PopupEntity("Without charge, you don't have the strength to stand up",ent.Owner, PopupType.SmallCaution);
+        _popup.PopupEntity(Loc.GetString("silicon-no-charge-cannot-stand-popup"), ent.Owner, PopupType.SmallCaution); // Orion-Edit: локализация
         args.Autostand = false;
         args.Cancelled = true;
     }

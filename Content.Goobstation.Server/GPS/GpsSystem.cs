@@ -70,7 +70,7 @@ public sealed partial class GpsSystem : SharedGpsSystem
             if (!otherGps.Enabled)
                 continue;
 
-            var displayName = string.IsNullOrEmpty(otherGps.GpsName) ? "Unknown GPS" : otherGps.GpsName;
+            var displayName = string.IsNullOrEmpty(otherGps.GpsName) ? Loc.GetString("gps-entry-unknown-name") : otherGps.GpsName; // Orion-Edit: локализация
             entries.Add(new GpsEntry(
                 GetNetEntity(otherUid),
                 displayName,

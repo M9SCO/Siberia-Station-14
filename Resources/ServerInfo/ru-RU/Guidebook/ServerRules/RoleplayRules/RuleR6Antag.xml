@@ -1,0 +1,223 @@
+<!--
+SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+
+<Document>
+  # Ролевое правило 6 — Антагонизм и отыгрыш антагониста..
+
+  Цель антагонистов — создавать истории и делать раунды интересными как для игроков-антагонистов, так и для игроков на стороне экипажа. От антагонистов ожидают хотя бы каких-то усилий по отыгрышу назначенной роли, хотя при достаточной внутриигровой причине от неё можно отступить. Некоторые антагонисты ограничены в том, какими способами и в каких масштабах они могут нести экипажу смерть и разрушения.
+
+  ## Прецеденты
+  - Цели — это рекомендации, и антагонисты вправе игнорировать их, если у них есть более предпочтительная или более интересная идея, как действовать.
+  - Действия антагониста не обязаны быть гнусными или злыми, но должны быть направлены на то, чтобы повлиять на историю и ощутимо сказаться на смене. Откровенно дружелюбная игра за антагониста или открытый переход на сторону экипажа ограничены: у игрока должно быть хорошее внутриигровое обоснование такого решения либо антагонистическая цель, ради которой он так поступает.
+  - Ролевое правило 11 распространяется на действия антагонистов: за крайне однообразные антагонистические действия, повторяемые на протяжении долгого времени, администрация может попросить сбавить обороты или попробовать что-то новое. Если большинство людей на сервере могут сразу угадать, что вы будете делать, став антагонистом, возможно, пора придумать новый план.
+
+  ## Важная информация о типах антагонистов.
+  - Предатели и генокрады могут объединяться, хотя и являются соло-антагонистами, но рискуют сами стать целью или быть преданными ради своей биомассы или ТК.
+  - Еретики не объединяются: они однозначно соло-антагонисты, и у них конфликтующие идеологии. Это противопоставляет их друг другу. Побеждает сильнейший бог.
+  - Бинглов интересует только одно — кормить яму. Вы должны кормить яму.
+  - Хотя абдуктор может украсть что угодно, обычно его интересуют только исследования. Какие-то безделушки приятно собирать, но какой прок от этих обычных предметов?
+  - Антагонист «Вор» должен намеренно убивать только при самообороне, защищая свой тайник или после надлежащей
+  эскалации.
+  # Смерть и разрушения от ограниченных антагонистов
+
+  ## С целями
+  Цели антагониста — основа того, что антагонистам разрешено делать напрямую без ролевого обоснования или с минимальным обоснованием. Действия, предпринятые для прямого выполнения цели, не обязаны быть соразмерными.
+
+  У смертей и разрушений, которые помогают выполнить цели косвенно, должна быть внутриигровая ролевая причина. Если антагониста спросят о цепочке событий с косвенными действиями, он должен суметь чётко объяснить, какие события текущей смены привели его к такому образу действий, не прибегая к гипотетическим рассуждениям.
+
+  Если игрок или отдел напрямую мешает выполнению цели, это уже не гипотетическая ситуация: антагонист может указать на конкретные события смены, оправдывающие его действия.
+
+  ## Без целей
+
+  Желая нести смерть и разрушения, не связанные с целями, ограниченные антагонисты могут вместо этого опираться на крайне смягчённую эскалацию.
+
+  Они могут переходить к летальной эскалации раньше и с меньшим обоснованием, использовать более смертоносные методы и опираться на антагонистические причины для эскалации. Такими причинами могут быть эскалация против тех, кто чрезмерно вежлив или услужлив, равно как и против тех, кто груб или ведёт себя по-хамски, эскалация против групп людей, которые не принимают их в свой круг, или против тех, кто полностью игнорирует попытки общения либо избегает их.
+
+  Они не обязаны лечить своих жертв, но эскалация из-за мелочей не должна приводить к тому, что антагонист предпринимает шаги, чтобы навсегда вывести другого игрока из раунда, если только политика эскалации не разрешает этого в ином случае.
+
+  ## Исключение для массового саботажа
+
+  Существуют антагонистические действия настолько неизбирательные, что они никогда не могут служить оправданием для прямого выполнения цели, и вместе с тем настолько несоразмерные, что никакая IC-причина не позволяет использовать их для косвенного выполнения цели. Из-за этого опасные зоны станции могут оказаться безопаснее, чем задумано: экипаж знает, что обычные антагонисты не могут в полной мере использовать эти места опасным или смертельным образом.
+
+  Чтобы этого избежать, массовый саботаж станции, который с большой вероятностью приведёт к гибели людей, разрешён, пока антагонист не предпринимает прямых и целенаправленных личных действий, чтобы увеличить число жертв сверх того, что вызывает сам саботаж.
+
+  Критерий массового саботажа станции — рассматривать только те стратегии, применение которых ограниченный антагонист никогда не смог бы оправдать выполнением стандартной цели на убийство. Примеры: плазмафлуд, расслоение суперматерии и разгерметизация станции, хотя этот список не исчерпывающий. Пример стратегии, которая не относится к массовому саботажу станции, — использование бомб или другой взрывчатки: оно может служить оправданием для выполнения стандартной цели на убийство и подчиняется соответствующим правилам.
+  
+  # Ограничен ли этот антагонист в том, как он может нести смерть и разрушения?
+  В этой таблице указано, какие антагонисты обязаны соблюдать ограничения на то, как они несут станции смерть и разрушения согласно РП 6, а также все частичные исключения и «серые зоны».
+
+  <Table Columns="2">
+    <ColorBox>
+      <Box>
+        Антагонист
+      </Box>
+    </ColorBox>
+    <ColorBox>
+      <Box>
+        Освобождён от ограничений?
+      </Box>
+    </ColorBox>
+    <ColorBox>
+      <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+        Предатель
+      </Box>
+    </ColorBox>
+    <ColorBox>
+      <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+        Нет.
+      </Box>
+    </ColorBox>
+    <ColorBox>
+      <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+        Генокрад
+      </Box>
+    </ColorBox>
+    <ColorBox>
+      <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+        Нет.
+      </Box>
+    </ColorBox>
+    <ColorBox>
+      <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+        Сбойный ИИ
+      </Box>
+    </ColorBox>
+    <ColorBox>
+      <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+        Да.
+      </Box>
+    </ColorBox>
+    <ColorBox>
+      <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+        Ядерный оперативник
+      </Box>
+    </ColorBox>
+    <ColorBox>
+      <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+        Да.
+      </Box>
+    </ColorBox>
+    <ColorBox>
+      <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+        Маг
+      </Box>
+    </ColorBox>
+    <ColorBox>
+      <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+        Да.
+      </Box>
+    </ColorBox>
+    <ColorBox>
+      <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+        Космический культ/Революционер
+      </Box>
+    </ColorBox>
+    <ColorBox>
+      <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+        В целом нет: приоритет должен отдаваться конвертации, однако в отчаянной ситуации вам разрешено убить столько, сколько потребуется для достижения ваших целей.
+      </Box>
+    </ColorBox>
+    <ColorBox>
+      <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+        Ревенант
+      </Box>
+    </ColorBox>
+    <ColorBox>
+      <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+        Да.
+      </Box>
+    </ColorBox>
+    <ColorBox>
+      <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+        Блоб
+      </Box>
+    </ColorBox>
+    <ColorBox>
+      <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+        Да.
+      </Box>
+    </ColorBox>
+    <ColorBox>
+      <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+        Абдуктор
+      </Box>
+    </ColorBox>
+    <ColorBox>
+      <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+        Нет.
+      </Box>
+    </ColorBox>
+    <ColorBox>
+      <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+        Космический ниндзя
+      </Box>
+    </ColorBox>
+    <ColorBox>
+      <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+        Нет.
+      </Box>
+    </ColorBox>
+    <ColorBox>
+      <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+        Пират
+      </Box>
+    </ColorBox>
+    <ColorBox>
+      <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+        Нет.
+      </Box>
+    </ColorBox>
+    <ColorBox>
+      <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+        Еретик
+      </Box>
+    </ColorBox>
+    <ColorBox>
+      <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+        Да, однако это должно происходить только после вознесения.
+      </Box>
+    </ColorBox>
+    <ColorBox>
+      <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+        Бингл
+      </Box>
+    </ColorBox>
+    <ColorBox>
+      <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+        Да.
+      </Box>
+    </ColorBox>
+    <ColorBox>
+      <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+        Дьявол
+      </Box>
+    </ColorBox>
+    <ColorBox>
+      <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+        Нет.
+      </Box>
+    </ColorBox>
+    <ColorBox>
+      <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+        Парадоксальный клон
+      </Box>
+    </ColorBox>
+    <ColorBox>
+      <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+        Нет.
+      </Box>
+    </ColorBox>
+    <ColorBox>
+      <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+        Вор
+      </Box>
+    </ColorBox>
+    <ColorBox>
+      <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+        Нет.
+      </Box>
+    </ColorBox>
+
+  </Table>
+</Document>

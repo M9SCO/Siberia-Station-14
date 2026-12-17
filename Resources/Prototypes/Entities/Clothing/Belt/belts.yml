@@ -18,7 +18,7 @@
   - type: ItemSlots
     slots:
       item:
-        name: Sabre
+        name: item-slot-name-sabre # Orion-Edit: локализация
         insertVerbText: sheath-insert-verb
         ejectVerbText: sheath-eject-verb
         insertSound: /Audio/Items/sheath.ogg
@@ -131,7 +131,7 @@
   - type: ItemSlots
     slots:
       item:
-        name: Handgun
+        name: item-slot-name-handgun # Orion-Edit: локализация
         whitelist:
           tags:
           - Sidearm
@@ -161,7 +161,7 @@
   - type: ItemSlots # Goob - hold ANY gun instead of just sidearms
     slots:
       item:
-        name: Gun
+        name: item-slot-name-gun # Orion-Edit: локализация
         whitelist:
           components:
           - Gun

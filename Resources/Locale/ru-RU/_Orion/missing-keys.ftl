@@ -1,0 +1,19 @@
+# Orion: ключи, на которые ссылаются прототипы, но которых не было ни в одной локали
+store-currency-display-blob-points = Очки блоба
+guide-entry-rules-c0 = О0
+blob-title = Блоб
+blob-description = На станции укоренился блоб! Уничтожьте его ядро, пока он не поглотил всё вокруг.
+xenomorph-title = Ксеноморфы
+xenomorph-description = Станцию заполоняют ксеноморфы! Уничтожьте улей, пока он не разросся.
+job-description-inspector = Проверяйте станцию от имени Центрального командования и докладывайте, как экипаж справляется с работой.
+job-description-cburn = Сдерживайте биологические угрозы на борту станции в составе карантинного отряда Центрального командования.
+job-description-deathsquad = Исполняйте последние приказы Центрального командования. Не оставляйте свидетелей.
+flavor-complex-unholy-water = как нечто нечестивое
+materials-ashwood = пепельное дерево
+device-frequency-prototype-name-arrivals-shuttle-timer = Таймер шаттла прибытия
+device-frequency-prototype-name-shuttle-timer = Таймер шаттла
+device-frequency-prototype-name-surveillance-camera = Камеры наблюдения
+device-frequency-prototype-name-virology-console = Консоль вирусологии
+entity-category-name-surgeries = Операции
+entity-category-name-surgery-steps = Этапы операций
+entity-category-name-wounds = Раны

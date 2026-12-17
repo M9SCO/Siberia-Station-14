@@ -2,7 +2,7 @@
 # vocal emotes
 - type: emote
   id: Hiss
-  name: Hiss
+  name: chat-emote-name-hiss # Orion-Edit
   category: Vocal
   icon: _Goobstation/Interface/Emotes/hiss.png
   whitelist:
@@ -21,7 +21,7 @@
 
 - type: emote
   id: Meow
-  name: Meow
+  name: chat-emote-name-meow # Orion-Edit
   category: Vocal
   icon: _Goobstation/Interface/Emotes/meow.png
   whitelist:
@@ -45,7 +45,7 @@
 
 - type: emote
   id: Mew
-  name: Mew
+  name: chat-emote-name-mew # Orion-Edit
   category: Vocal
   icon: _Goobstation/Interface/Emotes/mew.png
   whitelist:
@@ -63,7 +63,7 @@
 
 - type: emote
   id: Growl
-  name: Growl
+  name: chat-emote-name-growl # Orion-Edit
   category: Vocal
   icon: _Goobstation/Interface/Emotes/growl.png
   whitelist:
@@ -81,7 +81,7 @@
 
 - type: emote
   id: Purr
-  name: Purr
+  name: chat-emote-name-purr # Orion-Edit
   category: Vocal
   icon: _Goobstation/Interface/Emotes/purr.png
   whitelist:

@@ -19,3 +19,6 @@ ent-Vapor = пар
     .desc = { "" }
 ent-BigVapor = { ent-Vapor }
     .desc = { ent-Vapor.desc }
+ent-MegaSprayBottleSpaceCleaner =
+    .desc = Непенящийся космический очиститель бренда BLAM!, теперь в упаковке побольше — для тех самых огромных луж крови!
+    .suffix = Космический очиститель

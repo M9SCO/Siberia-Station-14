@@ -1,0 +1,15 @@
+ent-ClothingUniformJumpsuitMilitaryColorBlackAlt = чёрный комбинезон
+    .desc = Обычный чёрный комбинезон без знаков различия.
+    .suffix = Военный, Альт
+ent-ClothingUniformJumpsuitMilitarySecurity = комбинезон службы безопасности
+    .desc = Комбинезон из прочного материала, обеспечивающий надёжную защиту.
+    .suffix = Военный
+ent-ClothingUniformJumpsuitMilitarySecuritySeniorOfficer = комбинезон инструктора службы безопасности
+    .desc = Признак мастерства и престижа отдела службы безопасности.
+    .suffix = Военный
+ent-ClothingUniformJumpsuitMilitaryMailCarrier = комбинезон почтальона
+    .desc = Враг всех служебных собак.
+    .suffix = Военный
+ent-ClothingUniformJumpsuitMilitarySeniorResearcher = комбинезон ведущего учёного
+    .desc = Признак мастерства и престижа научного отдела.
+    .suffix = Военный

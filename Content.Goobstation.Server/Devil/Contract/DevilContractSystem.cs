@@ -86,6 +86,32 @@ public sealed partial class DevilContractSystem : EntitySystem
         _clauseRegex = new Regex($@"^\s*(?<target>{targetPattern})\s*:\s*(?<clause>.+?)\s*$",
             RegexOptions.IgnoreCase | RegexOptions.Compiled | RegexOptions.Multiline);
     }
+    // Orion-Start: локализованные названия пунктов контракта (devil-clause-name-<id>)
+    private static string NormalizeClause(string raw)
+    {
+        return raw.Trim().ToLowerInvariant().Replace(" ", "");
+    }
+
+    /// <summary>
+    ///     Превращает написанное в контракте название пункта в ID прототипа.
+    ///     Понимает как сам ID (английское название без пробелов), так и локализованное название.
+    /// </summary>
+    private string ResolveClauseKey(string raw)
+    {
+        var key = NormalizeClause(raw);
+        if (_prototypeManager.HasIndex<DevilClausePrototype>(key))
+            return key;
+
+        foreach (var proto in _prototypeManager.EnumeratePrototypes<DevilClausePrototype>())
+        {
+            if (Loc.TryGetString($"devil-clause-name-{proto.ID}", out var name) && NormalizeClause(name) == key)
+                return proto.ID;
+        }
+
+        return key;
+    }
+    // Orion-End
+
     private void OnGetVerbs(Entity<DevilContractComponent> contract, ref GetVerbsEvent<AlternativeVerb> args)
     {
         if (!args.CanInteract
@@ -303,7 +329,7 @@ public sealed partial class DevilContractSystem : EntitySystem
             if (!match.Success)
                 continue;
 
-            var clauseKey = match.Groups["clause"].Value.Trim().ToLowerInvariant().Replace(" ", "");
+            var clauseKey = ResolveClauseKey(match.Groups["clause"].Value); // Orion-Edit: локализованные названия пунктов
 
             if (!_prototypeManager.TryIndex(clauseKey, out DevilClausePrototype? clauseProto)
                 || !contract.Comp.CurrentClauses.Add(clauseProto))
@@ -331,7 +357,7 @@ public sealed partial class DevilContractSystem : EntitySystem
                 continue;
 
             var targetKey = match.Groups["target"].Value.Trim().ToLowerInvariant().Replace(" ", "");
-            var clauseKey = match.Groups["clause"].Value.Trim().ToLowerInvariant().Replace(" ", "");
+            var clauseKey = ResolveClauseKey(match.Groups["clause"].Value); // Orion-Edit: локализованные названия пунктов
 
             var locId = _targetResolvers.Keys.FirstOrDefault(id => Loc.GetString(id).Equals(targetKey, StringComparison.OrdinalIgnoreCase));
             var resolver = _targetResolvers[locId];

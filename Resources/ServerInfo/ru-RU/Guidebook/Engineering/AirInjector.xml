@@ -1,0 +1,18 @@
+<!--
+SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+
+<Document>
+  #Инжектор
+  Инжектор — это особая вентиляция, которая принудительно нагнетает газы в окружающую его атмосферу.
+  <Box>
+    <GuideEntityEmbed Entity="GasOutletInjector"/>
+  </Box>
+  В основном его используют, чтобы нагнетать газы в помещения с высоким давлением — например, в [textlink="хранилища газов" link="GasMiningAndStorage"] станции или в камеру сгорания.
+
+  Для работы инжектору не нужно [textlink="электропитание" link="Power"].
+
+  Инжектор будет нагнетать газы в окружающую его атмосферу, пока давление в ней не достигнет [color=orange][protodata="GasOutletInjector" comp="GasOutletInjector" member="MaxPressure"/] кПа[/color].
+
+  Скорость работы инжектора пропорциональна количеству газа в нём.
+</Document>

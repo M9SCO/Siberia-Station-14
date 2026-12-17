@@ -2,7 +2,7 @@
 
 - type: species
   id: Gingerbread
-  name: Gingerbread
+  name: species-name-gingerbread # Orion-Edit
   roundStart: false
   prototype: MobGingerbread
   sprites: MobGingerbreadSprites

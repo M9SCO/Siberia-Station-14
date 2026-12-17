@@ -35,7 +35,7 @@
   - type: ArrivalsBlacklist
   - type: WarpPoint
     follow: true
-    location: nuke disk
+    location: warp-point-nuke-disk # Orion-Edit: локализация
     blacklist:
       tags:
       - GhostOnlyWarp

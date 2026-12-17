@@ -1,0 +1,62 @@
+<!--
+SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+
+<Document>
+  # Атмосферные системы
+  В распоряжении атмосферного отдела множество устройств для перемещения газа, управления им и прочих манипуляций.
+  Эти устройства часто работают вместе, чтобы поддерживать безопасную, пригодную для дыхания атмосферу для экипажа или решать общую задачу.
+
+  В этом разделе подробно рассказывается о системах, которыми располагает атмосферный отдел, о том, как они связаны между собой и как ими лучше всего пользоваться.
+
+
+  <Box>
+    <GuideEntityEmbed Entity="GasPipeStraight" Caption=""/>
+    <GuideEntityEmbed Entity="GasPipeHalf" Caption=""/>
+    <GuideEntityEmbed Entity="GasPipeBend" Caption=""/>
+    <GuideEntityEmbed Entity="GasPipeTJunction" Caption=""/>
+    <GuideEntityEmbed Entity="GasPipeFourway" Caption=""/>
+    <GuideEntityEmbed Entity="GasPressurePump" Caption=""/>
+    <GuideEntityEmbed Entity="GasVolumePump" Caption=""/>
+  </Box>
+  <Box>
+    ## Сети труб
+  </Box>
+  <Box>
+    [color=#999999][italic]Соединённые между собой трубы с общей задачей[italic][/color]
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="ComputerAlert" Caption=""/>
+    <GuideEntityEmbed Entity="AirAlarm" Caption=""/>
+  </Box>
+  <Box>
+    ## Мониторинг и управление устройствами
+  </Box>
+  <Box>
+    [color=#999999][italic]Наблюдение за устройствами, управляющими локальной атмосферой, и контроль над ними[italic][/color]
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="Firelock" Caption=""/>
+    <GuideEntityEmbed Entity="FireAlarm" Caption=""/>
+  </Box>
+  <Box>
+    ## Сдержание огня и газов
+  </Box>
+  <Box>
+    [color=#999999][italic]Устройства для сдерживания и предотвращения утечек газа и пожаров[italic][/color]
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="GasMinerOxygenStation" Caption=""/>
+    <GuideEntityEmbed Entity="AirCanister" Caption=""/>
+  </Box>
+  <Box>
+    ## Добыча и хранение газов
+  </Box>
+  <Box>
+    [color=#999999][italic] Устройства, которые добывают для станции новый газ и хранят его про запас[italic][/color]
+  </Box>
+
+</Document>

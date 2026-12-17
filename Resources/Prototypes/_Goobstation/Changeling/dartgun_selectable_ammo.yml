@@ -2,7 +2,7 @@
 
 - type: selectableAmmo
   id: StingBlind
-  desc: Blind sting.
+  desc: selectable-ammo-sting-blind-desc # Orion-Edit
   icon:
     sprite: _Goobstation/Changeling/changeling_abilities.rsi
     state: sting_blind
@@ -11,7 +11,7 @@
 
 - type: selectableAmmo
   id: StingMute
-  desc: Mute sting.
+  desc: selectable-ammo-sting-mute-desc # Orion-Edit
   icon:
     sprite: _Goobstation/Changeling/changeling_abilities.rsi
     state: sting_mute
@@ -20,7 +20,7 @@
 
 - type: selectableAmmo
   id: StingCryo
-  desc: Cryo sting.
+  desc: selectable-ammo-sting-cryo-desc # Orion-Edit
   icon:
     sprite: _Goobstation/Changeling/changeling_abilities.rsi
     state: sting_cryo
@@ -29,7 +29,7 @@
 
 - type: selectableAmmo
   id: StingLethargic
-  desc: Lethargic sting.
+  desc: selectable-ammo-sting-lethargic-desc # Orion-Edit
   icon:
     sprite: _Goobstation/Changeling/changeling_abilities.rsi
     state: sting_lethargic

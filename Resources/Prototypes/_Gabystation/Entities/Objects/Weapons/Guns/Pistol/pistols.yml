@@ -16,7 +16,7 @@
   - type: ItemSlots
     slots:
       gun_magazine:
-        name: Magazine
+        name: item-slot-name-magazine # Orion-Edit: локализация
         startingItem: MagazinePistolGold
         insertSound: /Audio/Weapons/Guns/MagIn/pistol_magin.ogg
         ejectSound: /Audio/Weapons/Guns/MagOut/pistol_magout.ogg
@@ -26,7 +26,7 @@
           - MagazinePistol
         whitelistFailPopup: gun-magazine-whitelist-fail
       gun_chamber:
-        name: Chamber
+        name: item-slot-name-chamber # Orion-Edit: локализация
         startingItem: CartridgePistol
         priority: 1
         whitelist:

@@ -49,7 +49,7 @@ public sealed partial class BorgSystem
             var canDisable = comp.NextDisable == null && !comp.FakeDisabling;
             var data = new CyborgControlData(
                 comp.Sprite,
-                comp.Name,
+                Loc.TryGetString(comp.Name, out var localizedChassis) ? localizedChassis : comp.Name, // Orion-Edit: локализация
                 meta.EntityName,
                 chargeFraction,
                 hpPercent,
@@ -76,7 +76,7 @@ public sealed partial class BorgSystem
             var hasBrain = HasComp<ActorComponent>(uid);
             var data = new CyborgControlData(
                 comp.Sprite,
-                comp.Name,
+                Loc.TryGetString(comp.Name, out var localizedChassis) ? localizedChassis : comp.Name, // Orion-Edit: локализация
                 meta.EntityName,
                 1f,
                 100,

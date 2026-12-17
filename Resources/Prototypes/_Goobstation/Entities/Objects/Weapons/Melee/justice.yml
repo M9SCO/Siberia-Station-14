@@ -72,7 +72,7 @@
     showLabel: true
     states:
       off: !type:ItemSwitchState
-        verb: off
+        verb: item-switch-verb-off # Orion-Edit: локализация
         energyPerUse: 0
         sprite:
           sprite: _Goobstation/Objects/Weapons/Melee/justice.rsi
@@ -92,7 +92,7 @@
           animation: WeaponArcThrust
 
       stun: !type:ItemSwitchState
-        verb: stun
+        verb: item-switch-verb-stun # Orion-Edit: локализация
         energyPerUse: 48
         sprite:
           sprite: _Goobstation/Objects/Weapons/Melee/justice.rsi
@@ -117,7 +117,7 @@
             variation: 0.250
 
       ion: !type:ItemSwitchState
-        verb: ion
+        verb: item-switch-verb-ion # Orion-Edit: локализация
         energyPerUse: 65 # 65 real
         sprite:
           sprite: _Goobstation/Objects/Weapons/Melee/justice.rsi
@@ -140,7 +140,7 @@
             variation: 0.250
 
       lethal: !type:ItemSwitchState
-        verb: lethal
+        verb: item-switch-verb-lethal # Orion-Edit: локализация
         energyPerUse: 80
         sprite:
           sprite: _Goobstation/Objects/Weapons/Melee/justice.rsi
@@ -165,7 +165,7 @@
             variation: 0.250
 
       empowered: !type:ItemSwitchState
-        verb: empowered
+        verb: item-switch-verb-empowered # Orion-Edit: локализация
         energyPerUse: 999
         sprite:
           sprite: _Goobstation/Objects/Weapons/Melee/justice.rsi

@@ -1,0 +1,16 @@
+ent-BasePaintingFrame =
+    .desc = Наденьте на законченную картину, чтобы вставить её в раму.
+ent-PaintingFrameWood = деревянная рама для картины
+ent-PaintingFrameIron = железная рама для картины
+ent-PaintingFrameBamboo = бамбуковая рама для картины
+ent-PaintingFrameBones = костяная рама для картины
+ent-PaintingFrameBronze = бронзовая рама для картины
+ent-PaintingFrameClown = клоунская рама для картины
+ent-PaintingFrameFrog = лягушачья рама для картины
+ent-PaintingFrameSilver = серебряная рама для картины
+ent-PaintingFrameNecropolis = рама для картины из некрополя
+ent-PaintingFrameGold = золотая рама для картины
+ent-PaintingFrameDiamond = алмазная рама для картины
+ent-PaintingFrameRainbow = радужная рама для картины
+ent-PaintingFrameSupermatter = рама для картины из суперматерии
+    .desc = Наденьте на законченную картину, чтобы вставить её в раму. Она тихонько гудит.

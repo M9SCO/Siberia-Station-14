@@ -6,6 +6,8 @@ using Robust.Client.UserInterface;
 using Robust.Client.UserInterface.Controls;
 using Robust.Client.UserInterface.CustomControls;
 using Robust.Shared.ContentPack;
+using Robust.Shared.IoC; // Orion
+using Robust.Shared.Localization; // Orion
 
 namespace Content.Client.Info
 {
@@ -66,7 +68,14 @@ namespace Content.Client.Info
 
         private static Control MakeSection(string title, string path, bool markup, IResourceManager res)
         {
-            return new InfoSection(title, res.ContentFileReadAllText($"/ServerInfo/{path}"), markup);
+            // Orion-Start: локализованные тексты (/ServerInfo/ru-RU/...), с откатом на оригинал
+            var culture = IoCManager.Resolve<ILocalizationManager>().DefaultCulture?.Name;
+            var file = $"/ServerInfo/{path}";
+            if (!string.IsNullOrEmpty(culture) && res.ContentFileExists($"/ServerInfo/{culture}/{path}"))
+                file = $"/ServerInfo/{culture}/{path}";
+
+            return new InfoSection(title, res.ContentFileReadAllText(file), markup);
+            // Orion-End
         }
 
     }

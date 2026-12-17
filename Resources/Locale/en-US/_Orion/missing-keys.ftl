@@ -1,0 +1,19 @@
+# Orion: keys referenced by prototypes but absent from every locale
+store-currency-display-blob-points = Blob points
+guide-entry-rules-c0 = C0
+blob-title = Blob
+blob-description = A blob has taken root on the station! Destroy its core before it consumes everything.
+xenomorph-title = Xenomorphs
+xenomorph-description = Xenomorphs are infesting the station! Exterminate the hive before it grows out of control.
+job-description-inspector = Inspect the station on behalf of Central Command and report on how the crew does its job.
+job-description-cburn = Contain biological threats aboard the station as part of the Central Command quarantine team.
+job-description-deathsquad = Carry out Central Command's final orders. Leave no witnesses.
+flavor-complex-unholy-water = like something unholy
+materials-ashwood = ashwood
+device-frequency-prototype-name-arrivals-shuttle-timer = Arrivals shuttle timer
+device-frequency-prototype-name-shuttle-timer = Shuttle timer
+device-frequency-prototype-name-surveillance-camera = Surveillance cameras
+device-frequency-prototype-name-virology-console = Virology console
+entity-category-name-surgeries = Surgeries
+entity-category-name-surgery-steps = Surgery steps
+entity-category-name-wounds = Wounds

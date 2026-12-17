@@ -1,0 +1,1 @@
+ent-ActionTelepathyGuardian = Телепатия стража

@@ -46,3 +46,36 @@ default-contract-content = This binding contract made this day between:
 
             {"["}italic]All clauses come into effect upon signing of this paper by both parties.{"["}/italic]
             {"["}italic]{"["}color=#ac3a0d]Clauses may not be broken. Ever.{"["}/color]{"["}/italic]
+
+# Orion: названия пунктов контракта; по ним сервер распознаёт пункт, написанный в контракте
+devil-clause-name-mortality = Mortality
+devil-clause-name-weakness = Weakness
+devil-clause-name-fearofdeath = Fear of Death
+devil-clause-name-death = Death
+devil-clause-name-shadows = Shadows
+devil-clause-name-brokeness = Brokeness
+devil-clause-name-fearoffire = Fear of Fire
+devil-clause-name-chance = Chance
+devil-clause-name-fearoflight = Fear of Light
+devil-clause-name-fearofelectricity = Fear of Electricity
+devil-clause-name-gluttony = Gluttony
+devil-clause-name-fearofdrowning = Fear of Drowning
+devil-clause-name-fearofclowns = Fear of Clowns
+devil-clause-name-fearofcrushing = Fear of Crushing
+devil-clause-name-fearoffreezing = Fear of Freezing
+devil-clause-name-greed = Greed
+devil-clause-name-pain = Pain
+devil-clause-name-innerpeace = Inner Peace
+devil-clause-name-voice = Voice
+devil-clause-name-ahand = A hand
+devil-clause-name-aleg = A leg
+devil-clause-name-soulownership = Soul Ownership
+devil-clause-name-strength = Strength
+devil-clause-name-coherence = Coherence
+devil-clause-name-awake = Awake
+devil-clause-name-anorgan = An organ
+devil-clause-name-legs = Legs
+devil-clause-name-sight = Sight
+devil-clause-name-willtofight = Will to fight
+devil-clause-name-humanity = Humanity
+devil-clause-name-time = Time

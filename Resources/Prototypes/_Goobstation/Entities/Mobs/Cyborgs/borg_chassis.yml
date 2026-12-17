@@ -145,7 +145,7 @@
     sprite:
       sprite: _Goobstation/Mobs/Silicon/sec_chassis.rsi
       state: sec
-    name: S.E.C. cyborg
+    name: borg-transponder-name-sec # Orion-Edit: локализация
   - type: SiliconLawProvider
     laws: SECborgLawset
   - type: ActionGrant

@@ -1,0 +1,80 @@
+<!--
+SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+
+<Document>
+  # Двигатель антиматерии (ДАМ)
+  Двигатель антиматерии — вспомогательный генератор для краткосрочного питания станции: он выдаёт солидную мощность, но ограниченное время.
+
+  В основном он помогает инженерам запустить двигатели покрупнее — [textlink="генератор сингулярности" link="SingularityEngine"] или [textlink="генератор Теслы" link="TeslaEngine"], — частично подпитывая [textlink="батареи" link="PowerStorage"] станции, чтобы те проработали дольше.
+
+  ## Сборка
+  <Box>Необходимые детали:</Box>
+  <Box>
+  <GuideEntityEmbed Entity="AmeController"/>
+  <GuideEntityEmbed Entity="AmePartFlatpack"/>
+  <GuideEntityEmbed Entity="AmeJar"/>
+  </Box>
+
+  Контроллер ДАМ — это часть ДАМ, которая выдаёт энергию в сеть станции через [textlink="ВВ-подключение" link="VoltageNetworks"].
+  Поэтому сборку ДАМ стоит начинать с контроллера, установленного поверх [color=orange]ВВ кабеля[/color].
+
+  На большинстве станций есть открытая [color=orange]ВВ проводка[/color] или специально отведённые места, где контроллер ДАМ можно прикрутить гаечным ключом, чтобы он подключился к сети.
+
+  Экранирование ДАМ — это физическая конструкция, из которой состоит двигатель антиматерии. Его получают, превращая упаковки ДАМ в экранирование с помощью мультитула.
+
+  Чтобы собрать ДАМ, для начала разложите упаковки ДАМ квадратом 3x3 или больше, стараясь получить как можно больше «центральных» элементов, окружённых со всех восьми сторон.
+  Чем больше центральных элементов, тем больше ядер будет у вашего ДАМ и тем больше энергии он сможет безопасно выдавать.
+
+  <Box>
+    <GuideEntityEmbed Entity="AmePartFlatpack" Caption=""/>
+    <GuideEntityEmbed Entity="AmePartFlatpack" Caption=""/>
+    <GuideEntityEmbed Entity="AmePartFlatpack" Caption=""/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="AmePartFlatpack" Caption=""/>
+    <GuideEntityEmbed Entity="AmePartFlatpack" Caption=""/>
+    <GuideEntityEmbed Entity="AmePartFlatpack" Caption=""/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="AmePartFlatpack" Caption=""/>
+    <GuideEntityEmbed Entity="AmePartFlatpack" Caption=""/>
+    <GuideEntityEmbed Entity="AmePartFlatpack" Caption=""/>
+  </Box>
+
+  После этого мультитулом превратите каждую упаковку ДАМ в экранирование — должна получиться готовая конфигурация ДАМ.
+
+  <GuideEntityEmbed Entity="AmeController" Caption=""/>
+  <Box>
+    <GuideEntityEmbed Entity="AmeShielding" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="AmeShielding" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="AmeShielding" Caption="" Margin="0"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="AmeShielding" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="AmeShielding" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="AmeShielding" Caption="" Margin="0"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="AmeShielding" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="AmeShielding" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="AmeShielding" Caption="" Margin="0"/>
+  </Box>
+  <Box>
+    [color=#999999][italic]Пример конфигурации с одним ядром[italic][/color]
+  </Box>
+
+  ## Эксплуатация
+  Чтобы запустить ДАМ, вставьте топливный бак в контроллер ДАМ и выставьте безопасную скорость впрыска.
+
+  Безопасная скорость впрыска — это значение, при котором ДАМ может работать без перегрева, выдавая при этом максимум энергии.
+
+  Она всегда вдвое больше числа ядер.
+
+  Например, у ДАМ с одним ядром безопасная скорость впрыска равна 2. С двумя ядрами она будет равна 4, и так далее.
+
+  Если превысить это соотношение, двигатель рано или поздно [color=#ff0000]перегреется[/color] и вскоре после этого [color=#ff0000]взорвётся[/color].
+
+  Контроллер ДАМ [textlink="сообщает" link="InspectingPower"] и о том, сколько энергии он отдаёт в сеть, и о теоретическом максимуме, который он мог бы выдать при соответствующем спросе.
+
+</Document>

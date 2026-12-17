@@ -38,9 +38,9 @@ public sealed class XenomorphQueenDeathSystem : EntitySystem
         // Only send if we have players to send to
             _chat.DispatchFilteredAnnouncement(
                 filter,
-                "A terrible wail echoes through the tunnels as the Xenomorph Queen falls!",
+                Loc.GetString("xenomorph-queen-death-announcement"), // Orion-Edit: локализация
                 uid,
-                "Xenomorph Hivemind",
+                Loc.GetString("xenomorph-queen-death-announcement-sender"), // Orion-Edit: локализация
                 true,
                 new SoundPathSpecifier("/Audio/_RMC14/Xeno/alien_queen_died.ogg"),
                 Color.Red);

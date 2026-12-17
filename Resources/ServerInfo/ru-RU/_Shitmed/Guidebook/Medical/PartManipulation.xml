@@ -1,0 +1,56 @@
+<!--
+SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+
+<Document>
+  # Работа с частями тела
+  Именно так вы будете превращать таяранов в людей — или наоборот, если на вас нашла особая жестокость.
+
+  ## Анатомия
+  Обычно тело состоит из 11 основных частей. А именно:
+
+  <Box>
+<GuideEntityEmbed Entity="HeadHuman" Caption="голова"/>
+</Box>
+<Box>
+<GuideEntityEmbed Entity="RightHandHuman" Caption="правая кисть"/>
+<GuideEntityEmbed Entity="RightArmHuman" Caption="правая рука"/>
+<GuideEntityEmbed Entity="ChestHuman" Caption="торс"/>
+<GuideEntityEmbed Entity="GroinHuman" Caption="пах"/>
+<GuideEntityEmbed Entity="LeftArmHuman" Caption="левая рука"/>
+<GuideEntityEmbed Entity="LeftHandHuman" Caption="левая кисть"/>
+</Box>
+<Box>
+<GuideEntityEmbed Entity="RightFootHuman" Caption="правая стопа"/>
+<GuideEntityEmbed Entity="RightLegHuman" Caption="правая нога"/>
+<GuideEntityEmbed Entity="LeftLegHuman" Caption="левая нога"/>
+<GuideEntityEmbed Entity="LeftFootHuman" Caption="левая стопа"/>
+</Box>
+
+У некоторых рас частей тела может быть больше или меньше — например, хвосты, крылья или дополнительные конечности, — но в общих чертах вы увидите именно это.
+Чтобы отделить конечность, нужно провести на ней операцию «Удаление части тела» — она снимет её, не навредив пациенту.
+
+А если вы хотите вернуть конечность на место, нужно провести операцию «Прикрепление части тела» там, куда вы хотите её прикрепить.
+Кисти крепятся к рукам, стопы — к ногам. А всё остальное крепится к торсу.
+
+
+## Где взять ещё части тела?
+
+Обычно, когда к вам попадает пациент, которому нужна конечность, ему потребуется новая: старая либо отсутствует, либо повреждена так, что уже не восстановить.
+Для этого можно воспользоваться медицинским биофабрикатором и биомассой. Он умеет производить биосинтетические конечности для всех рас.
+
+<Box>
+<GuideEntityEmbed Entity="MedicalBiofabricator" Caption="медицинский биофабрикатор"/>
+<GuideEntityEmbed Entity="MedicalBiofabMachineBoard" Caption="плата биофабрикатора"/>
+<GuideEntityEmbed Entity="MaterialBiomass" Caption="биомасса"/>
+</Box>
+
+По умолчанию у каждого главного врача в шкафчике лежит плата медицинского биофабрикатора.
+
+## Я пришил пациенту конечность, но
+## она не работает?
+
+Пациент получил столько урона, что нервы конечности серьёзно повреждены, и, чтобы она снова заработала, их нужно как следует вылечить.
+Для этого можно попробовать операции по лечению ран или дать пациенту обработать раны наружными средствами.
+
+</Document>

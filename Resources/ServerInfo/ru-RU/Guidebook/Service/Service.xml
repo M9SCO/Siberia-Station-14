@@ -1,0 +1,38 @@
+<!--
+SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+
+<Document>
+# Сервис
+[color=#9fed58]Сервисный отдел[/color] поддерживает на станции чистоту, порядок и душевное равновесие, чтобы все остальные отделы могли лучше делать свою работу, а их сотрудники были довольны. Заодно на него ложится и большая часть бумажной работы на станции.
+
+## Персонал
+В [color=#9fed58]сервисный отдел[/color] входят сервисные работники, шеф-повара, ботаники, бармены, уборщики, священники, клоуны, мимы, музыканты, адвокаты, библиотекари и ассистенты. Руководит сервисным отделом глава персонала.
+
+  <Box>
+    <GuideEntityEmbed Entity="ToyFigurineChef" Caption="Шеф-повар"/>
+    <GuideEntityEmbed Entity="ToyFigurineBotanist" Caption="Ботаник"/>
+    <GuideEntityEmbed Entity="ToyFigurineBartender" Caption="Бармен"/>
+    <GuideEntityEmbed Entity="ToyFigurineJanitor" Caption="Уборщик"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="ToyFigurineChaplain" Caption="Священник"/>
+    <GuideEntityEmbed Entity="ToyFigurineClown" Caption="Клоун"/>
+    <GuideEntityEmbed Entity="ToyFigurineMime" Caption="Мим"/>
+    <GuideEntityEmbed Entity="ToyFigurineMusician" Caption="Музыкант"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="ToyFigurineLawyer" Caption="Адвокат"/>
+    <GuideEntityEmbed Entity="ToyFigurineLibrarian" Caption="Библиотекарь"/>
+    <GuideEntityEmbed Entity="ToyFigurinePassenger" Caption="Ассистент"/>
+    <GuideEntityEmbed Entity="ToyFigurineHeadOfPersonnel" Caption="ГП"/>
+  </Box>
+
+## Совместная работа
+[color=#9fed58]Сервисный отдел[/color], несмотря на всё своё разнообразие, обычно оказывается самым [color=#a4885c]взаимосвязанным[/color] отделом на станции.
+Большинство должностей [color=#9fed58]сервисного отдела[/color] требует [color=#a4885c]сотрудничества[/color] между работниками.
+Шеф-поварам часто нужны ингредиенты, которые эффективно выращивать умеют только ботаники. Бармену могут понадобиться бананы, которые в избытке водятся только у клоунов.
+Адвокат может позвать мима сыграть в шарады, чтобы убедить судью в невиновности своего клиента.
+
+[color=#a4885c]Взаимодействовать[/color] приходится много — как внутри [color=#9fed58]сервисного отдела[/color], так и за его пределами. [color=#9fed58]Сервисный отдел[/color] часто бывает нужен другим отделам, так что будьте начеку.
+</Document>

@@ -73,7 +73,7 @@
     speed: 120
   - type: NavMapBeacon
     color: "#ff0000"
-    text: nuclear fission explosive
+    defaultText: nav-beacon-nuclear-bomb # Orion-Edit: локализация
     enabled: false
   - type: NukeLabel
   - type: Nuke
@@ -116,7 +116,7 @@
     - GhostOnlyWarp
   - type: WarpPoint
     follow: true
-    location: nuclear bomb
+    location: warp-point-nuclear-bomb # Orion-Edit: локализация
     blacklist:
       tags:
       - GhostOnlyWarp

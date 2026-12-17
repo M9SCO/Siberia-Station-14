@@ -105,45 +105,45 @@
   id: CassetteTapeInterview
   components:
   - type: Label
-    currentLabel: Interview with Garry Smosh
+    currentLabel: "Допрос Гарри Смоша" # Orion-Edit: локализация
   - type: TapeCassette
     recordedData:
       - timestamp: 2
-        name: Phil Dervin
-        message: "Its 11:43am, present in the room are Phil Dervin, Detective first class, Officer Belview and Grarry Smosh, Suspect of one count of secure tresspass, four counts of assault, two counts of theft and 85 counts of disturbing the peace."
+        name: "Фил Дервин" # Orion-Edit: локализация
+        message: "Время — 11:43. В комнате присутствуют Фил Дервин, детектив первого класса, офицер Белвью и Гарри Смош, подозреваемый в одном эпизоде проникновения в защищённую зону, четырёх эпизодах нападения, двух эпизодах кражи и 85 эпизодах нарушения общественного порядка." # Orion-Edit: локализация
       - timestamp: 6
-        name: Phil Dervin
-        message: "Mr Smosh, do you understand the charges you have been accused of?"
+        name: "Фил Дервин" # Orion-Edit: локализация
+        message: "Мистер Смош, вам понятны предъявленные вам обвинения?" # Orion-Edit: локализация
       - timestamp: 14
-        name: Grarry Smosh
-        message: "I don't care what you say, i ain't done anything."
+        name: "Гарри Смош" # Orion-Edit: локализация
+        message: "Плевать мне, что вы там говорите, ничего я не делал." # Orion-Edit: локализация
       - timestamp: 18
-        name: Phil Dervin
-        message: "Sir, you were caught redhanded in the Captains bedroom. In the middle of an attempt at stealing his whiskey reserve no less."
+        name: "Фил Дервин" # Orion-Edit: локализация
+        message: "Сэр, вас поймали с поличным в спальне капитана. Причём прямо при попытке украсть его запас виски." # Orion-Edit: локализация
       - timestamp: 23
-        name: Phil Dervin
-        message: "You are lucky he didn't shoot you for that."
+        name: "Фил Дервин" # Orion-Edit: локализация
+        message: "Вам повезло, что он вас за это не пристрелил." # Orion-Edit: локализация
       - timestamp: 28
-        name: Grarry Smosh
-        message: "I didn't see no signs saying i couldn't be there."
+        name: "Гарри Смош" # Orion-Edit: локализация
+        message: "Не видел я там никаких табличек, что мне туда нельзя." # Orion-Edit: локализация
       - timestamp: 34
-        name: Phil Dervin
-        message: "The Captains bedroom? I don't think we need a sign telling people to stay out - it's common sense."
+        name: "Фил Дервин" # Orion-Edit: локализация
+        message: "Спальня капитана? Не думаю, что нужна табличка с просьбой не входить, — это и так очевидно." # Orion-Edit: локализация
       - timestamp: 38
-        name: Phil Dervin
-        message: "Anyway that's besides the point, even if it were not off limits there is still the matter of the restricted items we found on your person and the subsequent attempt at evading arrest."
+        name: "Фил Дервин" # Orion-Edit: локализация
+        message: "В любом случае дело не в этом. Даже если бы вход туда не был запрещён, остаётся вопрос о запрещённых предметах, найденных при вас, и о последующей попытке скрыться от ареста." # Orion-Edit: локализация
       - timestamp: 42
-        name: Grarry Smosh
-        message: "I ain't done nothing."
+        name: "Гарри Смош" # Orion-Edit: локализация
+        message: "Ничего я не делал." # Orion-Edit: локализация
       - timestamp: 46
-        name: Officer Belview
-        message: "You slipped 3 officers, stole a stun baton and beat Ian with it. The HOP was very upset at that last part."
+        name: "Офицер Белвью" # Orion-Edit: локализация
+        message: "Вы уронили трёх офицеров, украли дубинку-шокер и избили ею Иана. Последнее очень расстроило главу персонала." # Orion-Edit: локализация
       - timestamp: 50
-        name: Grarry Smosh
-        message: "Which one of you gave the HOP a disabler?"
+        name: "Гарри Смош" # Orion-Edit: локализация
+        message: "Кто из вас выдал главе персонала дизейблер?" # Orion-Edit: локализация
       - timestamp: 54
-        name: Phil Dervin
-        message: "The Warden did, turned out to be a good idea eh?"
+        name: "Фил Дервин" # Orion-Edit: локализация
+        message: "Смотритель. Неплохая вышла идея, а?" # Orion-Edit: локализация
       - timestamp: 58
-        name: Officer Belview
-        message: "I would say so."
+        name: "Офицер Белвью" # Orion-Edit: локализация
+        message: "Я бы сказал, да." # Orion-Edit: локализация

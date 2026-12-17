@@ -171,7 +171,7 @@
   - type: ItemSlots
     slots:
       item:
-        name: Sabre
+        name: item-slot-name-sabre # Orion-Edit: локализация
         insertVerbText: sheath-insert-verb
         ejectVerbText: sheath-eject-verb
         insertSound: /Audio/Items/sheath.ogg
@@ -220,7 +220,7 @@
   - type: ItemSlots
     slots:
       item:
-        name: Handgun
+        name: item-slot-name-handgun # Orion-Edit: локализация
         whitelist:
           tags:
           - Sidearm
@@ -387,14 +387,14 @@
     showLabel: true
     states:
       buckled: !type:ItemSwitchState
-        verb: buckled
+        verb: item-switch-verb-buckled # Orion-Edit: локализация
         energyPerUse: 0
         sprite:
           sprite: _Goobstation/Clothing/Belt/whippingbelt.rsi
           state: icon
 
       punishment: !type:ItemSwitchState
-        verb: punishment
+        verb: item-switch-verb-punishment # Orion-Edit: локализация
         energyPerUse: 0
         sprite:
           sprite: _Goobstation/Clothing/Belt/whippingbelt.rsi
@@ -420,7 +420,7 @@
           path: /Audio/_Goobstation/Items/card_swipe.ogg
 
       beating: !type:ItemSwitchState
-        verb: beating
+        verb: item-switch-verb-beating # Orion-Edit: локализация
         energyPerUse: 0
         sprite:
           sprite: _Goobstation/Clothing/Belt/whippingbelt.rsi

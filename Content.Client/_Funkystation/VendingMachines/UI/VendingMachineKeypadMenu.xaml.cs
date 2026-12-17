@@ -331,7 +331,7 @@ public sealed partial class VendingMachineKeypadMenu : FancyWindow
         else
         {
             BufferLabel.FontColorOverride = Color.Red;
-            BufferLabel.Text = "[ EMPTY ]";
+            BufferLabel.Text = $"[ {Loc.GetString("vending-machine-keypad-empty")} ]"; // Orion-Edit: локализация
             RedLed.Modulate = _redOnColor;
             audio.PlayPredicted(new SoundPathSpecifier("/Audio/Machines/buzz-two.ogg"), VendingMachineOwner, User, new AudioParams().WithVolume(-4f));
             OnAudioPlayed?.Invoke(VendingMachineKeypadSound.Error, 1f);

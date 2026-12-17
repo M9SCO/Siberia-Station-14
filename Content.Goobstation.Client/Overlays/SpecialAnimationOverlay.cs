@@ -99,10 +99,14 @@ public sealed partial class SpecialAnimationOverlay : Overlay
             _font = (new VectorFont(_cache.GetResource<FontResource>(path), size), path, size);
         }
 
+        // Orion-Edit-Start: animation text may be a loc key
+        var animationText = Loc.TryGetString(_currentAnimation.Text, out var locText) ? locText : _currentAnimation.Text;
+        // Orion-Edit-End
+
         screen.DrawString(
             _font.Value.Font,
             center + _currentAnimation.TextPosition,
-            _currentAnimation.Text,
+            animationText, // Orion-Edit: was _currentAnimation.Text
             _currentAnimation.TextOverrideColor.WithAlpha(opacity));
     }
 

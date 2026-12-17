@@ -1,0 +1,7 @@
+<Document>
+  Ваша поддержка помогает нам держать серверы онлайн, финансировать разработку и продолжать улучшать игру.
+  <Box>
+    <InfoLinkButton Link="Patreon" Text="news-patreon-visit"/>
+    <NewsOpenButton Entry="PatreonSupport" Text="news-patreon-perks"/>
+  </Box>
+</Document>

@@ -64,7 +64,7 @@
     showLabel: true
     states:
       stun: !type:ItemSwitchState
-        verb: stun
+        verb: item-switch-verb-stun # Orion-Edit: локализация
         sprite:
           sprite: _Shitmed/Objects/Weapons/Melee/wonderprod.rsi
           state: stun-icon
@@ -87,7 +87,7 @@
             variation: 0.250
 
       cuffs: !type:ItemSwitchState
-        verb: cuffs
+        verb: item-switch-verb-cuffs # Orion-Edit: локализация
         sprite:
           sprite: _Shitmed/Objects/Weapons/Melee/wonderprod.rsi
           state: cuffs-icon
@@ -104,7 +104,7 @@
           proto: Cablecuffs
 
       sleep: !type:ItemSwitchState
-        verb: sleep
+        verb: item-switch-verb-sleep # Orion-Edit: локализация
         sprite:
           sprite: _Shitmed/Objects/Weapons/Melee/wonderprod.rsi
           state: sleep-icon

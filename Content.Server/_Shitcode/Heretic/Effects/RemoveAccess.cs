@@ -25,5 +25,5 @@ public sealed partial class RemoveAccessSystem : EntityEffectSystem<AccessReader
 public sealed partial class RemoveAccess : EntityEffectBase<RemoveAccess>
 {
     public override string? EntityEffectGuidebookText(IPrototypeManager prototype, IEntitySystemManager entSys)
-        => "Removes all target access.";
+        => Loc.GetString("entity-effect-guidebook-remove-access"); // Orion-Edit: локализация
 }

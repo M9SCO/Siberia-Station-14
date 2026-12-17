@@ -1,9 +1,9 @@
 ent-BaseAutosurgeon = { ent-BaseStructure }
     .desc = Одноразовая автооперация для замены или улучшения ваших частей кибернетическими имплантами. Разорвите эту станцию и сделайте её частью себя.
 ent-BaseAutosurgeonSingle = { ent-BaseAutosurgeon }
-    .desc = A single-use autosurgeon for replacing or upgrading your parts with cybernetic implants. Rip that station apart and make it a part of you.
+    .desc = { ent-BaseAutosurgeon.desc }
 ent-BaseAutosurgeonMultiple = { ent-BaseAutosurgeon }
-    .desc = A single-use autosurgeon for replacing or upgrading your parts with cybernetic implants. Rip that station apart and make it a part of you.
+    .desc = { ent-BaseAutosurgeon.desc }
 ent-BaseAutosurgeonSyndicateSingle = { ent-BaseAutosurgeonSingle }
     .desc = { ent-BaseAutosurgeonSingle.desc }
 ent-BaseAutosurgeonSyndicateMultiple = { ent-BaseAutosurgeonMultiple }
@@ -28,3 +28,4 @@ ent-AutosurgeonJumpstarter = автооперация синдиката (сер
     .desc = { ent-BaseAutosurgeonSyndicateSingle.desc }
 ent-AutosurgeonSandevistan = автооперация синдиката (сандевистан)
     .desc = { ent-BaseAutosurgeonSyndicate.desc }
+ent-AutosurgeonStatvekaSandevistan = автооперация синдиката (сандевистан "Статвека")

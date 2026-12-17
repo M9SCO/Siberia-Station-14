@@ -1,0 +1,1 @@
+ent-BaseMobHydrakin = Урист МакГидра

@@ -23,5 +23,5 @@ public sealed partial class VoidCurse : EntityEffectBase<VoidCurse>
     public int Stacks = 1;
 
     public override string? EntityEffectGuidebookText(IPrototypeManager prototype, IEntitySystemManager entSys)
-        => "Inflicts void curse.";
+        => Loc.GetString("entity-effect-guidebook-void-curse"); // Orion-Edit: локализация
 }

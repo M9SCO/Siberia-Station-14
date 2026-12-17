@@ -7,6 +7,7 @@ using Content.Shared.Guidebook;
 using Pidgin;
 using Robust.Client.UserInterface;
 using Robust.Shared.ContentPack;
+using Robust.Shared.Localization; // Orion
 using Robust.Shared.Prototypes;
 using Robust.Shared.Reflection;
 using Robust.Shared.Sandboxing;
@@ -24,6 +25,7 @@ public sealed partial class DocumentParsingManager
     [Dependency] private readonly IReflectionManager _reflectionManager = default!;
     [Dependency] private readonly IResourceManager _resourceManager = default!;
     [Dependency] private readonly ISandboxHelper _sandboxHelper = default!;
+    [Dependency] private readonly ILocalizationManager _loc = default!; // Orion
 
     private readonly Dictionary<string, Parser<char, Control>> _tagControlParsers = new();
     private Parser<char, Control> _controlParser = default!;
@@ -58,15 +60,35 @@ public sealed partial class DocumentParsingManager
         if (!_prototype.Resolve(entryId, out var entry))
             return false;
 
-        using var file = _resourceManager.ContentFileReadText(entry.Text);
+        using var file = _resourceManager.ContentFileReadText(GetLocalizedPath(entry.Text)); // Orion-Edit: локализованный гайдбук
         return TryAddMarkup(control, file.ReadToEnd());
     }
 
     public bool TryAddMarkup(Control control, GuideEntry entry)
     {
-        using var file = _resourceManager.ContentFileReadText(entry.Text);
+        using var file = _resourceManager.ContentFileReadText(GetLocalizedPath(entry.Text)); // Orion-Edit: локализованный гайдбук
         return TryAddMarkup(control, file.ReadToEnd());
     }
+
+    // Orion-Start: локализованный гайдбук
+    private const string ServerInfoRoot = "/ServerInfo/";
+
+    /// <summary>
+    ///     Returns the translated copy of a guidebook document if one exists for the current culture,
+    ///     e.g. /ServerInfo/Guidebook/Foo.xml -> /ServerInfo/ru-RU/Guidebook/Foo.xml.
+    ///     Falls back to the original path, so untranslated documents keep working.
+    /// </summary>
+    public ResPath GetLocalizedPath(ResPath path)
+    {
+        var culture = _loc.DefaultCulture?.Name;
+        var str = path.ToString();
+        if (string.IsNullOrEmpty(culture) || !str.StartsWith(ServerInfoRoot))
+            return path;
+
+        var localized = new ResPath($"{ServerInfoRoot}{culture}/{str[ServerInfoRoot.Length..]}");
+        return _resourceManager.ContentFileExists(localized) ? localized : path;
+    }
+    // Orion-End
 
     public bool TryAddMarkup(Control control, string text)
     {

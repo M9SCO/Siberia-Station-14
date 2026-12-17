@@ -122,7 +122,7 @@ public sealed partial class GuidebookWindow : FancyWindow, ILinkClickHandler, IA
         EntryContainer.Visible = true;
         SearchBar.Text = "";
         EntryContainer.RemoveAllChildren();
-        using var file = _resourceManager.ContentFileReadText(entry.Text);
+        using var file = _resourceManager.ContentFileReadText(_parsingMan.GetLocalizedPath(entry.Text)); // Orion-Edit: локализованный гайдбук
 
         SearchContainer.Visible = entry.FilterEnabled;
 

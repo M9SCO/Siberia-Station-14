@@ -1,0 +1,13 @@
+ent-BaseORTAnimation = ???
+    .desc = Воздух вокруг него дрожит.
+ent-MegafaunaORTDormant = Неизвестная сущность
+    .desc = Похоже, она в спячке. Может, стукнуть её разок?
+    .suffix = НЕ МАППИТЬ
+ent-ORTCombatAnimation =
+    .desc = О нет...
+ent-ORTUFODeathAnimation =
+    .desc = Неужели всё наконец закончилось?
+ent-ORTStarCell = Звёздная клетка
+    .desc = Пространственно-временной континуум проанализирован. Проявляется инвазивная сущность колонии Звёздных клеток.
+ent-ORTXibalbaWarpIn = ???
+    .desc = Это всё ещё не конец?

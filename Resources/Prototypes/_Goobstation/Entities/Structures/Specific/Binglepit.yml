@@ -20,7 +20,7 @@
   - type: Physics
     bodyType: Static
   - type: WarpPoint
-    location: bingle pit
+    location: warp-point-bingle-pit # Orion-Edit: локализация
   - type: Fixtures
     fixtures:
       fix1:

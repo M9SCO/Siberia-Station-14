@@ -72,7 +72,7 @@
   - type: ItemSlots
     slots:
       money:
-        name: spesos
+        name: item-slot-name-spesos # Orion-Edit: локализация
         whitelist:
           components:
           - Cash
@@ -250,7 +250,7 @@
   - type: ItemSlots
     slots:
       money:
-        name: spesos
+        name: item-slot-name-spesos # Orion-Edit: локализация
         whitelist:
           components:
           - Cash

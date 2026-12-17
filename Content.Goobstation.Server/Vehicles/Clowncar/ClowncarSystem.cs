@@ -81,13 +81,13 @@ public sealed partial class ClowncarSystem : SharedClowncarSystem
         if (vehicle.Driver == null)
         {
             AlternativeVerb verb = new();
-            verb.Text = "Enter Driver seat";
+            verb.Text = Loc.GetString("clowncar-verb-enter-driver-seat"); // Orion-Edit: локализация
             verb.Act = () => EnterDriverSeatVerb(uid, verbs.User, component);
             verbs.Verbs.Add(verb);
         }
 
         AlternativeVerb verb2 = new();
-        verb2.Text = "Open Trunk";
+        verb2.Text = Loc.GetString("clowncar-verb-open-trunk"); // Orion-Edit: локализация
         verb2.Act = () => OpenTrunkVerb(uid, verbs.User, component);
         verbs.Verbs.Add(verb2);
     }
@@ -160,7 +160,7 @@ public sealed partial class ClowncarSystem : SharedClowncarSystem
             return;
 
         if (args.IsInDetailsRange)
-            args.PushMarkup("Contains: " + container.Count + " Happy Passengers");
+            args.PushMarkup(Loc.GetString("clowncar-examine-passengers", ("count", container.Count))); // Orion-Edit: локализация
     }
 
     private void OnQuietInTheBack(EntityUid uid, ClowncarComponent component, QuietBackThereActionEvent args)

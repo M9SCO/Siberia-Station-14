@@ -371,7 +371,7 @@
     networkSet: true
     nameSet: True
     mobile: True # Goobstation - mobile cameras fix, borg camera not really relevant since monitor doesn't see it anyways but eh
-    id: Xenoborg
+    id: "Ксеноборг" # Orion-Edit: локализация
     useEntityNameAsCameraId: true
   - type: ExplosionEffect # Goob
   - type: Explosive

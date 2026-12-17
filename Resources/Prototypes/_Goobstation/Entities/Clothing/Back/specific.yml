@@ -122,12 +122,12 @@
   - type: ItemSlots
     slots:
       gun_magazine:
-        name: Magazine
+        name: item-slot-name-magazine # Orion-Edit: локализация
         whitelist:
           tags:
           - MilitaryPowerCellLMG
       item:
-        name: LMG
+        name: item-slot-name-lmg # Orion-Edit: локализация
         priority: 2
         startingItem: WeaponLaserLMG
         whitelist:
@@ -190,7 +190,7 @@
   - type: ItemSlots
     slots:
       nozzle_slot:
-        name: FirefighterNozzle
+        name: item-slot-name-firefighter-nozzle # Orion-Edit: локализация
         startingItem: FirefighterNozzle
         whitelist:
           tags:

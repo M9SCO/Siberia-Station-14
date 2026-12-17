@@ -1,0 +1,14 @@
+<!--
+SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+
+<Document>
+# СРП отдела снабжения
+Это список СРП, которым должен следовать персонал отдела снабжения. Как уже говорилось, это [bold]не контрольные списки[/bold]: относитесь к ним как к руководящим принципам.
+
+Статьи в этом отделе есть для следующих должностей; главой отдела является [color=#1b67a5][bold]квартирмейстер[/bold][/color]:
+- [textlink="Квартирмейстер" link="QuartermasterSOP"]
+- [textlink="Грузчик" link="CargoTechSOP"]
+- [textlink="Утилизатор" link="SalvageSpecialistSOP"]
+
+</Document>

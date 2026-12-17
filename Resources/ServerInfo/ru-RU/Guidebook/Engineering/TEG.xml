@@ -1,0 +1,238 @@
+<!--
+SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+
+<Document>
+  # Термоэлектрический генератор (ТЭГ)
+
+  ТЭГ вырабатывает энергию за счёт теплообмена между горячим и холодным газами.
+  На станции горячий газ обычно получают, сжигая плазму, а массив [textlink="теплообменных" link="Radiators"] труб в космосе излучает тепло, охлаждая циркулирующий газ.
+
+  ТЭГ сильно зависит от [textlink="атмосферных" link="Atmospherics"] [textlink="труб." link="Pipes"]
+  По-настоящему особенные в нём только сам генератор и циркуляторы; всё остальное — обычное атмосферное оборудование.
+  Учтите: точная компоновка на разных станциях может сильно отличаться, но основные компоненты и порядок настройки обычно одни и те же.
+
+  ## Генератор
+
+  Сам генератор — это машина из 3 основных частей: центрального генератора и двух циркуляционных насосов («циркуляторов»), расположенных так:
+
+  <Box>
+    <GuideEntityEmbed Entity="TegCirculator" Rotation="180" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="TegCenter" Rotation="90" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="TegCirculator" Caption="" Margin="0"/>
+  </Box>
+
+  Циркуляторы принимают горячий или холодный газ и пропускают его через машину для теплообмена.
+  Затем газ выходит с другой стороны циркулятора. Собственно энергию вырабатывает генератор и выдаёт её по [color=orange]ВВ-кабелю[/color].
+
+  Учтите, что циркуляторы [color=#a4885c]имеют направление[/color]: они пропускают газ только в одну сторону.
+  Узнать это направление в игре можно, осмотрев сам циркулятор.
+  Между входом и выходом нужна разница давлений, поэтому обычно предусмотрены насосы — их нужно включить.
+
+  Неважно, какая сторона будет горячей, а какая холодной: нужна лишь разница температур между ними.
+  Газы в двух «контурах» никогда не смешиваются: [color=#a4885c]между ними передаётся только энергия[/color].
+  Горячая сторона остывает, холодная — нагревается.
+
+  ## Трубы
+
+  Здесь важны 2 основные [textlink="сети труб" link="PipeNetworks"]: [color=red]горячий контур[/color] (где газ сжигается ради тепла) и [color=cyan]холодный контур[/color] (где циркулирующий нагретый отработанный газ либо сбрасывается в космос, либо снова охлаждается).
+  Следите, чтобы [color=#a4885c][bold]обе [textlink="сети труб" link="PipeNetworks"] НЕ смешивались[/bold][/color]: между ними через ТЭГ должно передаваться только тепло.
+
+  # Горячий контур
+
+  Как наверняка сказал однажды какой-нибудь мудрец, лучший способ что-то нагреть — это поджечь.
+  Что ж, в некоторых обстоятельствах это не слишком мудро, но, к счастью, в вашем инженерном отделе есть всё, чтобы сделать это с умом.
+
+  Как уже говорилось, нагревать (или охлаждать) газы можно по множеству разных схем; в этой части руководства описаны распространённые варианты горячего контура, в которых используется [color=red]камера сгорания[/color].
+
+  Замечание: плазма горит сравнительно «прохладно», если сравнивать, например, с горением трития.
+  Имеет смысл наладить получение трития и сжигать его с кислородом, чтобы получить поистине адские температуры для выработки энергии.
+
+  ## Камера сгорания
+
+  Камера сгорания — предпочтительный способ нагрева газов; её часто используют и для других целей (см. производство трития).
+
+  На большинстве станций (если не на всех) камера сгорания отделена от основного блока атмосферного отдела полосой космоса шириной в 1 тайл, чтобы в случае пробоины раскалённый газ не хлынул в атмосферный отдел. Камера состоит из 3 важных частей:
+  - [textlink="Инжектор" link="AirInjector"]/[textlink="пассивная вентиляция" link="PassiveVent"]
+  - Выпуск в космос
+  - Массив [textlink="скрубберов" link="AirScrubber"]
+
+  Вот один слой примерной схемы:
+  <Box>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="BlastDoorOpen" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="ReinforcedPlasmaWindow" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="GasVentScrubber" Rotation="90" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="GasPipeTJunction" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="GasVentScrubber" Rotation="-90" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="ReinforcedPlasmaWindow" Rotation="0" Caption="" Margin="0"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="ReinforcedPlasmaWindow" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="GasPassiveVent" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="GasPipeTJunction" Rotation="90" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="GasVentScrubber" Rotation="-90" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="ReinforcedPlasmaWindow" Rotation="0" Caption="" Margin="0"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="ReinforcedPlasmaWindow" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="ReinforcedPlasmaWindow" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="ReinforcedPlasmaWindow" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+  </Box>
+
+  [textlink="Инжектор" link="AirInjector"] (или [textlink="пассивная вентиляция" link="PassiveVent"]) нагнетает газ в камеру сгорания (или позволяет ему туда поступать).
+  В обоих случаях перед ними стоит поставить насос, чтобы поддерживать высокое давление.
+
+  Между [textlink="пассивной вентиляцией" link="PassiveVent"] и [textlink="инжектором" link="AirInjector"] есть существенная разница: [textlink="инжектор" link="AirInjector"] способен нагнетать газ лишь до давления [color=#a4885c]9 МПа[/color], а при хорошем горении оно достигается очень легко.
+  В идеале замените [textlink="инжектор" link="AirInjector"] на [textlink="пассивную вентиляцию" link="PassiveVent"], подключённую к объёмному насосу.
+
+  Выпуск в космос (гермозатвор, ведущий в космос, на одной из сторон камеры сгорания) позволяет выбрасывать и уничтожать отработанные газы.
+  Время от времени открывайте его, чтобы держать давление под контролем или сбросить в космос излишки подаваемого газа.
+  Для периодического сброса газа в космос вам может пригодиться и пневматический клапан.
+
+  Массив [textlink="скрубберов" link="AirScrubber"] отфильтровывает все сгоревшие газы и отправляет их через ТЭГ.
+  Учтите: оставлять [textlink="скрубберы" link="AirScrubber"] на настройках по умолчанию — плохая идея, ведь вместе с остальным будет отфильтрована и ценная плазма.
+
+  Вместо этого конфигуратором сетей подключите все [textlink="скрубберы" link="AirScrubber"] к ближайшей воздушной сигнализации и в её настройках [textlink="скрубберов" link="AirScrubber"] включите фильтрацию всего, кроме кислорода и плазмы, а также откачку воздуха.
+  Так вы соберёте и отправите в ТЭГ максимум доступного тепла.
+
+  Учтите, что это лишь один из множества способов устроить горячий контур; [color=#a4885c]смело комбинируйте схемы по своему усмотрению![/color]
+  [textlink="Объёмные насосы" link="Pumps"] вместо [textlink="газовых насосов" link="Pumps"], контуры из [textlink="радиаторов" link="Radiators"] для сбора тепла или даже пирокластическая аномалия в качестве источника этого тепла!
+  Предел — только звёзды!
+
+  # Холодный контур
+
+  Как и горячий, холодный контур нужно настроить, чтобы ТЭГ заработал.
+  Однако холодный контур обычно устроен куда проще горячего; по сути, ему достаточно быть лишь «относительно» холоднее — комнатная температура ведь формально ниже, чем на поверхности солнца, верно?
+
+  Для холодного контура обычно используют 3 основных способа: [color=#a4885c]водяное охлаждение[/color] (см. видео Liltenhead о ТЭГе), [color=cyan]массив охлаждения[/color] и [color=#a4885c]контур с охладителем[/color].
+
+  ## Водяное охлаждение
+
+  Способ столь же бесхитростный, как сжигание газа прямо в трубах: берём какой-нибудь бесполезный газ (в данном случае водяной пар), пропускаем через ТЭГ и сбрасываем в космос. Это дёшево и просто, но расплачиваться приходится эффективностью и безвозвратной потерей газа.
+
+  Собрать такую схему настолько просто, что справился бы даже Гамлет. Возьмите источник газа (здесь — водяного пара), пропустите газ через холодную сторону ТЭГа, а затем выпустите в космос.
+
+  <Box>
+    <GuideEntityEmbed Entity="GasPressurePump" Rotation="90" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeStraight" Rotation="90" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="TegCirculator" Rotation="90" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeStraight" Rotation="90" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="GasPassiveVent" Rotation="270" Caption="" Margin="-1"/>
+  </Box>
+
+  ## Массив охлаждения
+
+  Это стандартный вариант холодного контура, который встречается на множестве станций.
+  Он умеренно сложен и не теряет никаких ресурсов, поэтому именно он [color=#a4885c]должен[/color] быть основным способом охлаждения ТЭГа.
+  Однако сейчас на большинстве станций радиаторы почему-то подключены неправильно (или предполагается неверная разводка труб), что сильно снижает эффективность.
+
+  Чтобы радиаторы работали как следует, их нужно подключать [color=#a4885c]параллельно[/color], а не последовательно (как на большинстве станций).
+  После радиаторов ставится газовый насос на максимальном давлении, а перед ними — объёмный насос.
+  Скорость потока объёмного насоса задаётся по формуле:
+  <Box>
+    [color=cyan]( 200 / количество радиаторов )[/color] л/с.
+  </Box>
+
+  Проще говоря, массив охлаждения состоит из 3 основных частей: входного соединительного порта, пары насосов и массива радиаторов в космосе.
+  Собрать его можно так:
+
+  <Box>
+    <GuideEntityEmbed Entity="GasPipeBend" Rotation="90" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeTJunction" Rotation="0" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeTJunction" Rotation="0" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeTJunction" Rotation="0" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeTJunction" Rotation="0" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeBend" Rotation="0" Caption="" Margin="-1"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="HeatExchanger" Rotation="0" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="HeatExchanger" Rotation="0" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="HeatExchanger" Rotation="0" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="HeatExchanger" Rotation="0" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="HeatExchanger" Rotation="0" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeStraight" Rotation="0" Caption="" Margin="-1"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="GasPipeTJunction" Rotation="90" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeTJunction" Rotation="180" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeTJunction" Rotation="180" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeTJunction" Rotation="180" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeBend" Rotation="270" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeStraight" Rotation="0" Caption="" Margin="-1"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="ReinforcedWindow" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="ReinforcedWindow" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="ReinforcedWindow" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="ReinforcedWindow" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="GasPipeBend" Rotation="180" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPressurePump" Rotation="90" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="TegCirculator" Rotation="90" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeTJunction" Rotation="0" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasVolumePump" Rotation="90" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeBend" Rotation="270" Caption="" Margin="-1"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="TegCenter" Rotation="0" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPort" Rotation="180" Caption="" Margin="-1"/>
+  </Box>
+
+  - Соединительный порт: через него закачивают газ с высокой теплоёмкостью; чаще всего берут плазму или фрезон, так как у обоих очень высокая удельная теплоёмкость (хотя подойдёт почти любой газ). (Да, плазма =/= горячо. Её можно охладить, и она служит отличным теплоносителем.)
+  - Входной и выходной насосы: нужны, чтобы газ продолжал течь и через циркулятор, и через массив радиаторов. Газ остывает и нагревается (и проходит через радиаторы), поэтому, чтобы он не останавливался, его нужно подталкивать давлением.
+  - Радиаторы: по сути, просто куча радиаторов в космосе. Сказать тут особо нечего, кроме того, что они охлаждают газ внутри себя. Убедитесь, что радиаторы [color=#a4885c]стоят на решётке, а не на покрытии[/color]! Иначе эффективность теплообмена сильно упадёт, ведь снизу радиаторы не будут напрямую открыты космосу.
+
+  ## Контур с охладителем
+
+  Чаще всего именно этот способ вы увидите в эффективных схемах ТЭГа.
+  По сути, это тот же массив охлаждения, только вместо радиаторов стоит охладитель.
+  Хотя охладитель и потребляет энергию, это лишь малая доля того, что способен выработать ТЭГ, и пока что он лучше стандартного массива охлаждения — так что выбирать не приходится.
+
+  Выполните те же шаги, что и для массива охлаждения, но вместо радиаторов поставьте охладитель. Вот так:
+  <Box>
+    <GuideEntityEmbed Entity="GasPort" Rotation="90" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeBend" Rotation="0" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasThermoMachineFreezerEnabled" Caption="" Rotation="0" Margin="0"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="GasPipeBend" Rotation="90" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasVolumePump" Rotation="270" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeTJunction" Rotation="180" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeTJunction" Rotation="180" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeBend" Rotation="0" Caption="" Margin="-1"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="GasPipeBend" Rotation="180" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeStraight" Rotation="90" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="TegCirculator" Rotation="90" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeStraight" Rotation="90" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeBend" Rotation="270" Caption="" Margin="-1"/>
+  </Box>
+
+  И снова: для максимальной эффективности используйте в контуре плазму или фрезон (хотя подойдёт почти любой газ).
+
+  ## В погоне за эффективностью
+  Помните: атмосферное дело — это наука, а значит, оно постоянно развивается.
+  Описанные выше схемы — лишь верхушка айсберга; способов настроить ТЭГ и улучшить эти схемы очень много.
+  [color=#a4885c]Экспериментируйте![/color]
+
+  Всегда старайтесь улучшить и те схемы, что вы видите, и те, что собираете сами.
+  ТЭГ — мощный инструмент, а с большой мощью приходит и большая ответственность.
+  Пользуйтесь им с умом и пользуйтесь им как следует.
+
+  Атмосфера в Space Station 14 — сложная система, и ТЭГ — лишь одна из её частей.
+  [bold]Это как гигантская головоломка — так вперёд, решайте её![/bold]
+
+</Document>

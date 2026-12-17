@@ -101,7 +101,7 @@
     guides:
     - CosmicCult
   - type: WarpPoint
-    location: The Monument
+    location: warp-point-the-monument # Orion-Edit: локализация
     blacklist:
       tags:
       - GhostOnlyWarp

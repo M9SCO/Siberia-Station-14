@@ -155,3 +155,5 @@ ent-ClothingHeadEnvirohelmEnviroslacksMNK = экошлем MНК
 ent-ClothingHeadEnvirohelmEnviroslacksMNKAlt = монохромный экошлем
     .desc = Элегантный экошлем от MНК. Нуар!
     .suffix = Альтернативный
+ent-ClothingHeadEnvirohelmGeneitcs = экошлем генетика
+    .desc = Экошлем плазмалюда для генетиков.

@@ -138,3 +138,5 @@ ent-XenoArtifactEffectCreationGasNitrousOxide = { ent-BaseXenoArtifactEffect }
     .desc = Выброс оксида азота
 ent-XenoArtifactEffectCreationGasCarbonDioxide = { ent-BaseXenoArtifactEffect }
     .desc = Выброс диоксида углерода
+ent-XenoArtifactHostileFaunaSpawn =
+    .desc = Создаёт враждебную фауну

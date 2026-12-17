@@ -108,7 +108,7 @@ public sealed class CosmicFragmentationSystem : EntitySystem
 
         var mins = chantryComponent.EventTime.Minutes;
         var secs = chantryComponent.EventTime.Seconds;
-        _antag.SendBriefing(wisp, Loc.GetString("cosmiccult-silicon-chantry-briefing", ("minutesandseconds", $"{mins} minutes and {secs} seconds")), Color.FromHex("#4cabb3"), null);
+        _antag.SendBriefing(wisp, Loc.GetString("cosmiccult-silicon-chantry-briefing", ("minutesandseconds", Loc.GetString("cosmiccult-chantry-minutes-and-seconds", ("mins", mins), ("secs", secs)))), Color.FromHex("#4cabb3"), null); // Orion-Edit: локализация
     }
 
     private void OnFragmentAi(Entity<SiliconLawUpdaterComponent> ent, ref MalignFragmentationEvent args)

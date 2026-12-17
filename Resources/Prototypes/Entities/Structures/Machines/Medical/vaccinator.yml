@@ -26,7 +26,7 @@
   - type: ItemSlots
     slots:
       disease_swab_slot:
-        name: Swab
+        name: item-slot-name-swab # Orion-Edit: локализация
         whitelist:
           components:
           - DiseaseSwab

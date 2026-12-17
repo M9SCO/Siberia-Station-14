@@ -1,0 +1,29 @@
+<!--
+SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+
+<Document>
+  #Подача газов в атмосферу и их откачка
+  Подача газов в существующую (или отсутствующую) атмосферу и их откачка из неё — важнейшая часть работы атмосферного отдела.
+  <Box>
+    <GuideEntityEmbed Entity="GasVentPump"/>
+    <GuideEntityEmbed Entity="GasPassiveVent"/>
+    <GuideEntityEmbed Entity="GasOutletInjector"/>
+    <GuideEntityEmbed Entity="GasVentScrubber"/>
+    <GuideEntityEmbed Entity="PortableScrubber"/>
+  </Box>
+
+  С помощью этих устройств атмосферные техники могут подавать газы в любую атмосферу, откачивать их и отфильтровывать нежелательные.
+  Это позволяет поддерживать безопасную, пригодную для дыхания атмосферу.
+
+  Некоторым из этих устройств для работы требуется [textlink="электропитание" link="Power"], и их можно подключить к [textlink="воздушной сигнализации." link="AirAlarms"]
+
+  [textlink="Подключение" link="Networking"] совместимых устройств к воздушной сигнализации открывает дополнительные настройки и возможности. Без него устройства работают по умолчанию — так, как описано в соответствующих подразделах.
+
+  <Box>
+    <GuideEntityEmbed Entity="AirAlarm"/>
+    <GuideEntityEmbed Entity="Multitool"/>
+    <GuideEntityEmbed Entity="NetworkConfigurator"/>
+  </Box>
+
+</Document>

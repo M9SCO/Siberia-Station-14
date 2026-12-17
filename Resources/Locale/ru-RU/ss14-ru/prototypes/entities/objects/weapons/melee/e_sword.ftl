@@ -24,3 +24,6 @@ ent-CyborgEnergySwordDouble = { ent-EnergySwordDouble }
 ent-EnergyDaggerLoudBlue = { ent-EnergyDaggerLoud }
     .suffix = Синий
     .desc = { ent-EnergyDaggerLoud.desc }
+ent-CyborgEnergySword =
+    .desc = Очень громкий и опасный меч с лучом чистой, концентрированной плазмы. Специально разработан для боргов Синдиката.
+    .suffix = Для боргов

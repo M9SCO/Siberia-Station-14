@@ -63,7 +63,7 @@
   - type: ExplosionResistance
     damageCoefficient: 0.3
   - type: SurveillanceCamera
-    id: Slayer
+    id: "С.Л.Э.Й.Е.Р." # Orion-Edit: локализация
   - type: TelecomExempt
   - type: RadioMicrophone
     broadcastChannel: RadioShow

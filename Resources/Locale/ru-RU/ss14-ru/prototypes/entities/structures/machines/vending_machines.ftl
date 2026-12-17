@@ -154,3 +154,7 @@ ent-VendingMachineChemicals = ХимкоМат
     .desc = Вероятно, не кофемашина.
 ent-VendingMachineChemicalsSyndicate = СиндиСоки
     .desc = Надеюсь, не из свежевыжатых синдикатовцев?
+ent-VendingMachineMedicalBase = НаноМед Гражданский
+    .desc = Раздатчик медицинских препаратов. Только натуральная химия!
+ent-VendingMachineWallMedicalCivilian = НаноМед Пластырь
+    .desc = Настенный раздатчик медицинского снаряжения. Только натуральная химия!

@@ -1,0 +1,18 @@
+<!--
+SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+
+<Document>
+# СРП медицинского отдела
+Это список СРП, которым должен следовать медицинский персонал. Как уже говорилось, это [bold]не контрольные списки[/bold]: относитесь к ним как к руководящим принципам.
+
+Для краткости статьи должностей [color=#42636d][bold]врач[/bold][/color], [color=#42636d][bold]интерн[/bold][/color], [color=#42636d][bold]парамедик[/bold][/color] объединены.
+
+Статьи в этом отделе есть для следующих должностей; главой отдела является [color=#1b67a5][bold]главный врач[/bold][/color]:
+- [textlink="Главный врач" link="ChiefMedicalOfficerSOP"]
+- [textlink="Химик" link="ChemistSOP"]
+- [textlink="Парамедик" link="DoctorInternSOP"]
+- [textlink="Врач" link="DoctorInternSOP"]
+- [textlink="Интерн" link="DoctorInternSOP"]
+
+</Document>

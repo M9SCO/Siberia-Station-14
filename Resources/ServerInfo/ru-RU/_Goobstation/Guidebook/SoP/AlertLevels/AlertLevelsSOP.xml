@@ -1,0 +1,148 @@
+<!--
+SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+
+<Document>
+# Уровни угрозы
+Ниже перечислены общеизвестные уровни угрозы, действующие на этой станции, и то, что они означают.
+Для каждого уровня приведены текст оповещения и соответствующий цвет.
+
+<ColorBox>
+  <Box>
+    Для целей эскалации уровня угрозы: считайте более высокие коды продолжением предыдущего уровня. (Жёлтый код считается Синим, если до него действовал Синий код.) Кроме того, Дельта, Гамма, Эпсилон и Фиолетовый коды приравниваются к Красному коду.
+  </Box>
+</ColorBox>
+
+Для каждого уровня угрозы есть отдельная статья о том, что он означает для персонала станции.
+
+<Table Columns="1">
+  <ColorBox Color="#388c34">
+    <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="10">
+      [bold][color=#ffffff][head=1]Зелёный код[/head][/color][/bold]
+    </Box>
+  </ColorBox>
+  <ColorBox>
+    <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="10">
+      Внимание! Уровень угрозы станции теперь зелёный! Можно безопасно вернуться на рабочие места!
+    </Box>
+  </ColorBox>
+</Table>
+
+[color=#388c34]Зелёный код[/color] всегда действует в начале смены и является уровнем угрозы станции по умолчанию.
+
+<Table Columns="1">
+  <ColorBox Color="#1b67a5">
+    <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="10">
+      [bold][color=#ffffff][head=1]Синий код[/head][/color][/bold]
+    </Box>
+  </ColorBox>
+  <ColorBox>
+    <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="10">
+      Внимание! Уровень угрозы станции теперь синий! На станции подтверждена угроза. Службе безопасности следует проводить случайные проверки. Членам экипажа рекомендуется сохранять бдительность и сообщать службе безопасности о подозрительной активности.
+    </Box>
+  </ColorBox>
+</Table>
+
+[color=#1b67a5]Синий код[/color] объявляется, когда поступили сообщения об угрозе или о значительном числе преступлений. Обычно он держится довольно долго.
+
+<Table Columns="1">
+  <ColorBox Color="#c8a404">
+    <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="10">
+      [bold][color=#ffffff][head=1]Жёлтый код[/head][/color][/bold]
+    </Box>
+  </ColorBox>
+  <ColorBox>
+    <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="10">
+      Внимание! Уровень угрозы станции теперь жёлтый! На станции возникла структурная или атмосферная угроза. Инженерному персоналу рекомендуется немедленно отреагировать и принять меры безопасности. Членам экипажа рекомендуется держаться подальше от угрозы и при необходимости оставаться на рабочих местах.
+    </Box>
+  </ColorBox>
+</Table>
+
+[color=#c8a404]Жёлтый код[/color] объявляется при масштабных повреждениях станции или утечках газа.
+
+<Table Columns="1">
+  <ColorBox Color="#ba292c">
+    <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="10">
+      [bold][color=#ffffff][head=1]Красный код[/head][/color][/bold]
+    </Box>
+  </ColorBox>
+  <ColorBox>
+    <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="10">
+      Внимание! Уровень угрозы станции теперь красный! Станции грозит непосредственная опасность. Службе безопасности следует быть готовой при необходимости применить летальную силу. Членам экипажа следует найти безопасное укрытие и рекомендуется подчиняться присутствующим представителям власти.
+    </Box>
+  </ColorBox>
+</Table>
+
+[color=#ba292c]Красный код[/color] объявляется при серьёзной враждебной активности и/или угрозах станции.
+
+<Table Columns="1">
+  <ColorBox Color="#8b0000">
+    <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="10">
+      [bold][color=#ffffff][head=1]Дельта код[/head][/color][/bold]
+    </Box>
+  </ColorBox>
+  <ColorBox>
+    <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="10">
+      Внимание! Уровень угрозы станции теперь дельта! Станция находится под угрозой неминуемого уничтожения. Членам экипажа рекомендуется обращаться за подробностями к главам отделов.
+    </Box>
+  </ColorBox>
+</Table>
+
+[color=#8b0000]Дельта код[/color] объявляется, когда станция вот-вот самоуничтожится или будет уничтожена иным способом.
+
+<Table Columns="1">
+  <ColorBox Color="#9400d3">
+    <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="10">
+      [bold][color=#ffffff][head=1]Эпсилон код[/head][/color][/bold]
+    </Box>
+  </ColorBox>
+  <ColorBox>
+    <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="10">
+      Внимание! Уровень угрозы станции теперь эпсилон! Центральное командование ввело на станции уровень безопасности «Эпсилон». Считайте все контракты расторгнутыми.
+    </Box>
+  </ColorBox>
+</Table>
+
+[color=#9400d3]Эпсилон код[/color] вводится только тогда, когда Центральное командование по какой-либо причине вмешивается в дела станции.
+
+<Table Columns="1">
+  <ColorBox Color="#db7093">
+    <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="10">
+      [bold][color=#ffffff][head=1]Гамма код[/head][/color][/bold]
+    </Box>
+  </ColorBox>
+  <ColorBox>
+    <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="10">
+      Внимание! Уровень угрозы станции теперь гамма! Центральное командование ввело на станции уровень безопасности «Гамма». Служба безопасности обязана постоянно иметь при себе оружие, а всем гражданским следует немедленно обратиться к ближайшему главе отдела для сопровождения в безопасное место.
+    </Box>
+  </ColorBox>
+</Table>
+
+[color=#db7093]Гамма код[/color] встречается редко и обычно применяется лишь в крайних случаях.
+
+<Table Columns="1">
+  <ColorBox Color="#cc74fc">
+    <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="10">
+      [bold][color=#ffffff][head=1]Фиолетовый код[/head][/color][/bold]
+    </Box>
+  </ColorBox>
+  <ColorBox>
+    <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="10">
+      Внимание! Уровень угрозы станции теперь фиолетовый! На станции возникла вирусная угроза. Медицинскому персоналу рекомендуется изолировать членов экипажа с любыми симптомами. Членам экипажа рекомендуется держаться на расстоянии от других и принимать меры безопасности, чтобы не допустить дальнейшего распространения.
+    </Box>
+  </ColorBox>
+</Table>
+
+[color=#cc74fc]Фиолетовый код[/color] вводится при вирусных вспышках — зомби-инфекции или иной болезни.
+
+Подробности об этих кодах можно найти в статьях ниже:
+- [textlink="Зелёный код" link="GreenAlert SOP"]
+- [textlink="Синий код" link="BlueAlert SOP"]
+- [textlink="Жёлтый код" link="YellowAlert SOP"]
+- [textlink="Красный код" link="RedAlert SOP"]
+- [textlink="Дельта код" link="DeltaAlert SOP"]
+- [textlink="Эпсилон код" link="EpsilonAlert SOP"]
+- [textlink="Гамма код" link="GammaAlert SOP"]
+- [textlink="Фиолетовый код" link="VioletAlert SOP"]
+
+</Document>

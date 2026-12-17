@@ -98,7 +98,7 @@
 
 - type: storeCategory
   id: NTREvil
-  name: Evil
+  name: ntr-executive-tier-4-name # Orion-Edit
   priority: 3
   evil: true # lol
 

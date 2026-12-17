@@ -40,7 +40,7 @@
         - MidImpassable
   - type: WarpPoint
     follow: true
-    location: immovable rod
+    location: warp-point-immovable-rod # Orion-Edit: локализация
     blacklist:
       tags:
       - GhostOnlyWarp

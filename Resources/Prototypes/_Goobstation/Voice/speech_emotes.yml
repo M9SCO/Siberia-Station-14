@@ -274,7 +274,7 @@
 
 - type: emote
   id: Hoot
-  name: Hoot
+  name: chat-emote-name-hoot # Orion-Edit
   category: Vocal
   icon: _Goobstation/Interface/Emotes/caw.png
   whitelist:

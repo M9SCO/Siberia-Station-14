@@ -65,7 +65,7 @@ public sealed partial class PollVotingWindow : FancyWindow
         var closedCount = polls.Count - activeCount;
 
         if (closedCount > 0)
-            StatusLabel.Text = $"{activeCount} active, {closedCount} closed";
+            StatusLabel.Text = Loc.GetString("poll-voting-window-active-closed-count", ("active", activeCount), ("closed", closedCount)); // Orion-Edit: локализация
         else
             StatusLabel.Text = Loc.GetString("poll-voting-window-polls-count", ("count", polls.Count));
 
@@ -207,7 +207,7 @@ public sealed partial class PollControl : BoxContainer
 
         var statusLabel = new Label
         {
-            Text = isClosed ? "[CLOSED]" : "[ACTIVE]",
+            Text = $"[{Loc.GetString(isClosed ? "poll-control-status-closed" : "poll-control-status-active")}]", // Orion-Edit: локализация
             StyleClasses = { "LabelSubText" },
             FontColorOverride = isClosed ? new Color(1.0f, 0.4f, 0.4f) : new Color(0.5f, 1.0f, 0.5f),
             Margin = new Thickness(8, 0, 0, 0)
@@ -235,7 +235,7 @@ public sealed partial class PollControl : BoxContainer
         {
             var creatorLabel = new Label
             {
-                Text = "By: " + _poll.CreatedByName,
+                Text = Loc.GetString("poll-control-by", ("name", _poll.CreatedByName)), // Orion-Edit: локализация
                 FontColorOverride = new Color(0.6f, 0.7f, 0.9f),
                 StyleClasses = { "LabelSubText" }
             };
@@ -271,7 +271,7 @@ public sealed partial class PollControl : BoxContainer
         {
             var multiLabel = new Label
             {
-                Text = "Multiple Choice",
+                Text = Loc.GetString("poll-control-multiple-choice"), // Orion-Edit: локализация
                 FontColorOverride = new Color(0.5f, 0.8f, 1.0f),
                 StyleClasses = { "LabelSubText" }
             };
@@ -399,7 +399,7 @@ public sealed partial class PollControl : BoxContainer
             {
                 var button = new Button
                 {
-                    Text = "Vote",
+                    Text = Loc.GetString("poll-control-vote-button"), // Orion-Edit: локализация
                     ToggleMode = true,
                     Pressed = hasVoted,
                     Group = buttonGroup,
@@ -468,7 +468,7 @@ public sealed partial class PollControl : BoxContainer
 
         var voteLabel = new Label
         {
-            Text = $"{option.VoteCount} votes ({percentage:F1}%)",
+            Text = Loc.GetString("poll-control-vote-count", ("count", option.VoteCount), ("percentage", percentage.ToString("F1"))), // Orion-Edit: локализация
             FontColorOverride = hasVoted ? new Color(0.5f, 0.9f, 0.6f) : new Color(0.6f, 0.6f, 0.7f),
             StyleClasses = { "LabelSubText" }
         };

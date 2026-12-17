@@ -170,3 +170,5 @@ ghost-role-information-contractor-name = Контрактник
 ghost-role-information-contractor-token = Контрактник (Токен)
 ghost-role-information-contractor-description = Берите... ассистента?..
 contractor-role-greeting = Вы — [color=#611b2b]Контрактник[/color], охотник за головами. Вам необходимо похитить цель со станции, живой или мёртвой.
+ghost-role-information-annoying-duckbot-name = Надоедливая утка
+ghost-role-information-annoying-duckbot-description = Вы настоящая утка. Вы счастливы. Крякайте на всех. Раздражайте всех.

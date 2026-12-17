@@ -346,11 +346,11 @@ public sealed class SurgeryBui : BoundUserInterface
 
         if (_entities.TryGetComponent(_part, out MetaDataComponent? partMeta) &&
             _entities.TryGetComponent(_surgery?.Ent, out MetaDataComponent? surgeryMeta))
-            _window.Title = $"Surgery - {partMeta.EntityName}, {surgeryMeta.EntityName}";
+            _window.Title = Loc.GetString("surgery-ui-title-part-surgery", ("part", partMeta.EntityName), ("surgery", surgeryMeta.EntityName)); // Orion-Edit: локализация
         else if (partMeta != null)
-            _window.Title = $"Surgery - {partMeta.EntityName}";
+            _window.Title = Loc.GetString("surgery-ui-title-part", ("part", partMeta.EntityName)); // Orion-Edit: локализация
         else
-            _window.Title = "Surgery";
+            _window.Title = Loc.GetString("surgery-ui-window-title"); // Orion-Edit: локализация
     }
 
     private enum ViewType

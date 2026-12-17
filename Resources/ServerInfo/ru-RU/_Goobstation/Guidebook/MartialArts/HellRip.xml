@@ -1,0 +1,59 @@
+<Document>
+
+  # Адский разрыв
+
+  <Box>
+    <GuideEntityEmbed Entity="LegionnaireBonfire" Caption=""/>
+  </Box>
+
+  Адский разрыв — это [textlink="боевое искусство" link="MartialArts"], суть которого в том, чтобы с жестокой эффективностью
+  прорываться сквозь толпы демонов. Овладеть им способны лишь адские демоны резни, ведь для этого нужна невероятная грубая сила и мощь,
+  однако раскрыть его секреты могут и космические маги.
+  Полное понимание этого искусства позволит вам выкрасить станцию в красный. Никто не укроется от вашей бойни.
+
+  ## Особые способности
+
+  Мастера Адского разрыва наносят запредельный урон за считаные мгновения, и в рукопашном бою им нет равных.
+
+  ## Комбо-атаки
+
+  ### Срыв
+
+  <Box>
+    <GuideEntityEmbed Entity="GuidebookHarm" Caption=""/>
+    <GuideEntityEmbed Entity="GuidebookDisarm" Caption=""/>
+    <GuideEntityEmbed Entity="GuidebookGrab" Caption=""/>
+  </Box>
+
+  Наносит огромный урон порезами и вызывает у цели кровотечение.
+
+  ### Отвал бошки
+
+  <Box>
+    <GuideEntityEmbed Entity="GuidebookHarm" Caption=""/>
+    <GuideEntityEmbed Entity="GuidebookHarm" Caption=""/>
+    <GuideEntityEmbed Entity="GuidebookHarm" Caption=""/>
+    <GuideEntityEmbed Entity="GuidebookGrab" Caption=""/>
+  </Box>
+
+  Отрывает голову мёртвому противнику — весьма смертельно. Нельзя выполнить, пока цель жива.
+
+  ### Адский удар
+
+  <Box>
+    <GuideEntityEmbed Entity="GuidebookDisarm" Caption=""/>
+    <GuideEntityEmbed Entity="GuidebookHarm" Caption=""/>
+  </Box>
+
+  Сбивает противника с ног и наносит тяжёлый урон по выносливости. Если вы лежите, вы подниметесь на ноги.
+
+  ### Удар с разворота
+
+  <Box>
+    <GuideEntityEmbed Entity="GuidebookDisarm" Caption=""/>
+    <GuideEntityEmbed Entity="GuidebookDisarm" Caption=""/>
+  </Box>
+
+  Отправляет лежащего противника в полёт. Отлично подходит для покраски. Нельзя выполнить, лёжа на земле.
+
+</Document>

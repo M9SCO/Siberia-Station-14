@@ -345,7 +345,7 @@
         - state: idbartender
     - type: PresetIdCard
       job: Bartender
-      name: Pun Pun
+      name: "Пун Пун" # Orion-Edit: локализация
     - type: Tag #  Ignore Chameleon tags
       tags:
       - DoorBumpOpener

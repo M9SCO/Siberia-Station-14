@@ -40,7 +40,7 @@
   - type: Icon
     state: pinpointer-science
   - type: Pinpointer
-    targetName: artifacts
+    targetName: pinpointer-target-artifacts # Orion-Edit: локализация
     whitelist: # Goob edit: pinpointer whitelist
       components:
       - XenoArtifact
@@ -109,7 +109,7 @@
   - type: Icon
     state: pinpointer-crewprox
   - type: Pinpointer
-    targetName: nearest station
+    targetName: pinpointer-target-nearest-station # Orion-Edit: локализация
     whitelist: # Goob edit: pinpointer whitelist
       components:
       - BecomesStation
@@ -160,7 +160,7 @@
       - Nuke
     # TODO: add a special component to Syndicate nuke, so pinpointers can
     # ignore it and instead track only station nukes
-    targetName: nuclear fission explosive
+    targetName: pinpointer-target-nuclear-bomb # Orion-Edit: локализация
 
 - type: entity
   name: contractor pinpointer
@@ -197,4 +197,4 @@
     whitelist: # Goob edit: pinpointer whitelist
       components:
       - DarkLordMarker
-    targetName: the Dark Lord
+    targetName: pinpointer-target-dark-lord # Orion-Edit: локализация

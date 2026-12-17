@@ -104,7 +104,7 @@ public sealed partial class MedicalPatchSystem : EntitySystem
         var realTransferAmount = FixedPoint2.Min(transferAmount, targetSolution.AvailableVolume);
         if (realTransferAmount <= 0)
         {
-            _popupSystem.PopupEntity(Loc.GetString("No room to inject"), target);
+            _popupSystem.PopupEntity(Loc.GetString("medical-patch-no-room-popup"), target); // Orion-Edit: локализация
             return true;
         }
         var removedSolution = _solutionContainers.SplitSolution(medicalPatchSoln.Value, realTransferAmount);

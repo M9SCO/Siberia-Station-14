@@ -43,7 +43,7 @@
   - type: ItemSlots
     slots:
       documentSlot:
-        name: Console slot
+        name: item-slot-name-console # Orion-Edit: локализация
         whitelist:
           tags:
           - Paper

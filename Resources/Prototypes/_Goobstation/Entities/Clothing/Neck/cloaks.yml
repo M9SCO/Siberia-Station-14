@@ -75,12 +75,12 @@
     showLabel: true
     states:
       auraless: !type:ItemSwitchState
-        verb: auraless
+        verb: item-switch-verb-auraless # Orion-Edit: локализация
         sprite:
           sprite: _Goobstation/Clothing/Neck/Cloaks/Veterancap.rsi
           state: icon
       aura: !type:ItemSwitchState
-        verb: aura
+        verb: item-switch-verb-aura # Orion-Edit: локализация
         sprite:
           sprite: _Goobstation/Clothing/Neck/Cloaks/Veterancap.rsi
           state: icon

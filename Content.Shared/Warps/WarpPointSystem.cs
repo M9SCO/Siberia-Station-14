@@ -12,7 +12,17 @@ public sealed class WarpPointSystem : EntitySystem
     {
         base.Initialize();
         SubscribeLocalEvent<WarpPointComponent, ExaminedEvent>(OnWarpPointExamine);
+        SubscribeLocalEvent<WarpPointComponent, MapInitEvent>(OnWarpPointMapInit); // Orion-Edit: локализация
     }
+
+    // Orion-Edit-Start: локализация
+    // Prototypes may set Location to a loc key; free-text locations set by mappers are left untouched.
+    private void OnWarpPointMapInit(EntityUid uid, WarpPointComponent component, MapInitEvent args)
+    {
+        if (component.Location != null && Loc.TryGetString(component.Location, out var localized))
+            component.Location = localized;
+    }
+    // Orion-Edit-End
 
     private void OnWarpPointExamine(EntityUid uid, WarpPointComponent component, ExaminedEvent args)
     {

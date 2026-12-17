@@ -1,0 +1,55 @@
+<Document>
+
+  # Стиль Дракона (Кунг-фу)
+
+  <Box>
+    <GuideEntityEmbed Entity="BSOManual" Caption=""/>
+  </Box>
+
+  Кунг-фу стиля Дракона — шаолиньское [textlink="боевое искусство" link="MartialArts"], сосредоточенное на защите и контроле.
+  Плавные движения и мощные удары приходят с терпением и стойкостью. Оно идеально подходит телохранителям: укрепляет защиту и позволяет точно контратаковать.
+  Офицеры «Синий Щит» могут выбрать руководство по этому боевому искусству в своём ящике с вооружением.
+
+  ## Особые способности
+
+  ### Сила Дракона
+
+  <Box>
+    <GuideEntityEmbed Entity="GuidebookDragonPower" Caption=""/>
+  </Box>
+
+  Стоит безоружному воину на мгновение замереть, и он превращается в живую гору: сила входящих ударов
+  в ближнем бою сильно падает, а его собственные атаки — и с оружием, и без — становятся мощнее.
+
+  ## Комбо-атаки
+
+  ### Коготь дракона
+
+  <Box>
+    <GuideEntityEmbed Entity="GuidebookDisarm" Caption=""/>
+    <GuideEntityEmbed Entity="GuidebookDisarm" Caption=""/>
+  </Box>
+
+  Наносит огромный урон по выносливости и значительно замедляет противника.
+
+  ### Хвост дракона
+
+  <Box>
+    <GuideEntityEmbed Entity="GuidebookDisarm" Caption=""/>
+    <GuideEntityEmbed Entity="GuidebookGrab" Caption=""/>
+    <GuideEntityEmbed Entity="GuidebookHarm" Caption=""/>
+  </Box>
+
+  Наносит урон ушибами и по выносливости. Сбивает противника с ног, если тот стоит, а иначе ненадолго оглушает.
+
+  ### Удар дракона
+
+  <Box>
+    <GuideEntityEmbed Entity="GuidebookDisarm" Caption=""/>
+    <GuideEntityEmbed Entity="GuidebookHarm" Caption=""/>
+    <GuideEntityEmbed Entity="GuidebookHarm" Caption=""/>
+  </Box>
+
+  Наносит 40 единиц урона и оглушает на 2 секунды. Работает только на лежащих противниках.
+
+</Document>

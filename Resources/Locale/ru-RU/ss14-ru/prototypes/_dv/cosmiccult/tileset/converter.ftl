@@ -3,3 +3,5 @@ ent-CosmicConstructPylon = Пустотная часовня
 ent-CosmicConstructPylonSpawnIn = Пустотная часовня
     .suffix = Спавн, НЕ МАППИТЬ
     .desc = { ent-BaseStructure.desc }
+ent-CosmicBorgChantry = Пустотная часовня
+    .desc = Её поверхность бурлит неистовым зловещим светом.

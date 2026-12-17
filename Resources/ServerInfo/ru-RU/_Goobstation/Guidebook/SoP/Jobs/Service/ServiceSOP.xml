@@ -1,0 +1,22 @@
+<!--
+SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+
+<Document>
+# СРП сервисного отдела
+Это список СРП, которым должны следовать сотрудники сервисного отдела. Как уже говорилось, это [bold]не контрольные списки[/bold] — относитесь к ним как к руководящим указаниям.
+
+Кроме того, эти статьи не обязательно согласуются друг с другом и, если не указано иное, разделены по должностям.
+
+В этом отделе есть статьи для следующих должностей; глава отдела — [color=#1b67a5][bold]глава персонала[/bold][/color]:
+- [textlink="Глава персонала" link="HeadOfPersonnelSOP"]
+- [textlink="Бармен" link="BartenderSOP"]
+- [textlink="Ботаник" link="BotanistSOP"]
+- [textlink="Шеф-повар" link="ChefSOP"]
+- [textlink="Клоун" link="ClownSOP"]
+- [textlink="Уборщик" link="JanitorSOP"]
+- [textlink="Библиотекарь" link="LibrarianSOP"]
+- [textlink="Мим" link="MimeSOP"]
+- [textlink="Репортёр" link="ReporterSOP"]
+
+</Document>

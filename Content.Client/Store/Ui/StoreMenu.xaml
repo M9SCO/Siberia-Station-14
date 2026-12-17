@@ -27,7 +27,7 @@ SPDX-License-Identifier: MIT
                     HorizontalAlignment="Right"
                     Text="{Loc 'store-ui-refund-text'}" />
             </BoxContainer>
-            <LineEdit Name="SearchBar" Margin="4" PlaceHolder="Search" HorizontalExpand="True"/>
+            <LineEdit Name="SearchBar" Margin="4" PlaceHolder="{Loc 'generic-search-placeholder'}" HorizontalExpand="True"/> <!-- Orion-Edit -->
                 <PanelContainer VerticalExpand="True">
                 <PanelContainer.PanelOverride>
                     <gfx:StyleBoxFlat BackgroundColor="#000000FF" />

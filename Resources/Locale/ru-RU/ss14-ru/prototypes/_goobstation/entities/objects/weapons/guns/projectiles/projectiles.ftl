@@ -34,3 +34,6 @@ ent-ProjectileMonkeyDart = дротик дартс-обезьяны
     .desc = { ent-BaseBullet.desc }
 ent-BulletMime = пуля (тихая)
     .desc = { ent-BaseBullet.desc }
+ent-BulletSuperPlasmaCutter = болт супер резака
+    .desc = Не самый страшный, но всё равно лучше не ловить его.
+ent-StunPulse = оглушающий импульс

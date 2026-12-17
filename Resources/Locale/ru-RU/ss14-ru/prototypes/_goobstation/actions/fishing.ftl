@@ -1,4 +1,4 @@
-ent-ActionStartFishing = action-fishing-start
-    .desc = action-fishing-start-desc
-ent-ActionStopFishing = action-fishing-stop
-    .desc = action-fishing-stop-desc
+ent-ActionStartFishing = Начать рыбалку
+    .desc = Закиньте удочку и ждите поклёвки.
+ent-ActionStopFishing = Закончить рыбалку
+    .desc = Смотайте удочку.

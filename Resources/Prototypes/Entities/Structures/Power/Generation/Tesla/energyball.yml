@@ -100,7 +100,7 @@
     - Tesla # Goob
   - type: WarpPoint
     follow: true
-    location: tesla ball
+    location: warp-point-tesla-ball # Orion-Edit: локализация
     blacklist:
       tags:
       - GhostOnlyWarp

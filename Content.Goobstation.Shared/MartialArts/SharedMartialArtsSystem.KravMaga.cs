@@ -88,7 +88,7 @@ public abstract partial class SharedMartialArtsSystem
 
         args.Handled = true;
 
-        _popupSystem.PopupClient(Loc.GetString("krav-maga-ready", ("action", kravActionComp.Name)), ent, ent);
+        _popupSystem.PopupClient(Loc.GetString("krav-maga-ready", ("action", Loc.GetString(kravActionComp.Name))), ent, ent); // Orion-Edit: локализация
         ent.Comp.SelectedMove = kravActionComp.Configuration;
         ent.Comp.SelectedMoveComp = kravActionComp;
     }

@@ -1,0 +1,141 @@
+<!--
+SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+
+<Document>
+  # Шлюзы
+  Шлюзы служат для разграничения доступа в разные зоны станции.
+
+  <Box>
+    <GuideEntityEmbed Entity="Airlock" Caption=""/>
+    <GuideEntityEmbed Entity="AirlockGlass" Caption=""/>
+  </Box>
+
+  Шлюз можно открыть, нажав [color=yellow][bold][keybind="Use"][/bold][/color] пустой рукой, [color=yellow][bold][keybind="ActivateItemInWorld"][/bold][/color], если руки заняты, или просто упёршись в него.
+
+  Шлюз откроется, только если у вас есть ID-карта с нужным уровнем доступа.
+  ID-карта должна быть у вас в руке или в слоте для ID.
+  Если у вас несколько ID-карт, при попытке открыть шлюз он проверит их все.
+  То же самое относится к ID-картам, вставленным в КПК.
+
+  Уровень доступа, необходимый для открытия двери, можно изменить конфигуратором доступа либо применив мультитул к микросхеме шлюза (для этого шлюз придётся разобрать).
+
+  <Box>
+    <GuideEntityEmbed Entity="AccessConfigurator" Caption=""/>
+    <GuideEntityEmbed Entity="Multitool" Caption=""/>
+    <GuideEntityEmbed Entity="DoorElectronics" Caption=""/>
+  </Box>
+
+  Шлюзы не пропускают газ, поэтому ими можно изолировать зоны при [textlink="разгерметизации" link="Spacing"] или [textlink="пожаре." link="Fires"]
+  При этом газ остаётся на клетке шлюза, даже когда тот закрыт, так что будьте осторожны, открывая шлюзы во время утечки газа или после неё.
+
+  ## Болты и аварийный доступ
+  Шлюз можно заблокировать болтами, чтобы его нельзя было ни открыть, ни вскрыть вручную. В этом случае в верхней части двери горят красные огни.
+
+  Шлюз также можно перевести в режим аварийного доступа. В этом режиме открыть шлюз может кто угодно, независимо от уровня доступа. В этом случае в верхней части двери мигают жёлтые огни.
+
+  ## Дистанционное управление
+  Шлюзами можно управлять дистанционно: это может делать станционный ИИ или владелец пульта от шлюзов.
+  <Box>
+    <GuideEntityEmbed Entity="PlayerStationAiEmpty" Caption=""/>
+  </Box>
+  <Box>
+    [color=#999999][italic]Станционный ИИ, который дистанционно управляет всеми шлюзами[italic][/color]
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="DoorRemoteEngineering" Caption=""/>
+    <GuideEntityEmbed Entity="DoorRemoteCommand" Caption=""/>
+    <GuideEntityEmbed Entity="DoorRemoteMedical" Caption=""/>
+    <GuideEntityEmbed Entity="DoorRemoteService" Caption=""/>
+    <GuideEntityEmbed Entity="DoorRemoteSecurity" Caption=""/>
+    <GuideEntityEmbed Entity="DoorRemoteResearch" Caption=""/>
+  </Box>
+  <Box>
+    [color=#999999][italic]Драгоценные пульты от шлюзов. А с ними — безграничная власть...[italic][/color]
+  </Box>
+
+
+  Главы отделов обычно получают пульты от шлюзов своего отдела.
+
+  С помощью пульта можно открывать и закрывать шлюзы, переключать болты и аварийный доступ.
+
+  ## Соединение
+  Шлюзы можно соединять с другими устройствами через систему [textlink="«Соединение»" link="Networking"].
+  Так делают полноценные шлюзовые камеры для выхода в космос или связывают несколько шлюзов между собой.
+
+  ## Внешний вид
+  Шлюзы бывают разных стилей — под отделы станции. Стиль отдела обычно соответствует требуемому уровню доступа.
+
+  <Box>
+    <GuideEntityEmbed Entity="Airlock" Caption=""/>
+    <GuideEntityEmbed Entity="AirlockCargo" Caption=""/>
+    <GuideEntityEmbed Entity="AirlockCommand" Caption=""/>
+    <GuideEntityEmbed Entity="AirlockEngineering" Caption=""/>
+    <GuideEntityEmbed Entity="AirlockMedical" Caption=""/>
+    <GuideEntityEmbed Entity="AirlockScience" Caption=""/>
+    <GuideEntityEmbed Entity="AirlockSecurity" Caption=""/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="AirlockGlass" Caption=""/>
+    <GuideEntityEmbed Entity="AirlockCargoGlass" Caption=""/>
+    <GuideEntityEmbed Entity="AirlockCommandGlass" Caption=""/>
+    <GuideEntityEmbed Entity="AirlockEngineeringGlass" Caption=""/>
+    <GuideEntityEmbed Entity="AirlockMedicalGlass" Caption=""/>
+    <GuideEntityEmbed Entity="AirlockScienceGlass" Caption=""/>
+    <GuideEntityEmbed Entity="AirlockSecurityGlass" Caption=""/>
+  </Box>
+
+  Шлюзы можно перекрасить краскопультом.
+  <Box>
+    <GuideEntityEmbed Entity="SprayPainter" Caption=""/>
+  </Box>
+
+  ## Проводка
+  Под технической панелью шлюза, которая открывается отвёрткой, находится внутренняя проводка.
+  Каждый провод отвечает за какую-то часть работы шлюза.
+  Если провод прозвонить, перерезать или соединить, это по-разному повлияет на шлюз.
+
+  Индикаторы рядом с проводами показывают их состояние:
+  - Индикатор горит ровно — система работает штатно.
+  - Индикатор мигает — система неисправна: она либо не работает, либо ведёт себя не так, как должна.
+  - Индикатор не горит — система обесточена.
+
+  Ниже приведён список проводов и их функций:
+
+  [color=#a4885c]Провод болтов (БОЛТ)[/color]
+  - [color=yellow]Прозвонить провод[/color]: опускает или поднимает болты двери.
+  - [color=red]Перерезать провод[/color]: опускает болты двери.
+  - [color=green]Соединить провод[/color]: ничего не делает.
+
+  [color=#a4885c]Провод питания (ПИТН)[/color]
+  - [color=yellow]Прозвонить провод[/color]: ненадолго отключает питание двери.
+  - [color=red]Перерезать провод[/color]: отключает питание двери, если перерезаны оба провода питания, либо вызывает короткое замыкание, если перерезан только один, — тогда дверь бьёт током тех, у кого нет изолированных перчаток.
+  - [color=green]Соединить провод[/color]: восстанавливает питание двери, если были перерезаны оба провода питания, либо устраняет короткое замыкание, если был перерезан только один.
+
+  [color=#a4885c]Провод журнала (ЛОГ)[/color]
+  - [color=yellow]Прозвонить провод[/color]: временно отключает ведение журнала двери.
+  - [color=red]Перерезать провод[/color]: отключает ведение журнала двери.
+  - [color=green]Соединить провод[/color]: снова включает ведение журнала двери.
+
+  [color=#a4885c]Индикатор болтов (СВЕТ)[/color]
+  - [color=yellow]Прозвонить провод[/color]: временно отключает систему или включает её обратно.
+  - [color=red]Перерезать провод[/color]: не даёт загореться индикатору болтов, который показывает, опущены болты двери или нет.
+  - [color=green]Соединить провод[/color]: включает систему обратно.
+
+  [color=#a4885c]Индикатор таймера (ТЙМР)[/color]
+  - [color=yellow]Прозвонить провод[/color]: временно сокращает таймер двери.
+  - [color=red]Перерезать провод[/color]: отключает таймер. Дверь закроется, как только это станет безопасно.
+  - [color=green]Соединить провод[/color]: снова включает таймер.
+
+  [color=#a4885c]Индикатор безопасности (БЕЗП)[/color]
+  - [color=yellow]Прозвонить провод[/color]: временно отключает систему безопасности.
+  - [color=red]Перерезать провод[/color]: отключает систему безопасности. Дверь закроется, даже если в проёме есть препятствие.
+  - [color=green]Соединить провод[/color]: снова включает систему безопасности.
+
+  [color=#a4885c]Индикатор доступа ИИ (ИИС)[/color]
+  - [color=yellow]Прозвонить провод[/color]: ничего не делает.
+  - [color=red]Перерезать провод[/color]: отключает доступ ИИ. ИИ больше не может управлять дверью.
+  - [color=green]Соединить провод[/color]: снова включает доступ ИИ.
+
+</Document>

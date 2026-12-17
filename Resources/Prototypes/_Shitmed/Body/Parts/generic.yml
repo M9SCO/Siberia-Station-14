@@ -97,7 +97,7 @@
   - type: BodyPart
     partType: Arm
     symmetry: Left
-    toolName: "a left arm"
+    toolName: surgery-tool-name-part-left-arm # Orion-Edit: локализация
     baseLayerId: MobPizzaLArm
   - type: Sprite
     sprite: _Shitmed/Mobs/Species/Misc/Pizza/parts.rsi
@@ -112,7 +112,7 @@
   - type: BodyPart
     partType: Arm
     symmetry: Right
-    toolName: "a right arm"
+    toolName: surgery-tool-name-part-right-arm # Orion-Edit: локализация
     baseLayerId: MobPizzaRArm
   - type: Sprite
     sprite: _Shitmed/Mobs/Species/Misc/Pizza/parts.rsi

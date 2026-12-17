@@ -139,7 +139,7 @@ public sealed class ToggleableClothingSystem : EntitySystem
 
     private void StartDoAfter(EntityUid user, Entity<ToggleableClothingComponent> toggleable, EntityUid wearer)
     {
-        _popupSystem.PopupClient("You begin toggling the suit.", wearer, user);
+        _popupSystem.PopupClient(Loc.GetString("toggleable-clothing-begin-toggling-popup"), wearer, user); // Orion-Edit: локализация
         var comp = toggleable.Comp;
 
         if (comp.StripDelay == null)

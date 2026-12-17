@@ -136,12 +136,12 @@
   - type: ItemSlots
     slots:
       item:
-        name: casul
+        name: item-slot-name-casul # Orion-Edit: локализация
         whitelist:
           tags:
           - WeaponPistolCasul
       item2:
-        name: jackal
+        name: item-slot-name-jackal # Orion-Edit: локализация
         whitelist:
           tags:
           - WeaponPistolJackal

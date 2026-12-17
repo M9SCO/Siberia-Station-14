@@ -176,7 +176,7 @@
     state: gauntlet
     states:
       gauntlet: !type:ItemSwitchState
-        verb: gauntlet
+        verb: item-switch-verb-gauntlet # Orion-Edit: локализация
         sprite:
           sprite: _Goobstation/Clothing/Hands/Gloves/deathsquad.rsi
           state: icon
@@ -201,7 +201,7 @@
             volume: -5
 
       claws: !type:ItemSwitchState
-        verb: claws
+        verb: item-switch-verb-claws # Orion-Edit: локализация
         sprite:
           sprite: _Goobstation/Clothing/Hands/Gloves/deathsquad.rsi
           state: icon-on

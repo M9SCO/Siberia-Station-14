@@ -1,0 +1,26 @@
+<!--
+SPDX-License-Identifier: MIT
+-->
+
+<Document>
+# Разметка письма
+
+Ручкой можно писать на бумаге и в книгах. НаноТрейзен снабжает каждого запасной ручкой в КПК.
+
+## Форматирование
+
+Можно использовать следующие теги:
+
+- [color=tan]\[color=цвет\]\[\/color\][/color] — чтобы изменить цвет текста
+- [color=tan]\[head=n\]\[\/head\][/color] — где [italic]n[/italic] — уровень заголовка (1 – 3)
+- [color=tan]\[bullet\/\][/color] — чтобы вставить маркер списка (удобно для списков)
+- [color=tan][bold]\[bold\]\[\/bold\][/bold][/color], [color=tan][italic]\[italic\]\[\/italic\][/italic][/color] — для выделения
+
+Теги [bold][italic]жирного и курсива[/italic][/bold] можно сочетать, а можно использовать сокращение [color=tan][bolditalic]\[bolditalic\][/bolditalic][/color].
+
+Цвет можно задать шестнадцатеричным кодом или одним из большинства названий цветов HTML. Например:
+
+- [color=#ff0000]\[color=#ff0000\]\[\/color\][/color]
+- [color=red]\[color=red\]\[\/color\][/color]
+
+</Document>

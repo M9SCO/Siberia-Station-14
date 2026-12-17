@@ -37,9 +37,9 @@
             <SpinBox Name="InputSpin" HorizontalExpand="True" />
             <BoxContainer Orientation="Horizontal" HorizontalAlignment="Right">
                 <Button Name="InputW" Text="W" MinWidth="48" StyleClasses="OpenRight" ToggleMode="True" />
-                <Button Name="InputKW" Text="kW" MinWidth="48" StyleClasses="OpenBoth" ToggleMode="True" />
-                <Button Name="InputMW" Text="MW" MinWidth="48" StyleClasses="OpenBoth" ToggleMode="True" />
-                <Button Name="InputGW" Text="GW" MinWidth="48" StyleClasses="OpenLeft" ToggleMode="True" />
+                <Button Name="InputKW" Text="{Loc 'units-k-watt'}" MinWidth="48" StyleClasses="OpenBoth" ToggleMode="True" /> <!-- Orion-Edit -->
+                <Button Name="InputMW" Text="{Loc 'units-m-watt'}" MinWidth="48" StyleClasses="OpenBoth" ToggleMode="True" /> <!-- Orion-Edit -->
+                <Button Name="InputGW" Text="{Loc 'units-g-watt'}" MinWidth="48" StyleClasses="OpenLeft" ToggleMode="True" /> <!-- Orion-Edit -->
             </BoxContainer>
 
             <controls:HLine Color="#404040" Thickness="1" Margin="0 4" />
@@ -56,8 +56,8 @@
             </BoxContainer>
             <SpinBox Name="OutputSpin" HorizontalExpand="True" />
             <BoxContainer Orientation="Horizontal" HorizontalAlignment="Right">
-                <Button Name="OutputMW" Text="MW" MinWidth="48" StyleClasses="OpenRight" ToggleMode="True" />
-                <Button Name="OutputGW" Text="GW" MinWidth="48" StyleClasses="OpenLeft" ToggleMode="True" />
+                <Button Name="OutputMW" Text="{Loc 'units-m-watt'}" MinWidth="48" StyleClasses="OpenRight" ToggleMode="True" /> <!-- Orion-Edit -->
+                <Button Name="OutputGW" Text="{Loc 'units-g-watt'}" MinWidth="48" StyleClasses="OpenLeft" ToggleMode="True" /> <!-- Orion-Edit -->
             </BoxContainer>
             <Label Name="ObstructedLabel" Text="{Loc 'ptl-ui-obstructed'}" FontColorOverride="#e03c3c" Visible="False" />
 

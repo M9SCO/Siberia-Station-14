@@ -1,0 +1,31 @@
+<!--
+SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+
+<Document>
+  # Строительство
+
+  <Box>
+    <GuideEntityEmbed Entity="Bed" Caption=""/>
+    <GuideEntityEmbed Entity="TableReinforced" Caption=""/>
+    <GuideEntityEmbed Entity="WeaponImprovisedPneumaticCannon" Caption=""/>
+    <GuideEntityEmbed Entity="Chair" Caption=""/>
+  </Box>
+
+
+  Меню строительства — это то, с помощью чего в игре строят и создают предметы.
+  Оно открывается нажатием [color=yellow][bold][keybind="OpenCraftingMenu"][/bold][/color].
+
+  Размещая объекты, которые «привязываются» к сетке, удерживайте [color=yellow][bold][keybind="EditorLinePlace"][/bold][/color], чтобы поставить сразу целую линию, или [color=yellow][bold][keybind="EditorGridPlace"][/bold][/color], чтобы заполнить сразу целый прямоугольник.
+
+  Создавая предметы из множества ингредиентов, помните, что держать всё сразу в руках не обязательно: ингредиенты можно положить на пол, в рюкзак или на стол рядом с собой, и они будут израсходованы при создании как обычно.
+
+  Размещая где-либо «призрак постройки», нажмите [color=yellow][bold][keybind="EditorRotateObject"][/bold][/color], чтобы повернуть его по часовой стрелке.
+  Если вы строите объект, который можно отзеркалить (например, газовый смеситель или фильтр), нажмите [color=yellow][bold][keybind="EditorFlipObject"][/bold][/color], чтобы отразить призрак.
+
+  Уже построенный объект тоже можно повернуть по часовой стрелке или против неё клавишами [color=yellow][bold][keybind="RotateObjectClockwise"][/bold][/color] и [color=yellow][bold][keybind="RotateObjectCounterclockwise"][/bold][/color], если он не закреплён (откручен гаечным ключом).
+
+
+
+
+</Document>

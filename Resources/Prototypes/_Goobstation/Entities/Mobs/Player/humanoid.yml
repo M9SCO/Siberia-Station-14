@@ -30,8 +30,8 @@
   parent: EventHumanoid
   components:
     - type: GhostRole
-      name: Lost Salvager
-      description: Lost crew from Frontier Sector
+      name: ghost-role-information-lost-frontier-salvager-name # Orion-Edit
+      description: ghost-role-information-lost-frontier-salvager-description # Orion-Edit
       rules: ghost-role-information-nonantagonist-rules
       raffle:
         settings: short

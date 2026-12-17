@@ -106,8 +106,8 @@ namespace Content.Client.Arcade
             if (message is SharedSpaceVillainArcadeComponent.SpaceVillainArcadeMetaDataUpdateMessage metaMessage)
                 UpdateMetadata(metaMessage);
 
-            _playerInfoLabel.Text = $"HP: {message.PlayerHP} MP: {message.PlayerMP}";
-            _enemyInfoLabel.Text = $"HP: {message.EnemyHP} MP: {message.EnemyMP}";
+            _playerInfoLabel.Text = Loc.GetString("spacevillain-menu-stats", ("hp", message.PlayerHP), ("mp", message.PlayerMP)); // Orion-Edit: локализация
+            _enemyInfoLabel.Text = Loc.GetString("spacevillain-menu-stats", ("hp", message.EnemyHP), ("mp", message.EnemyMP)); // Orion-Edit: локализация
             _playerActionLabel.Text = message.PlayerActionMessage;
             _enemyActionLabel.Text = message.EnemyActionMessage;
         }

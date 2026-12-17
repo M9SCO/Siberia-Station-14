@@ -3,3 +3,5 @@ ent-WeaponPlasmaCutter = плазменный резак
 ent-WeaponPlasmaCutterEmpty = { ent-WeaponPlasmaCutter }
     .suffix = Пустой
     .desc = { ent-WeaponPlasmaCutter.desc }
+ent-WeaponSuperPlasmaCutter = супер плазменный резак
+    .desc = Мощное шахтёрское оружие, способное пробивать в породе ещё более широкие туннели.

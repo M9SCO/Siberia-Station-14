@@ -2,7 +2,7 @@
 
 - type: selectableAmmo
   id: BulletLaserSpread
-  desc: Wide laser spread.
+  desc: selectable-ammo-bullet-laser-spread-desc # Orion-Edit
   icon:
     sprite: _Goobstation/Objects/Weapons/Guns/Projectiles/selectable_ammo.rsi
     state: heavylaser-wide
@@ -11,7 +11,7 @@
 
 - type: selectableAmmo
   id: BulletLaserSpreadNarrow
-  desc: Narrow laser spread.
+  desc: selectable-ammo-bullet-laser-spread-narrow-desc # Orion-Edit
   icon:
     sprite: _Goobstation/Objects/Weapons/Guns/Projectiles/selectable_ammo.rsi
     state: heavylaser-narrow
@@ -20,7 +20,7 @@
 
 - type: selectableAmmo
   id: BulletDisablerSmgSpread
-  desc: Disabler bolt spread.
+  desc: selectable-ammo-bullet-disabler-smg-spread-desc # Orion-Edit
   icon:
     sprite: Objects/Weapons/Guns/Projectiles/projectiles_tg.rsi
     state: omnilaser
@@ -29,7 +29,7 @@
 
 - type: selectableAmmo
   id: BulletDisabler
-  desc: Disabler bolt.
+  desc: selectable-ammo-bullet-disabler-desc # Orion-Edit
   icon:
     sprite: Objects/Weapons/Guns/Projectiles/projectiles_tg.rsi
     state: omnilaser
@@ -39,7 +39,7 @@
 
 - type: selectableAmmo
   id: BulletEnergyGunLaser
-  desc: Laser bolt.
+  desc: selectable-ammo-bullet-energy-gun-laser-desc # Orion-Edit
   icon:
     sprite: Objects/Weapons/Guns/Projectiles/projectiles_tg.rsi
     state: heavylaser
@@ -49,7 +49,7 @@
 
 - type: selectableAmmo
   id: BulletEnergyGunIon
-  desc: Ion bolt.
+  desc: selectable-ammo-bullet-energy-gun-ion-desc # Orion-Edit
   icon:
     sprite: _Goobstation/Objects/Weapons/Guns/Projectiles/selectable_ammo.rsi
     state: omnilaser-blue
@@ -61,7 +61,7 @@
 
 - type: selectableAmmo
   id: BulletEnergyGunClownshot
-  desc: A projectile capable of sending clowns, and only clowns, flying away.
+  desc: selectable-ammo-bullet-energy-gun-clownshot-desc # Orion-Edit
   icon:
     sprite: _Goobstation/Objects/Weapons/Guns/Projectiles/selectable_ammo.rsi
     state: clownshot
@@ -71,7 +71,7 @@
 
 - type: selectableAmmo
   id: BulletEnergyGunPulse
-  desc: Throws back enemies a fair distance.
+  desc: selectable-ammo-bullet-energy-gun-pulse-desc # Orion-Edit
   icon:
     sprite: _Goobstation/Objects/Weapons/Guns/Projectiles/selectable_ammo.rsi
     state: pulse
@@ -81,7 +81,7 @@
 
 - type: selectableAmmo
   id: BulletEnergyGunDetain
-  desc: Causes large amounts of stamina damage.
+  desc: selectable-ammo-bullet-energy-gun-detain-desc # Orion-Edit
   icon:
     sprite: Objects/Weapons/Guns/Projectiles/projectiles_tg.rsi
     state: omnilaser
@@ -91,7 +91,7 @@
 
 - type: selectableAmmo
   id: BulletEnergyGunExecute
-  desc: A highly damaging, and slightly radioactive bolt. Great for putting things down.
+  desc: selectable-ammo-bullet-energy-gun-execute-desc # Orion-Edit
   icon:
     sprite: _Goobstation/Objects/Weapons/Guns/Projectiles/selectable_ammo.rsi
     state: execute
@@ -101,7 +101,7 @@
 
 - type: selectableAmmo
   id: BulletEnergyGunHotshot
-  desc: A firey bolt, capable of lighting foes on fire.
+  desc: selectable-ammo-bullet-energy-gun-hotshot-desc # Orion-Edit
   icon:
     sprite: _Goobstation/Objects/Weapons/Guns/Projectiles/selectable_ammo.rsi
     state: hotshot
@@ -111,7 +111,7 @@
 
 - type: selectableAmmo
   id: BulletEnergyGunSleepshot
-  desc: A lightly-damaging bolt, capable of removing stimulants from a targets system, and inducing drowsiness.
+  desc: selectable-ammo-bullet-energy-gun-sleepshot-desc # Orion-Edit
   icon:
     sprite: _Goobstation/Objects/Weapons/Guns/Projectiles/selectable_ammo.rsi
     state: sleepshot
@@ -121,7 +121,7 @@
 
 - type: selectableAmmo
   id: BulletEnergyGunBigshot
-  desc: While dealing less damage to living creatures, this bolt is especially effective at tearing apart structures.
+  desc: selectable-ammo-bullet-energy-gun-bigshot-desc # Orion-Edit
   icon:
     sprite: _Goobstation/Objects/Weapons/Guns/Projectiles/selectable_ammo.rsi
     state: bigshot
@@ -134,7 +134,7 @@
 
 - type: selectableAmmo
   id: HeavyPulse
-  desc: Decimate
+  desc: selectable-ammo-heavy-pulse-desc # Orion-Edit
   icon:
     sprite: Objects/Weapons/Guns/Projectiles/projectiles_tg.rsi
     state: omnilaser
@@ -144,7 +144,7 @@
 
 - type: selectableAmmo
   id: Pulse
-  desc: Terminate.
+  desc: selectable-ammo-pulse-desc # Orion-Edit
   icon:
     sprite: Objects/Weapons/Guns/Projectiles/projectiles_tg.rsi
     state: omnilaser
@@ -154,7 +154,7 @@
 
 - type: selectableAmmo
   id: LightPulse
-  desc: Kill.
+  desc: selectable-ammo-light-pulse-desc # Orion-Edit
   icon:
     sprite: Objects/Weapons/Guns/Projectiles/projectiles_tg.rsi
     state: heavylaser
@@ -164,7 +164,7 @@
 
 - type: selectableAmmo
   id: StunPulse
-  desc: Stun.
+  desc: selectable-ammo-stun-pulse-desc # Orion-Edit
   icon:
     sprite: _Goobstation/Objects/Weapons/Guns/Projectiles/selectable_ammo.rsi
     state: omnilaser-blue

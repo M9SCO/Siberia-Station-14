@@ -1,0 +1,9 @@
+<!--
+SPDX-License-Identifier: MIT
+-->
+
+<Document>
+# Токсины
+Химикаты из этого списка содержат токсины, которые вызывают определённые эффекты и могут привести к смерти. Применяйте ответственно.
+<GuideReagentGroupEmbed Group="Toxins"/>
+</Document>

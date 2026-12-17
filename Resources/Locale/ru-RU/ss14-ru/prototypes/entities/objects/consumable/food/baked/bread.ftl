@@ -72,3 +72,7 @@ ent-FoodBreadTwoSlice = два ломтика
     .desc = Классика.
 ent-MobBreadDog = хлебака
     .desc = Это хлеб. Это собака. Это... хлебака?
+ent-FoodBreadNutriBatard = нутри-батар
+    .desc = Бон 'аппетит!
+ent-FoodBreadCottonNutriBatard = хлопковый нутри-батар
+    .desc = Бон 'аппетит!

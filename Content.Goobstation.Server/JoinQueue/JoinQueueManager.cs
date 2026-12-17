@@ -109,9 +109,9 @@ public sealed partial class JoinQueueManager : IJoinQueueManager
         if (!value)
         {
             foreach (var session in _queue)
-                session.Channel.Disconnect("Queue was disabled");
+                session.Channel.Disconnect(Loc.GetString("queue-disabled-disconnect-reason")); // Orion-Edit: локализация
             foreach (var session in _patronQueue)
-                session.Channel.Disconnect("Queue was disabled");
+                session.Channel.Disconnect(Loc.GetString("queue-disabled-disconnect-reason")); // Orion-Edit: локализация
         }
     }
 

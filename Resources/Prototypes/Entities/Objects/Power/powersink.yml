@@ -60,7 +60,7 @@
       tags:
       - GhostOnlyWarp
     - type: WarpPoint
-      location: powersink
+      location: warp-point-powersink # Orion-Edit: локализация
       blacklist:
         tags:
         - GhostOnlyWarp

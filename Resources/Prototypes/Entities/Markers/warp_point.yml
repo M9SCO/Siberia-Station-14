@@ -17,7 +17,7 @@
   components:
   - type: NavMapBeacon
   - type: WarpPoint
-    location: beacon
+    location: warp-point-beacon # Orion-Edit: локализация
 
 # Use for areas like CC
 - type: entity

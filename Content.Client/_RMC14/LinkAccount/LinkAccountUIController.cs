@@ -75,7 +75,7 @@ public sealed class LinkAccountUIController : UIController, IOnSystemChanged<Lin
 
         var user = FormattedMessage.EscapeText(message.User);
         var msg = FormattedMessage.EscapeText(message.Message);
-        gui.SetLobbyMessage($"[font size=14]Lobby message by: {user}\n{msg}[/font]"); // Goob
+        gui.SetLobbyMessage($"[font size=14]{Loc.GetString("rmc-ui-lobby-message-by", ("user", user))}\n{msg}[/font]"); // Goob // Orion-Edit: локализация
     }
 
     public void ToggleWindow()

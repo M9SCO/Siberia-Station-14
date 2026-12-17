@@ -52,7 +52,7 @@
   - type: BodyPart
     partType: Chest
     # Shitmed Change Start
-    toolName: "a chest"
+    toolName: surgery-tool-name-part-chest # Orion-Edit: локализация
     containerName: "chest_slot"
     children:
       groin:
@@ -115,7 +115,7 @@
   - type: BodyPart
     partType: Groin
     # Shitmed Change Start
-    toolName: "a groin"
+    toolName: surgery-tool-name-part-groin # Orion-Edit: локализация
     containerName: "groin_slot"
     children:
       right leg:
@@ -176,7 +176,7 @@
     state: "head_m"
   - type: BodyPart
     partType: Head
-    toolName: "a head" # Shitmed Change
+    toolName: surgery-tool-name-part-head # Orion-Edit: локализация # Shitmed Change
     organs: # Shitmed Change
       brain:
         id: brain
@@ -239,7 +239,7 @@
   - type: BodyPart
     partType: Arm
     symmetry: Left
-    toolName: "a left arm" # Shitmed Change
+    toolName: surgery-tool-name-part-left-arm # Orion-Edit: локализация # Shitmed Change
     children: # Shitmed Change
       left hand:
         id: left hand
@@ -276,7 +276,7 @@
   - type: BodyPart
     partType: Arm
     symmetry: Right
-    toolName: "a right arm" # Shitmed Change
+    toolName: surgery-tool-name-part-right-arm # Orion-Edit: локализация # Shitmed Change
     children: # Shitmed Change
       right hand:
         id: right hand
@@ -313,7 +313,7 @@
   - type: BodyPart
     partType: Hand
     symmetry: Left
-    toolName: "a left hand" # Shitmed Change
+    toolName: surgery-tool-name-part-left-hand # Orion-Edit: локализация # Shitmed Change
   - type: WoundableVisuals
     thresholds: [ 10, 20, 30, 50, 70, 100 ]
     occupiedLayer: LHand
@@ -346,7 +346,7 @@
   - type: BodyPart
     partType: Hand
     symmetry: Right
-    toolName: "a right hand" # Shitmed Change
+    toolName: surgery-tool-name-part-right-hand # Orion-Edit: локализация # Shitmed Change
   - type: Woundable
     integrity: 60
     integrityCap: 60
@@ -379,7 +379,7 @@
   - type: BodyPart
     partType: Leg
     symmetry: Left
-    toolName: "a left leg" # Shitmed Change
+    toolName: surgery-tool-name-part-left-leg # Orion-Edit: локализация # Shitmed Change
     children: # Shitmed Change
       left foot:
         id: left foot
@@ -417,7 +417,7 @@
   - type: BodyPart
     partType: Leg
     symmetry: Right
-    toolName: "a right leg" # Shitmed Change
+    toolName: surgery-tool-name-part-right-leg # Orion-Edit: локализация # Shitmed Change
     children: # Shitmed Change
       right foot:
         id: right foot
@@ -455,7 +455,7 @@
   - type: BodyPart
     partType: Foot
     symmetry: Left
-    toolName: "a left foot" # Shitmed Change
+    toolName: surgery-tool-name-part-left-foot # Orion-Edit: локализация # Shitmed Change
   - type: WoundableVisuals
     thresholds: [ 10, 20, 30, 50, 70, 100 ]
     occupiedLayer: LFoot
@@ -488,7 +488,7 @@
   - type: BodyPart
     partType: Foot
     symmetry: Right
-    toolName: "a right foot" # Shitmed Change
+    toolName: surgery-tool-name-part-right-foot # Orion-Edit: локализация # Shitmed Change
   - type: WoundableVisuals
     thresholds: [ 10, 20, 30, 50, 70, 100 ]
     occupiedLayer: RFoot

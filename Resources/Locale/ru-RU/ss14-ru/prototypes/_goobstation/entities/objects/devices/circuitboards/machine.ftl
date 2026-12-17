@@ -31,3 +31,5 @@ ent-VirologyServerMachineCircuitboard = сервер вирусологии (м�
 ent-InteractorCircuitboard = исполнитель (машинная плата)
     .desc = Печатная плата исполнителя.
     .suffix = { ent-BaseMachineCircuitboard.suffix }
+ent-ServiceEnergyChemMachineCircuitboard = энергетический синтезатор еды (машинная плата)
+    .desc = Машинная плата для энергетического синтезатора еды.

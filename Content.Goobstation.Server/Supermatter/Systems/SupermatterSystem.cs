@@ -782,7 +782,7 @@ public sealed partial class SupermatterSystem : SharedSupermatterSystem
         sm.SliverRemoved = true;
 
         var integrity = GetIntegrity(sm).ToString("0.00");
-        SupermatterAnnouncement(uid, Loc.GetString("supermatter-announcement-cc-tamper", ("integrity", integrity)), true, "Central Command");
+        SupermatterAnnouncement(uid, Loc.GetString("supermatter-announcement-cc-tamper", ("integrity", integrity)), true, Loc.GetString("comms-console-announcement-title-centcom")); // Orion-Edit: локализация
 
         Spawn(sm.SliverPrototypeId, _transform.GetMapCoordinates(args.User));
 

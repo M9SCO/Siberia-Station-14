@@ -17,3 +17,7 @@ ent-MeleeDebug100 = bang stick 100dmg
     .desc = { ent-MeleeDebugGib.desc }
 ent-MeleeDebug200 = bang stick 200dmg
     .desc = { ent-MeleeDebugGib.desc }
+ent-WeaponHitscanDebug = бах хитскан 1 урон
+    .desc = Пиу-пиу!
+    .suffix = ДЕБАГ
+ent-WeaponHitscanDebugGib = бах хитскан гиббер

@@ -19,3 +19,6 @@ ent-ClothingMaskGasUnremoveable = { ent-ClothingMaskGas }
     .desc = { ent-ClothingMaskGas.desc }
 ent-ClothingBSOMaskGasSwat = боевой противогаз офицера "Синий Щит"
     .desc = Стандартный противогаз офицера "Синий Щит"
+ent-ClothingMaskGasThunderdome = противогаз Тандердома
+    .desc = ВЫ ГОТОВЫ К ДРАКЕЕЕЕ?
+    .suffix = НЕ МАППИТЬ

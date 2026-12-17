@@ -20,7 +20,7 @@ guide-entry-non-alcoholic-drinks = Безалкоголь
 guide-entry-enchanting = Зачарования
 # Goob SOP
 # - Основные разделы
-guide-entry-sop = СОП (Стандартные Операционные Процедуры)
+guide-entry-sop = СРП (Стандартные Рабочие Процедуры)
 guide-entry-sop-alert-levels = Уровни угрозы
 guide-entry-sop-emergencies = Аварийные ситуации
 guide-entry-sop-jobs = Должности

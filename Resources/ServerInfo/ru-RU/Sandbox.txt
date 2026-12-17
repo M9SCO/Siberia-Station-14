@@ -1,0 +1,16 @@
+
+[color=#ffffff]Режимы панели спавна сущностей[/color]
+[color=#a4885c]Default[/color] размещает мелкие сущности вроде кружек без выравнивания, а блочные сущности вроде стен выравнивает по сетке.
+[color=#a4885c]PlaceFree[/color] размещает любые сущности без выравнивания.
+[color=#a4885c]PlaceNearby[/color] ограничивает радиус размещения примерно 2 тайлами.
+[color=#a4885c]SnapgridCenter[/color] выравнивает сущность по центру тайла.
+[color=#a4885c]SnapgridBorder[/color] выравнивает сущность по границе тайла.
+
+[color=#ffffff]Режимы с выравниванием по сетке[/color]
+[color=#a4885c]AlignSimilar[/color] привязывает сущность к похожим сущностям. Сейчас не работает.
+[color=#a4885c]AlignTileAny[/color] выравнивает сущность по сетке.
+[color=#a4885c]AlignTileEmpty[/color] целевой тайл должен быть пуст
+[color=#a4885c]AlignTileNonDense[/color] в целевом тайле не должно быть коллайдеров.
+[color=#a4885c]AlignTileDense[/color] в целевом тайле должны быть коллайдеры.
+[color=#a4885c]AlignWall[/color] привязывает к вертикальным половинам тайлов.
+[color=#a4885c]AlignWallProper[/color] привязывает сущность к середине граней тайла

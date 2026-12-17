@@ -73,7 +73,7 @@
     - GhostOnlyWarp
   - type: WarpPoint
     follow: true
-    location: singularity
+    location: warp-point-singularity # Orion-Edit: локализация
     blacklist:
       tags:
       - GhostOnlyWarp

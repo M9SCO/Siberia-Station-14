@@ -315,3 +315,7 @@ ent-WallRockAndesiteArtifactFragment = { ent-WallRockAndesite }
 ent-WallRockAndesiteSalt = { ent-WallRockAndesite }
     .desc = Рудная жила, богатая солью.
     .suffix = Соль
+ent-IronSandstone = железистый песчаник
+    .suffix = Без руды
+ent-IronSandstoneMining = железистый песчаник
+    .suffix = Высокое содержание руды

@@ -1,0 +1,69 @@
+<Document>
+  # Дельта давления
+  Дельта давления, или ΔP, — это разница давлений между двумя зонами.
+  Такая разница давлений создаёт силу, действующую на объекты между этими зонами, и наносит некоторым из них [bold]урон давлением[/bold].
+
+  Различные стеклянные объекты — окна, раздвижные окна и ставни — получают урон давлением, если ΔP между их сторонами достаточно велика.
+  От этого урона они могут разбиться, и газ начнёт свободно перетекать между двумя зонами.
+
+  У разных типов объектов разный порог ΔP, который они выдерживают, прежде чем разбиться.
+  Как правило, чем прочнее стекло, тем выше порог. У тонких объектов пороги тоже ниже.
+
+  На такие объекты, как стены, шлюзы и пожарные шлюзы, ΔP не действует.
+
+  ## Обычное стекло и объекты
+  <Box>
+    <GuideEntityEmbed Entity="Window" Caption=""/>
+    <GuideEntityEmbed Entity="WindowDirectional" Caption=""/>
+    <GuideEntityEmbed Entity="Windoor" Caption=""/>
+    <GuideEntityEmbed Entity="ShuttersWindow" Caption=""/>
+    <GuideEntityEmbed Entity="InflatableWall" Caption=""/>
+  </Box>
+
+  Обычное полноразмерное стекло и другие непрочные объекты выдерживают ΔP до [color=orange][protodata="Window" comp="DeltaPressure" member="MinPressureDelta"/] кПа[/color], после чего начинают трескаться.
+
+  Стекло в четверть размера, например направленные окна, выдерживает ΔP до [color=orange][protodata="WindowDirectional" comp="DeltaPressure" member="MinPressureDelta"/] кПа[/color], после чего начинает трескаться.
+
+  ## Укреплённое стекло и объекты
+  <Box>
+    <GuideEntityEmbed Entity="ReinforcedWindow" Caption=""/>
+    <GuideEntityEmbed Entity="WindowReinforcedDirectional" Caption=""/>
+    <GuideEntityEmbed Entity="WindoorSecure" Caption=""/>
+    <GuideEntityEmbed Entity="ShuttleWindow" Caption=""/>
+  </Box>
+
+  Укреплённое полноразмерное стекло выдерживает ΔP до [color=orange][protodata="ReinforcedWindow" comp="DeltaPressure" member="MinPressureDelta"/] кПа[/color], после чего начинает трескаться.
+
+  Укреплённое стекло в четверть размера выдерживает ΔP до [color=orange][protodata="WindowReinforcedDirectional" comp="DeltaPressure" member="MinPressureDelta"/] кПа[/color], после чего начинает трескаться.
+
+  ## Плазменное/урановое стекло
+  <Box>
+    <GuideEntityEmbed Entity="PlasmaWindow" Caption=""/>
+    <GuideEntityEmbed Entity="PlasmaWindowDirectional" Caption=""/>
+    <GuideEntityEmbed Entity="WindoorPlasma" Caption=""/>
+    <GuideEntityEmbed Entity="UraniumWindow" Caption=""/>
+    <GuideEntityEmbed Entity="UraniumWindowDirectional" Caption=""/>
+    <GuideEntityEmbed Entity="WindoorUranium" Caption=""/>
+  </Box>
+
+  Плазменное и урановое стекло выдерживает ΔP до [color=orange][protodata="PlasmaWindow" comp="DeltaPressure" member="MinPressureDelta"/] кПа[/color], после чего начинает трескаться.
+
+  Плазменное и урановое стекло в четверть размера выдерживает ΔP до [color=orange][protodata="PlasmaWindowDirectional" comp="DeltaPressure" member="MinPressureDelta"/] кПа[/color], после чего начинает трескаться.
+
+  ## Укреплённое плазменное/урановое стекло
+
+  <Box>
+    <GuideEntityEmbed Entity="ReinforcedPlasmaWindow" Caption=""/>
+    <GuideEntityEmbed Entity="PlasmaReinforcedWindowDirectional" Caption=""/>
+    <GuideEntityEmbed Entity="WindoorSecurePlasma" Caption=""/>
+    <GuideEntityEmbed Entity="ReinforcedUraniumWindow" Caption=""/>
+    <GuideEntityEmbed Entity="UraniumReinforcedWindowDirectional" Caption=""/>
+    <GuideEntityEmbed Entity="WindoorSecureUranium" Caption=""/>
+
+  </Box>
+
+  Укреплённое плазменное и урановое стекло выдерживает ΔP до [color=orange][protodata="ReinforcedPlasmaWindow" comp="DeltaPressure" member="MinPressureDelta"/] кПа[/color], после чего начинает трескаться.
+
+  Укреплённое плазменное и урановое стекло в четверть размера выдерживает ΔP до [color=orange][protodata="PlasmaReinforcedWindowDirectional" comp="DeltaPressure" member="MinPressureDelta"/] кПа[/color], после чего начинает трескаться.
+
+</Document>

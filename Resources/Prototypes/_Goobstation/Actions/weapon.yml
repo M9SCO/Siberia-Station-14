@@ -17,7 +17,7 @@
     event: !type:KravMagaActionEvent { }
   - type: KravMagaAction
     configuration: LegSweep
-    name: Leg Sweep
+    name: krav-maga-action-leg-sweep # Orion-Edit: локализация
 
 - type: entity
   parent: BaseAction
@@ -38,7 +38,7 @@
     event: !type:KravMagaActionEvent { }
   - type: KravMagaAction
     configuration: NeckChop
-    name: Neck Chop
+    name: krav-maga-action-neck-chop # Orion-Edit: локализация
     effectTime: 20
 
 - type: entity
@@ -60,6 +60,6 @@
     event: !type:KravMagaActionEvent { }
   - type: KravMagaAction
     configuration: LungPunch
-    name: Lung Punch
+    name: krav-maga-action-lung-punch # Orion-Edit: локализация
     staminaDamage: 40
     effectTime: 10

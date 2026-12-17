@@ -9,7 +9,7 @@
 
 - type: bark
   id: MothSqueak
-  name: Moth Squeak
+  name: bark-name-moth # Orion-Edit
   soundCollection:
     collection: MothSqueakBark
   speciesWhitelist:

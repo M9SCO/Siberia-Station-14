@@ -971,7 +971,7 @@
   suffix: CentComm
   components:
   - type: NavMapBeacon
-    text: CentComm
+    defaultText: station-beacon-centcomm # Orion-Edit: локализация
 
 - type: entity
   parent: DefaultStationBeaconGhost
@@ -979,7 +979,7 @@
   suffix: CentComm Afterhours
   components:
   - type: NavMapBeacon
-    text: Afterhours
+    defaultText: station-beacon-centcomm-afterhours # Orion-Edit: локализация
 
 - type: entity
   parent: DefaultStationBeaconGhost
@@ -987,7 +987,7 @@
   suffix: CentComm Thunder Dome
   components:
   - type: NavMapBeacon
-    text: Thunderdome
+    defaultText: station-beacon-centcomm-thunderdome # Orion-Edit: локализация
 
 - type: entity
   parent: DefaultStationBeaconGhost
@@ -995,4 +995,4 @@
   suffix: CentComm ERT
   components:
   - type: NavMapBeacon
-    text: ERT
+    defaultText: station-beacon-centcomm-ert # Orion-Edit: локализация

@@ -97,3 +97,4 @@ ent-AirlockCentralCommandGlass = { ent-AirlockCommandGlass }
 ent-AirlockStandardGlass = { ent-AirlockGlass }
     .suffix = Сервис
     .desc = { ent-AirlockGlass.desc }
+ent-AirlockXenoborg = шлюз ксеноборгов

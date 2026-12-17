@@ -394,7 +394,7 @@ public sealed partial class StationSystem : SharedStationSystem
 
         if (loud)
         {
-            _chatSystem.DispatchStationAnnouncement(station, $"The station {oldName} has been renamed to {name}.");
+            _chatSystem.DispatchStationAnnouncement(station, Loc.GetString("station-system-renamed-announcement", ("oldName", oldName), ("newName", name))); // Orion-Edit: локализация
         }
 
         RaiseLocalEvent(station, new StationRenamedEvent(oldName, name), true);

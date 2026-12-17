@@ -29,8 +29,8 @@
 
 - type: selectableSet
   id: BibleSet
-  name: The Holy Bible
-  description: Sever any tie, but the ties that bind me to your service and to your heart.
+  name: selectable-set-bible-bible-name # Orion-Edit
+  description: selectable-set-bible-bible-description # Orion-Edit
   sprite:
     sprite: Objects/Specific/Chapel/bible.rsi
     state: icon
@@ -39,8 +39,8 @@
 
 - type: selectableSet
   id: QuaranSet
-  name: The Quaran
-  description: Then which of your Lord’s favours will you ˹humans and jinn˺ both deny?
+  name: selectable-set-bible-quaran-name # Orion-Edit
+  description: selectable-set-bible-quaran-description # Orion-Edit
   sprite:
     sprite: _Goobstation/Objects/Specific/Chapel/allah.rsi
     state: icon
@@ -49,8 +49,8 @@
 
 - type: selectableSet
   id: TanakhSet
-  name: The Tanakh Scrolls
-  description: As you teach, you learn.
+  name: selectable-set-bible-tanakh-name # Orion-Edit
+  description: selectable-set-bible-tanakh-description # Orion-Edit
   sprite:
     sprite: _Goobstation/Wizard/Objects/scroll.rsi
     state: scroll2
@@ -59,8 +59,8 @@
 
 - type: selectableSet
   id: ClockworkSet
-  name: The Clockwork Slab
-  description: A link between you and the Celestial Derelict. It contains information, recites scripture, and is your most vital tool as a Servant.
+  name: selectable-set-bible-clockwork-name # Orion-Edit
+  description: selectable-set-bible-clockwork-description # Orion-Edit
   sprite:
     sprite: _ShitChap/Objects/clockwork_slab.rsi
     state: icon
@@ -69,8 +69,8 @@
 
 - type: selectableSet
   id: BibleVedaSet
-  name: Slavic-Aryan Vedas
-  description: Slavic neopaganisms.
+  name: selectable-set-bible-veda-name # Orion-Edit
+  description: selectable-set-bible-veda-description # Orion-Edit
   sprite:
     sprite: _Goobstation/Objects/Specific/Chapel/veda.rsi
     state: icon
@@ -79,8 +79,8 @@
 
 - type: selectableSet
   id: VelesBookSet
-  name: Book of veles
-  description: Basis and proof of neopagan religiosity.
+  name: selectable-set-bible-veles-book-name # Orion-Edit
+  description: selectable-set-bible-veles-book-description # Orion-Edit
   sprite:
     sprite: _Goobstation/Objects/Specific/Chapel/veles_book.rsi
     state: icon
@@ -89,8 +89,8 @@
 
 - type: selectableSet
   id: BibleDruidSet
-  name: "Druidical tablet"
-  description: "It's the mystery of the druids!"
+  name: selectable-set-bible-druid-name # Orion-Edit
+  description: selectable-set-bible-druid-description # Orion-Edit
   sprite:
     sprite: Objects/Specific/Chapel/mysteryofthedruids.rsi
     state: icon
@@ -99,8 +99,8 @@
 
 - type: selectableSet
   id: BibleCommunistSet
-  name: "Communist Manifesto"
-  description: "Remove the mask of humanity from Capital."
+  name: selectable-set-bible-communist-name # Orion-Edit
+  description: selectable-set-bible-communist-description # Orion-Edit
   sprite:
     sprite: Objects/Specific/Chapel/communistmanifesto.rsi
     state: icon
@@ -109,8 +109,8 @@
 
 - type: selectableSet
   id: BibleSatanicSet
-  name: "Satanic Bible"
-  description: "What could possibly go wrong?"
+  name: selectable-set-bible-satanic-name # Orion-Edit
+  description: selectable-set-bible-satanic-description # Orion-Edit
   sprite:
     sprite: Objects/Specific/Chapel/satanicbible.rsi
     state: icon
@@ -119,8 +119,8 @@
 
 - type: selectableSet
   id: BibleNarsieSet
-  name: "Tome of Nar'sie"
-  description: "What could possibly go wrong with a book covered in blood?"
+  name: selectable-set-bible-narsie-name # Orion-Edit
+  description: selectable-set-bible-narsie-description # Orion-Edit
   sprite:
     sprite: Objects/Specific/Chapel/tomeofnarsie.rsi
     state: icon
@@ -129,8 +129,8 @@
 
 - type: selectableSet
   id: BibleNanoTrasenSet
-  name: "Codex Nanotrasimus"
-  description: "A familiar book containing the Sacred Operating Procedures."
+  name: selectable-set-bible-nano-trasen-name # Orion-Edit
+  description: selectable-set-bible-nano-trasen-description # Orion-Edit
   sprite:
     sprite: Objects/Specific/Chapel/codexnanotrasimus.rsi
     state: icon
@@ -139,8 +139,8 @@
 
 - type: selectableSet
   id: BibleHonkSet
-  name: Mirth of The Honkmother
-  description: "Oh great and glorious Mother, Mistress of Mirth, Matron of Mask and Merriments, Blessed is she amongst us jesters."
+  name: selectable-set-bible-honk-name # Orion-Edit
+  description: selectable-set-bible-honk-description # Orion-Edit
   sprite:
     sprite: Objects/Specific/Chapel/honk.rsi
     state: icon
@@ -149,8 +149,8 @@
 
 - type: selectableSet
   id: BibleRatvarSet
-  name: Tablet of Ratvar
-  description: "A holy relic of the Clockwork Cult, blessed by the Clockwork Justice, Ratvar."
+  name: selectable-set-bible-ratvar-name # Orion-Edit
+  description: selectable-set-bible-ratvar-description # Orion-Edit
   sprite:
     sprite: Objects/Specific/Chapel/ratvartablet.rsi
     state: icon

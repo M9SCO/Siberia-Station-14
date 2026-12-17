@@ -203,7 +203,7 @@ public sealed partial class VirologyMachinesSystem : EntitySystem
                     _popup.PopupEntity(Loc.GetString("vaccinator-toggle-vaccine"), ent);
                 }
             },
-            Text = "Switch Mode",
+            Text = Loc.GetString("vaccinator-verb-switch-mode"), // Orion-Edit: локализация
             Priority = 25,
             Icon = new SpriteSpecifier.Texture(new ResPath("/Textures/Interface/VerbIcons/dot.svg.192dpi.png"))
         };

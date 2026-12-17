@@ -1,0 +1,43 @@
+<!--
+SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+
+<Document>
+  # Мониторинг и управление устройствами
+  Атмосферная сеть охватывает всю станцию, поэтому важно иметь возможность следить за устройствами и управлять ими из одного места.
+
+  С помощью этих систем атмосферный отдел может наблюдать за атмосферой по всей станции и управлять ею.
+
+  <Box>
+    <GuideEntityEmbed Entity="AirAlarm" Caption=""/>
+    <GuideEntityEmbed Entity="AirSensor" Caption=""/>
+  </Box>
+  <Box>
+    ## Воздушные сигнализации
+  </Box>
+  <Box>
+    [color=#999999][italic]Наблюдение за атмосферными устройствами на большой площади и управление ими[italic][/color]
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="ComputerAlert" Caption=""/>
+  </Box>
+  <Box>
+    ## Консоль атмосферной сигнализации
+  </Box>
+  <Box>
+    [color=#999999][italic]Наблюдение за воздушными сигнализациями по всей станции[italic][/color]
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="ComputerAtmosMonitoring" Caption=""/>
+    <GuideEntityEmbed Entity="GasPipeSensor" Caption=""/>
+  </Box>
+  <Box>
+    ## Мониторинг атмосферной сети
+  </Box>
+  <Box>
+    [color=#999999][italic]Наблюдение за целыми сетями труб[italic][/color]
+  </Box>
+
+</Document>

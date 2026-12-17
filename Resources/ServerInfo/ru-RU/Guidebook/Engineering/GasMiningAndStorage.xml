@@ -1,0 +1,70 @@
+<!--
+SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+
+<Document>
+  # Добыча и хранение газов
+  Газы часто расходуются безвозвратно. Улетают ли они в [textlink="космос" link="Spacing"] или сгорают в камере сгорания — станции нужно производить новый газ взамен потерянного.
+  А ещё этот газ нужно хранить — безопасно и эффективно.
+
+  ## Газодобытчики
+  Газодобытчики пополняют запасы газа на станции. Они стоят в газовых хранилищах атмосферного отдела.
+
+  <Box>
+    <GuideEntityEmbed Entity="GasMinerOxygenStation"/>
+    <GuideEntityEmbed Entity="GasMinerNitrogenStation"/>
+  </Box>
+
+  Газодобытчики постоянно производят газ комнатной температуры и выпускают его в окружающую атмосферу. Питание им не требуется, и они никогда не прекращают работу, пока не будет достигнуто заданное [bold]ограничение давления[/bold].
+
+  Подробнее узнать о газодобытчике можно, осмотрев его с помощью [color=yellow][bold][keybind="ExamineEntity"][/bold][/color].
+  Попробуйте осмотреть газодобытчики, показанные выше.
+
+  Газодобытчики делятся на уровни: у более крупных ограничение давления выше, чем у небольших.
+
+  <Box>
+    <GuideEntityEmbed Entity="GasMinerNitrogen" Caption="300 кПа"/>
+    <GuideEntityEmbed Entity="GasMinerNitrogenStation" Caption="1000 кПа"/>
+    <GuideEntityEmbed Entity="GasMinerNitrogenStationLarge" Caption="4500 кПа"/>
+  </Box>
+
+  Если газодобытчик окажется откреплён от станции, его можно закрепить обратно обычным гаечным ключом.
+
+  ## Хранение газа
+  Газовые хранилища служат для хранения газа, произведённого газодобытчиками, и для того, чтобы он был доступен другим процессам. Они находятся в атмосферном отделе.
+
+  <Box>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="ReinforcedPlasmaWindow" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="GasOutletInjector" Rotation="270" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="GasMinerOxygenStation" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="GasPassiveVent" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+  </Box>
+
+  <Box>
+    [color=#999999][italic]Пример небольшого газового хранилища[italic][/color]
+  </Box>
+
+  Различные атмосферные процессы подают газы в газовые хранилища и забирают их оттуда.
+  Например:
+  - Газодобытчик поставляет в газовые хранилища свежий газ, если там есть место.
+  - Сеть переработки закачивает восстановленные газы в газовые хранилища для повторного использования.
+  - Такие системы, как распределительная сеть и камера сгорания, забирают газы из газовых хранилищ.
+
+  Газовые хранилища устроены так, чтобы их содержимое можно было измерить [textlink="газоанализатором" link="AtmosTools"].
+  Поскольку на выходе стоит [textlink="пассивная вентиляция" link="PassiveVent"], [textlink="газоанализатором" link="AtmosTools"] можно измерить состав газа на входе [textlink="насоса" link="Pumps"], который забирает газ из газового хранилища.
+</Document>

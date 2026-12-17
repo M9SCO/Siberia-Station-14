@@ -43,3 +43,6 @@ ent-BoxSurvivalSyndicate = расширенный аварийный запас
 ent-BoxSurvivalSyndicateNitrogen = { ent-BoxSurvivalSyndicate }
     .suffix = Синдикат Азот N2
     .desc = { ent-BoxSurvivalSyndicate.desc }
+ent-BoxSurvivalMilitaryDouble =
+    .desc = Коробка с базовым набором для выживания. Согласно этикетке, содержит двойной баллон повышенной ёмкости.
+    .suffix = Военный O2

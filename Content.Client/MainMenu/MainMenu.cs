@@ -122,7 +122,7 @@ namespace Content.Client.MainMenu
             }
             catch (ArgumentException e)
             {
-                _userInterfaceManager.Popup($"Unable to connect: {e.Message}", "Connection error.");
+                _userInterfaceManager.Popup(Loc.GetString("main-menu-unable-to-connect", ("error", e.Message)), Loc.GetString("main-menu-connection-error-title")); // Orion-Edit: локализация
                 _sawmill.Warning(e.ToString());
                 _netManager.ConnectFailed -= _onConnectFailed;
                 _setConnectingState(false);

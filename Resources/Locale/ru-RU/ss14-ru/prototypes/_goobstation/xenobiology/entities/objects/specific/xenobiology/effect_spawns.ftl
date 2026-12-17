@@ -8,3 +8,7 @@ ent-RNeutralMobSpawner = спавнер случайный нейтрально�
     .desc = { ent-MarkerBase.desc }
 ent-RPassiveMobSpawner = спавнер случайный мирное существо
     .desc = { ent-MarkerBase.desc }
+ent-XenoExtractChronofieldSpawner = спавнер сепийное хронополе
+ent-RandomHostileMobSpawner = спавнер случайный враждебный моб
+ent-RandomNeutralMobSpawner = спавнер случайный нейтральный моб
+ent-RandomPassiveMobSpawner = спавнер случайный мирный моб

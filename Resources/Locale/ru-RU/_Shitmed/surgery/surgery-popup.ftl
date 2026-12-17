@@ -92,3 +92,5 @@ surgery-popup-step-SurgeryStepInsertPlasmaVessel = { $user } вставляет 
 surgery-popup-step-SurgeryStepInsertEggSack = { $user } вставляет яйцевой мешок в { $part } { $target }!
 surgery-popup-step-SurgeryStepXenoTakeSample = { $user } аккуратно удаляет кусочек { $part } { $target }.
 surgery-popup-step-SurgeryStepGraftXenoSample = { $user } прививает ксеноткань к { $part } { $target }!
+surgery-popup-procedure-SurgeryRemoveTongue-step-SurgeryStepRemoveOrgan = { $user } удаляет язык из { $part } у { $target }!
+surgery-popup-procedure-SurgeryInsertTongue-step-SurgeryStepInsertOrgan = { $user } вставляет язык в { $part } у { $target }!

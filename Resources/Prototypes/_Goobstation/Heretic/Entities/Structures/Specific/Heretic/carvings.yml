@@ -112,7 +112,7 @@
 
 - type: runeCarving
   id: GraspingCarving
-  desc: Grasping Carving. When stepped on, causes heavy damage leg damage and stuns the victim for 5 seconds. Has 1 charge.
+  desc: rune-carving-grasping-carving-desc # Orion-Edit
   icon:
     sprite: _Goobstation/Heretic/carvings.rsi
     state: tentacle_rune
@@ -120,7 +120,7 @@
 
 - type: runeCarving
   id: MadCarving
-  desc: Mad Carving. When stepped on, causes heavy stamina damage, blindness, and muteness the victim. Has 2 charges.
+  desc: rune-carving-mad-carving-desc # Orion-Edit
   icon:
     sprite: _Goobstation/Heretic/carvings.rsi
     state: madness_rune
@@ -128,7 +128,7 @@
 
 - type: runeCarving
   id: AlertCarving
-  desc: Alert Carving. A nearly invisible rune that, when stepped on, alerts the carver who triggered it and where, also allowing them to teleport to rune location.
+  desc: rune-carving-alert-carving-desc # Orion-Edit
   icon:
     sprite: _Goobstation/Heretic/carvings.rsi
     state: alert_rune

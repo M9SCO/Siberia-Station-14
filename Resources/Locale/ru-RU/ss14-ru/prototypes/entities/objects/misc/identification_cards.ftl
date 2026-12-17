@@ -127,3 +127,7 @@ ent-SeniorOfficerIDCard = ID-карта инструктора СБ
 ent-UniversalIDCard = универсальная ID-карта
     .desc = ID-карта, которая позволит вам осуществить свои самые сокровенные желания.
     .suffix = Админ
+ent-SyndiOperativeIDCard = ID-карта оперативника Синдиката
+ent-SyndiCorpsmanIDCard = ID-карта санитара Синдиката
+ent-SyndiCommanderIDCard = ID-карта командира Синдиката
+ent-XenoborgIDCard = ID-карта ксеноборга

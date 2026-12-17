@@ -95,7 +95,7 @@
     - GhostOnlyWarp
   - type: WarpPoint
     follow: true
-    location: Ratvar
+    location: warp-point-ratvar # Orion-Edit: локализация
     blacklist:
       tags:
       - GhostOnlyWarp

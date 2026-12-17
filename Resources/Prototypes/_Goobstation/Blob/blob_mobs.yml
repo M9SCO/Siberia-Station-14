@@ -137,7 +137,7 @@
     - type: GhostRole
       name: ghost-role-information-blobbernaut-name
       description: ghost-role-information-blobbernaut-description
-      rules: You are an antagonist, defend your blob core!
+      rules: ghost-role-information-blobbernaut-rules # Orion-Edit: локализация
       mindRoles:
       - MindRoleGhostRoleTeamAntagonist
       raffle:
@@ -267,7 +267,7 @@
     - type: GhostRole
       name: ghost-role-information-blob-name
       description: ghost-role-information-blob-description
-      rules: You are an antagonist, destroy the station!
+      rules: ghost-role-information-blob-rules # Orion-Edit: локализация
       mindRoles:
       - MindRoleGhostRoleSoloAntagonistGoob
     - type: GhostTakeoverAvailable

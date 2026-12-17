@@ -1,0 +1,18 @@
+<!--
+SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+
+<Document>
+# СРП службы безопасности
+Это список СРП, которым должны следовать сотрудники службы безопасности. Как уже говорилось, это [bold]не контрольные списки[/bold] — относитесь к ним как к руководящим указаниям.
+
+К сведению: [color=#ba292c][bold]офицер СБ[/bold][/color] и [color=#ba292c][bold]кадет СБ[/bold][/color] для удобства объединены в одну статью.
+
+В этом отделе есть статьи для следующих должностей; [color=#1b67a5][bold]глава службы безопасности[/bold][/color] — глава отдела, а [color=#ba292c][bold]смотритель[/bold][/color] командует под его началом:
+- [textlink="Глава службы безопасности" link="HeadOfSecurity SOP"]
+- [textlink="Смотритель" link="Warden SOP"]
+- [textlink="Следователь" link="Detective SOP"]
+- [textlink="Офицер СБ" link="OfficerCadet SOP"]
+- [textlink="Кадет СБ" link="OfficerCadet SOP"]
+
+</Document>

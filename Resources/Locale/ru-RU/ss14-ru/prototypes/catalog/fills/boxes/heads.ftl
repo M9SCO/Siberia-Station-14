@@ -1,0 +1,9 @@
+ent-BoxCaptainCircuitboards = сумка для схем мостика
+ent-BoxCECircuitboards = сумка для инженерных схем
+ent-BoxCMOCircuitboards = сумка для медицинских схем
+ent-BoxHoPCircuitboards = сумка для схем главы персонала
+ent-BoxHoPStamps = коробка печатей главы персонала
+ent-BoxHoSCircuitboards = сумка для схем службы безопасности
+ent-BoxQMCircuitboards = сумка для схем отдела снабжения
+ent-BoxQMStamps = коробка печатей квартирмейстера
+ent-BoxRDCircuitboards = сумка для научных схем

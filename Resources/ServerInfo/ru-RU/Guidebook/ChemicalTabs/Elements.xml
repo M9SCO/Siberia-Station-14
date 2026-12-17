@@ -1,0 +1,13 @@
+<!--
+SPDX-License-Identifier: MIT
+-->
+
+<Document>
+
+# Элементы
+
+В этом списке собраны все базовые реагенты, из которых создаются другие химикаты.
+
+<GuideReagentGroupEmbed Group="Elements"/>
+
+</Document>

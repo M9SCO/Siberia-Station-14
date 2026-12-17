@@ -1,0 +1,24 @@
+<!--
+SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+
+<Document>
+# Технологии
+
+У каждой технологии есть стоимость и требование к уровню, которые нужно выполнить, чтобы её исследовать. Открытие технологий добавляет разнообразные рецепты, которые можно печатать на различных латах.
+
+Ниже перечислены технологии и дисциплины, к которым они относятся.
+
+## Промышленность
+<GuideTechDisciplineEmbed Discipline="Industrial"/>
+
+## Арсенал
+<GuideTechDisciplineEmbed Discipline="Arsenal"/>
+
+## Экспериментальное
+<GuideTechDisciplineEmbed Discipline="Experimental"/>
+
+## Обслуживание персонала
+<GuideTechDisciplineEmbed Discipline="CivilianServices"/>
+
+</Document>

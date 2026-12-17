@@ -11,7 +11,7 @@
     - type: GhostRole
       name: ghost-role-information-blob-name
       description: ghost-role-information-blob-description
-      rules: You are an antagonist, destroy the station!
+      rules: ghost-role-information-blob-rules # Orion-Edit: локализация
       mindRoles:
       - MindRoleGhostRoleSoloAntagonistGoob
       raffle:
@@ -92,12 +92,12 @@
 #        shader: unshaded
       - state: blob_core_overlay
   - type: WarpPoint
-    location: blob core
+    location: warp-point-blob-core # Orion-Edit: локализация
   - type: GhostRole
     prob: 1
     name: ghost-role-information-blob-name
     description: ghost-role-information-blob-description
-    rules: You are an antagonist, destroy the station!
+    rules: ghost-role-information-blob-rules # Orion-Edit: локализация
     mindRoles:
     - MindRoleGhostRoleSoloAntagonistGoob
     reregister: false

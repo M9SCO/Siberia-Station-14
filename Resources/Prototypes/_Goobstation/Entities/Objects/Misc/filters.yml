@@ -103,12 +103,12 @@
   - type: ItemSlots
     slots:
       combined_filter_a:
-        name: Filter A
+        name: item-slot-name-filter-a # Orion-Edit: локализация
         whitelist:
           components:
           - AutomationFilter
       combined_filter_b:
-        name: Filter B
+        name: item-slot-name-filter-b # Orion-Edit: локализация
         whitelist:
           components:
           - AutomationFilter

@@ -34,7 +34,7 @@
 
 - type: combo
   id: SleepingCarpGnashingTeeth
-  name: Gnashing Teeth
+  name: martial-arts-combo-SleepingCarpGnashingTeeth # Orion-Edit
   martialArtsForm: SleepingCarp
   attacks:
   - Harm
@@ -45,7 +45,7 @@
 
 - type: combo
   id: SleepingCarpKneeHaul
-  name: Knee Haul
+  name: martial-arts-combo-SleepingCarpKneeHaul # Orion-Edit
   martialArtsForm: SleepingCarp
   attacks:
   - Harm
@@ -57,7 +57,7 @@
 
 - type: combo
   id: SleepingCarpCrashingWaves
-  name: Crashing Waves
+  name: martial-arts-combo-SleepingCarpCrashingWaves # Orion-Edit
   martialArtsForm: SleepingCarp
   attacks:
   - Harm

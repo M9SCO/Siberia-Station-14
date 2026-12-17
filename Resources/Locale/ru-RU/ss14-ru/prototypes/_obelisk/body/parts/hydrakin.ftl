@@ -1,0 +1,12 @@
+ent-PartHydrakin = часть тела гидракина
+ent-TorsoHydrakin = торс гидракина
+ent-HeadHydrakin = голова гидракина
+ent-GroinHydrakin = пах гидракина
+ent-LeftArmHydrakin = левая рука гидракина
+ent-RightArmHydrakin = правая рука гидракина
+ent-LeftHandHydrakin = левая кисть гидракина
+ent-RightHandHydrakin = правая кисть гидракина
+ent-LeftLegHydrakin = левая нога гидракина
+ent-RightLegHydrakin = правая нога гидракина
+ent-LeftFootHydrakin = левая стопа гидракина
+ent-RightFootHydrakin = правая стопа гидракина

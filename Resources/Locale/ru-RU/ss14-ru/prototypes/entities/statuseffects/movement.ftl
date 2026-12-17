@@ -12,3 +12,5 @@ ent-StatusEffectFriction = трение
     .desc = { ent-MobStatusEffectDebuff.desc }
 ent-StatusEffectStunned = оглушение
     .desc = { ent-MobStatusEffectDebuff.desc }
+ent-StatusEffectSpeed = скорость
+ent-ReagentSpeedStatusEffect = скорость от реагента

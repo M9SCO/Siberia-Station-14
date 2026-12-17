@@ -420,6 +420,10 @@ public abstract partial class SharedMartialArtsSystem : EntitySystem
     {
         if (!_netManager.IsServer)
             return;
+        // Orion-Edit-Start: combo names are loc keys now; already localized text passes through unchanged
+        if (Loc.TryGetString(comboName, out var locComboName))
+            comboName = locComboName;
+        // Orion-Edit-End
         var userName = Identity.Entity(user, EntityManager);
         var targetName = Identity.Entity(target, EntityManager);
         _popupSystem.PopupEntity(Loc.GetString("martial-arts-action-sender",

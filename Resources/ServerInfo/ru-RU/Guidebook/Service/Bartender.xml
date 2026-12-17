@@ -1,0 +1,32 @@
+<!--
+SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+
+<Document>
+# Бармен
+Работа у бармена довольно простая: подавать напитки. К вам будут подходить и заказывать выпивку, а ваша задача — просто вручить её посетителю.
+
+[textlink="Нажмите здесь, чтобы увидеть полный список напитков." link="Drinks"]
+
+<Box>
+Ингредиенты для напитков можно найти в разных местах:
+</Box>
+<Box>
+<GuideEntityEmbed Entity="BoozeDispenser"/>
+<GuideEntityEmbed Entity="SodaDispenser"/>
+<GuideEntityEmbed Entity="VendingMachineBooze"/>
+</Box>
+
+<Box>
+Не забудьте про посуду, в которой их подавать!
+</Box>
+<Box>
+<GuideEntityEmbed Entity="DrinkGlass" Caption="Стакан"/>
+<GuideEntityEmbed Entity="DrinkGlassCoupeShaped"/>
+<GuideEntityEmbed Entity="DrinkShotGlass"/>
+<GuideEntityEmbed Entity="DrinkShaker"/>
+<GuideEntityEmbed Entity="DrinkJigger"/>
+</Box>
+
+Список всех напитков, которые у вас могут заказать, находится в разделе «Таблицы и референсы».
+</Document>

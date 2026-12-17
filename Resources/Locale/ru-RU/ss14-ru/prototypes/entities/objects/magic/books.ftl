@@ -23,3 +23,6 @@ ent-FireballSpellbook = книга заклинания огненный шар
     .desc = { ent-BaseSpellbook.desc }
 ent-ScrollRunes = свиток рун
     .desc = { ent-BaseSpellbook.desc }
+ent-WizardsGrimoireDebug =
+    .desc = Тяжёлый том, содержащий сложные магические формулы для подготовки заклинаний и призыва сверхъестественного снаряжения. Кто-то написал на внутренней стороне обложки: «ТОЛЬКО ДЛЯ ЭКСПЕРИМЕНТОВ».
+    .suffix = Маг, ДЕБАГ

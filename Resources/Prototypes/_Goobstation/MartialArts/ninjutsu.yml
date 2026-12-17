@@ -26,7 +26,7 @@
 
 - type: combo
   id: BiteTheDust
-  name: Bite The Dust
+  name: martial-arts-combo-BiteTheDust # Orion-Edit
   martialArtsForm: Ninjutsu
   attacks:
   - Harm
@@ -39,7 +39,7 @@
 
 - type: combo
   id: DirtyKill
-  name: Dirty Kill
+  name: martial-arts-combo-DirtyKill # Orion-Edit
   martialArtsForm: Ninjutsu
   attacks:
   - Disarm

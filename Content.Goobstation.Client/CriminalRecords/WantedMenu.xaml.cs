@@ -87,8 +87,8 @@ public sealed partial class WantedMenu : FancyWindow
     private void PopulateRecordContainer(GeneralStationRecord stationRecord, CriminalRecord criminalRecord)
     {
         var specifier = new SpriteSpecifier.Rsi(new ResPath("Interface/Misc/job_icons.rsi"), "Unknown");
-        PersonName.Text = stationRecord.Name ?? "Unknown";
-        PersonJob.Text = stationRecord.JobTitle ?? "Unknown";
+        PersonName.Text = stationRecord.Name ?? Loc.GetString("generic-unknown-title"); // Orion-Edit: локализация
+        PersonJob.Text = stationRecord.JobTitle ?? Loc.GetString("generic-unknown-title"); // Orion-Edit: локализация
 
         if (_prototypeManager.TryIndex<JobIconPrototype>(stationRecord.JobIcon, out var proto))
             PersonJobIcon.Texture = _spriteSystem.Frame0(proto.Icon);
