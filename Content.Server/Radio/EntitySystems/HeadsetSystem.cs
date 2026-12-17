@@ -7,6 +7,8 @@ using Content.Shared.Chat;
 using Content.Shared.Inventory.Events;
 using Content.Shared.Radio;
 using Content.Shared.Radio.EntitySystems;
+using Content.Shared._Siberia.Radio; // Siberia
+using Robust.Shared.Audio; // Siberia
 using Robust.Shared.Network;
 using Robust.Shared.Player;
 using Content.Shared.Whitelist;
@@ -104,6 +106,9 @@ public sealed class HeadsetSystem : SharedHeadsetSystem
         }
     }
 
+    // Siberia: Radio sounds
+    private static readonly SoundSpecifier DefaultRadioSound = new SoundPathSpecifier("/Audio/_Siberia/Radio/basic.ogg");
+
     private void OnHeadsetReceive(EntityUid uid, HeadsetComponent component, ref RadioReceiveEvent args)
     {
         // TODO: change this when a code refactor is done
@@ -127,6 +132,17 @@ public sealed class HeadsetSystem : SharedHeadsetSystem
                 Message = canUnderstand ? args.OriginalChatMsg : args.LanguageObfuscatedChatMsg
             };
             _netMan.ServerSendMessage(msg, actor.PlayerSession.Channel);
+
+            // Siberia-Start: Radio sounds
+            if ((args.Channel.OnSendSound ?? DefaultRadioSound) is SoundPathSpecifier sound)
+            {
+                RaiseNetworkEvent(new PlayRadioSoundEvent
+                {
+                    Path = sound.Path.ToString(),
+                    Params = sound.Params,
+                }, actor.PlayerSession.Channel);
+            }
+            // Siberia-End
         }
         // Einstein Engines - Language end
     }

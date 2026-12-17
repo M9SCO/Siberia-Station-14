@@ -124,7 +124,7 @@
     shotsPerBurst: 4
     fireRate: 6.5
     soundGunshot:
-      path: /Audio/_Goobstation/Weapons/Guns/Gunshots/thock.ogg
+      path: /Audio/_Siberia/Weapons/Guns/Rifles/ak47.ogg # Siberia
   - type: ChamberMagazineAmmoProvider
     soundRack:
       path: /Audio/Weapons/Guns/Cock/ltrifle_cock.ogg

@@ -68,6 +68,12 @@ public sealed partial class AudioTab : Control
             SliderVolumeVoiceChat,
             0, 2); // Goobstation - Voice chat
 
+        // Siberia - Radio sounds
+        Control.AddOptionPercentSlider(
+            CCVars.RadioVolume,
+            SliderVolumeRadio,
+            scale: ContentAudioSystem.RadioMultiplier);
+
         // Goobstation - Highlight Chat Ping/Audio!
         Control.AddOptionPercentSlider(
             CCVars.ChatHighlightVolume,

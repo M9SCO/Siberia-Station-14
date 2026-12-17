@@ -99,6 +99,8 @@
       map: ["enum.GunVisualLayers.Base"]
     - state: mag-3
       map: ["enum.GunVisualLayers.Mag"]
+  - type: Gun # Siberia
+    soundGunshot: /Audio/_Siberia/Weapons/Guns/Rifles/ak47.ogg
   - type: MagazineVisuals
     magState: mag
     steps: 4
@@ -130,7 +132,7 @@
       availableModes:
         - FullAuto
       soundGunshot:
-        path: /Audio/Weapons/Guns/Gunshots/lmg.ogg
+        path: /Audio/_Siberia/Weapons/Guns/Rifles/ak47.ogg # Siberia
       soundEmpty:
         path: /Audio/Weapons/Guns/Empty/lmg_empty.ogg
     - type: Sprite

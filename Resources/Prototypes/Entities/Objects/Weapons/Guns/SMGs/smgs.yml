@@ -32,6 +32,8 @@
     - FullAuto
     soundGunshot:
       path: /Audio/Weapons/Guns/Gunshots/smg.ogg
+    soundEmpty: # Siberia
+      path: /Audio/_Siberia/Weapons/Guns/Rifles/rifle_empty.ogg
     defaultDirection: 1, 0
   - type: ChamberMagazineAmmoProvider
     soundRack:
@@ -109,7 +111,7 @@
   - type: Gun
     fireRate: 10
     soundGunshot:
-      path: /Audio/Weapons/Guns/Gunshots/atreides.ogg
+      path: /Audio/_Siberia/Weapons/Guns/SMGs/mp7.ogg # Siberia
   - type: MagazineVisuals
     magState: mag
     steps: 1
@@ -227,7 +229,7 @@
       fireRate: 6
       burstFireRate: 18
       soundGunshot:
-        path: /Audio/Weapons/Guns/Gunshots/atreides.ogg
+        path: /Audio/_Siberia/Weapons/Guns/SMGs/mp7.ogg # Siberia
       selectedMode: Burst
       availableModes:
       - Burst

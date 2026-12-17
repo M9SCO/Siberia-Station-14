@@ -6,6 +6,9 @@
   keycode: ";"
   frequency: 1459
   color: "#2cdb2c"
+  # Siberia: Radio sounds
+  onSendSound:
+    path: /Audio/_Siberia/Radio/common.ogg
 
 - type: radioChannel
   id: CentCom
@@ -14,6 +17,9 @@
   frequency: 1337
   color: "#2681a5"
   longRange: true
+  # Siberia: Radio sounds
+  onSendSound:
+    path: /Audio/_Siberia/Radio/cc.ogg
 
 - type: radioChannel
   id: Command
@@ -21,6 +27,9 @@
   keycode: 'к' # Orion-Edit
   frequency: 1353
   color: "#fcdf03"
+  # Siberia: Radio sounds
+  onSendSound:
+    path: /Audio/_Siberia/Radio/command.ogg
 
 - type: radioChannel
   id: Engineering
@@ -28,6 +37,9 @@
   keycode: 'и' # Orion-Edit
   frequency: 1357
   color: "#ff733c"
+  # Siberia: Radio sounds
+  onSendSound:
+    path: /Audio/_Siberia/Radio/eng.ogg
 
 - type: radioChannel
   id: Medical
@@ -35,6 +47,9 @@
   keycode: 'м' # Orion-Edit
   frequency: 1355
   color: "#57b8f0"
+  # Siberia: Radio sounds
+  onSendSound:
+    path: /Audio/_Siberia/Radio/med.ogg
 
 - type: radioChannel
   id: Science
@@ -42,6 +57,9 @@
   keycode: 'н' # Orion-Edit
   frequency: 1351
   color: "#cd7ccd"
+  # Siberia: Radio sounds
+  onSendSound:
+    path: /Audio/_Siberia/Radio/science.ogg
 
 - type: radioChannel
   id: Security
@@ -49,6 +67,9 @@
   keycode: 'о' # Orion-Edit
   frequency: 1359
   color: "#ff4242"
+  # Siberia: Radio sounds
+  onSendSound:
+    path: /Audio/_Siberia/Radio/security.ogg
 
 - type: radioChannel
   id: Service
@@ -56,6 +77,9 @@
   keycode: 'с' # Orion-Edit
   frequency: 1349
   color: "#539c00"
+  # Siberia: Radio sounds
+  onSendSound:
+    path: /Audio/_Siberia/Radio/service.ogg
 
 - type: radioChannel
   id: Supply
@@ -63,6 +87,9 @@
   keycode: 'п' # Orion-Edit
   frequency: 1347
   color: "#b48b57"
+  # Siberia: Radio sounds
+  onSendSound:
+    path: /Audio/_Siberia/Radio/cargo.ogg
 
 - type: radioChannel
   id: Syndicate
@@ -71,6 +98,9 @@
   frequency: 1213
   color: "#8f4a4b"
   longRange: true
+  # Siberia: Radio sounds
+  onSendSound:
+    path: /Audio/_Siberia/Radio/syndie.ogg
 
 - type: radioChannel
   id: Handheld
@@ -80,6 +110,9 @@
   # long range since otherwise it'd defeat the point of a handheld radio independent of telecomms
   longRange: true
   showFrequency: true # Frontier
+  # Siberia: Radio sounds
+  onSendSound:
+    path: /Audio/_Siberia/Radio/handheld.ogg
 
 - type: radioChannel
   id: Binary

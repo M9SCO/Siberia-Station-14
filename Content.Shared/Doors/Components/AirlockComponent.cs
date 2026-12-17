@@ -39,6 +39,20 @@ public sealed partial class AirlockComponent : Component
     [DataField]
     public SoundSpecifier EmergencyOffSound = new SoundPathSpecifier("/Audio/Machines/airlock_emergencyoff.ogg");
 
+    // Siberia-Start: pry sounds
+    /// <summary>
+    /// Sound to play instead of the usual one when the airlock is pried open.
+    /// </summary>
+    [DataField]
+    public SoundSpecifier? ForceOpenSound;
+
+    /// <summary>
+    /// Sound to play instead of the usual one when the airlock is pried closed.
+    /// </summary>
+    [DataField]
+    public SoundSpecifier? ForceCloseSound;
+    // Siberia-End
+
     /// <summary>
     /// Pry modifier for a powered airlock.
     /// Most anything that can pry powered has a pry speed bonus,
