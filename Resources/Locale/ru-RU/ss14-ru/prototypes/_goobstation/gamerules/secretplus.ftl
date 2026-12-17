@@ -6,3 +6,7 @@ ent-SecretPlusLow = { ent-SecretPlusMid }
     .desc = { ent-SecretPlusMid.desc }
 ent-SecretPlusRampingMid = { ent-SecretPlusMid }
     .desc = { ent-SecretPlusMid.desc }
+ent-SecretPlusHigh =
+    .desc = { "" }
+ent-SecretPlusLowpop =
+    .desc = { "" }

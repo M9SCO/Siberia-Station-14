@@ -1,0 +1,2 @@
+ent-Gangwars =
+    .desc = { "" }

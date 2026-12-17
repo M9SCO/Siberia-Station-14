@@ -30,5 +30,5 @@ ent-XenoborgCircuitBoard = плата законов (Ксеноборг)
 ent-MothershipCircuitBoard = плата законов (Ядро материнского корабля)
     .desc = Электронная плата, хранящая набор законов 'Ядро материнского корабля'.
     .suffix = Адмем
-ent-BaseSiliconLawboard =
+ent-BaseSiliconLawboard = { ent-BaseElectronics }
     .desc = Электронная плата, хранящая набор законов синтетиков.

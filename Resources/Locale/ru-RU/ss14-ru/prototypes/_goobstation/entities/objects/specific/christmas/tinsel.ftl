@@ -1,8 +1,11 @@
 ent-SpawnerChristmasTinselWhite = спавнер белая рожденственская мишура
+    .suffix = Белый
     .desc = { ent-MarkerBase.desc }
 ent-SpawnerChristmasTinselRed = спавнер красная рожденственская мишура
+    .suffix = Красный
     .desc = { ent-MarkerBase.desc }
 ent-SpawnerChristmasTinselBlue = спавнер синяя рожденственская мишура
+    .suffix = Синий
     .desc = { ent-MarkerBase.desc }
 ent-ChristmasTinselWhite1 = белая рожденственская мишура
     .desc = Немного белой мишуры. Чуть блестит.
@@ -41,4 +44,5 @@ ent-ChristmasTinselBlue5 = { ent-ChristmasTinselBlue1 }
 ent-ChristmasTinselBlue6 = { ent-ChristmasTinselBlue1 }
     .desc = { ent-ChristmasTinselBlue1.desc }
 ent-SpawnerChristmasTinselRandom = спавнер рождественская мишура
+    .desc = { ent-MarkerBase.desc }
     .suffix = Случайный

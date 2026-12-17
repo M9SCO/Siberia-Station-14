@@ -1,2 +1,15 @@
 ent-SpawnerChristmasPresent100 = спавнер рождественский подарок
+    .desc = { ent-MarkerBase.desc }
     .suffix = 100% безумный
+ent-SpawnerChristmasPresent50 = { ent-SpawnerChristmasPresent100 }
+    .desc = { "" }
+    .suffix = 50% безумный
+ent-SpawnerChristmasPresent33 = { ent-SpawnerChristmasPresent100 }
+    .desc = { "" }
+    .suffix = 33% безумный
+ent-SpawnerChristmasPresent20 = { ent-SpawnerChristmasPresent100 }
+    .desc = { "" }
+    .suffix = 20% безумный
+ent-SpawnerChristmasPresent10 = { ent-SpawnerChristmasPresent100 }
+    .desc = { "" }
+    .suffix = 10% безумный

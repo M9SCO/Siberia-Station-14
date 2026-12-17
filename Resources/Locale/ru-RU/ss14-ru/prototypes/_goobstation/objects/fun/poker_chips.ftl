@@ -1,2 +1,14 @@
 ent-PokerChips = покерные фишки
     .desc = Игрушечные деньги для взрослых.
+ent-PokerChips10 = { ent-PokerChips }
+    .desc = { ent-PokerChips.desc }
+    .suffix = 10
+ent-PokerChips50 = { ent-PokerChips }
+    .desc = { ent-PokerChips.desc }
+    .suffix = 50
+ent-PokerChips100 = { ent-PokerChips }
+    .desc = { ent-PokerChips.desc }
+    .suffix = 100
+ent-PokerChips500 = { ent-PokerChips }
+    .desc = { ent-PokerChips.desc }
+    .suffix = 500

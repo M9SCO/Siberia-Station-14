@@ -11,3 +11,6 @@ ent-ClothingModsuitBootsPraetorian = ботинки скафандра "Прет
 ent-SuitStoragePraetorian = { ent-SuitStorageBase }
     .suffix = модульный скафандр "Преторианец", Синий Щит
     .desc = { ent-SuitStorageBase.desc }
+ent-ClothingModsuitPraetorianFilled = { ent-ClothingModsuitPraetorian }
+    .desc = { ent-ClothingModsuitPraetorian.desc }
+    .suffix = Заполненный

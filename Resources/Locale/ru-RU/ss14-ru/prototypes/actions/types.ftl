@@ -70,3 +70,5 @@ ent-ActionShootWater = Брызнуть водой!
     .desc = Обрызгайте водой своих врагов.
 ent-ActionIntrinsicStore = Магазин
     .desc = Открывает магазин.
+ent-ActionChangeVoiceMaskImplant = { ent-ActionChangeVoiceMask }
+    .desc = { ent-ActionChangeVoiceMask.desc }

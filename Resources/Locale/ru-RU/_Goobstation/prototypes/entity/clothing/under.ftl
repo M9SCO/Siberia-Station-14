@@ -5,3 +5,4 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 
 ent-ClothingUnderSocksCoder = носки linq
+    .desc = Время кодить, сёстры!!11!

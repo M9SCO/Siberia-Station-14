@@ -7,6 +7,6 @@ ent-PKAUpgradeRange = набор улучшения протокинетики (
 ent-PKAUpgradeFireRate = набор улучшения протокинетики (скорострельность)
     .desc = { ent-BasePKAUpgrade.desc }
 ent-PKAUpgradePressure = набор улучшения протокинетики (давление)
-    .desc = { ent-BaseSyndicateContraband.desc }
+    .desc = { ent-BasePKAUpgrade.desc }
 ent-PKAUpgradeSpace = набор улучшения протокинетики (космос)
     .desc = { ent-BasePKAUpgrade.desc }

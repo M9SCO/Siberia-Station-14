@@ -16,3 +16,5 @@ ent-ColossusSurviveObjective = УСТОЯТЬ
     .desc = Устоять до конца всего сущего.
 ent-ColossusEffigyObjective = ПРИЗВАТЬ
     .desc = Призовите Идола Энтропии.
+ent-CosmicConversionObjective =
+    .desc = { "" }

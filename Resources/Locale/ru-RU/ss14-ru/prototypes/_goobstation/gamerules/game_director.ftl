@@ -4,3 +4,7 @@ ent-CombatDynamic = { ent-GameDirector }
     .desc = { ent-GameDirector.desc }
 ent-CalmDynamic = { ent-GameDirector }
     .desc = { ent-GameDirector.desc }
+ent-ChaoticDynamic =
+    .desc = { "" }
+ent-ClassicDynamic =
+    .desc = { "" }

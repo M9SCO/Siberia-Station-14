@@ -51,3 +51,4 @@ ent-CardStool = картонный стул
 ent-WoodenBench = деревянная скамейка
     .desc = Получили занозу? По крайней мере, она экологически чистая.
 ent-ChairXeno = стул ксено
+    .desc = { ent-SeatBase.desc }

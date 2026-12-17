@@ -42,3 +42,6 @@ ent-ClothingModsuitCaptainPowerCell = { ent-ClothingModsuitCaptain }
     .desc = { ent-ClothingModsuitCaptain.desc }
 ent-ClothingModsuitBrigMed = контроллер скафандра MOD бригмедика
     .desc = Крепкий блок управления модульным скафандром, чтобы лечить коммуняк в космосе.
+ent-ClothingModsuitBrigMedPowerCell = { ent-ClothingModsuitBrigMed }
+    .desc = { ent-ClothingModsuitBrigMed.desc }
+    .suffix = Батарея высокой ёмкости

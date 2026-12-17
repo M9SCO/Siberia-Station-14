@@ -64,3 +64,6 @@ ent-TableCounterMetal = металлическая стойка
     .desc = Отличное место, чтобы пропустить стаканчик.
 ent-TableXeno = стол ксено
     .desc = Столовое серебро я бы на него класть не стал.
+ent-TableFancySkyBlue = { ent-TableFancyBase }
+    .desc = { ent-TableFancyBase.desc }
+    .suffix = Небесно-голубой

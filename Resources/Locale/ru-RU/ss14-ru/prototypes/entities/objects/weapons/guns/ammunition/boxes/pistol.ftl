@@ -1,10 +1,10 @@
 ent-BaseMagazineBoxPistol = коробка патронов (9мм авто)
     .desc = { ent-BaseItem.desc }
 ent-MagazineBoxPistol = коробка патронов (9мм авто)
-    .desc = { ent-BaseMagazineBoxPistol.desc }
+    .desc = Картонная коробка пистолетных патронов. Предназначена для обычных кинетических боеприпасов.
 ent-MagazineBoxPistolPractice = коробка патронов (9мм учебные)
-    .desc = { ent-BaseMagazineBoxPistol.desc }
+    .desc = Картонная коробка пистолетных патронов. Предназначена для безвредных учебных боеприпасов.
 ent-MagazineBoxPistolIncendiary = коробка патронов (9мм зажигательные)
-    .desc = { ent-BaseMagazineBoxPistol.desc }
+    .desc = Картонная коробка пистолетных патронов. Предназначена для самовоспламеняющихся зажигательных боеприпасов.
 ent-MagazineBoxPistolUranium = коробка патронов (9мм урановые)
-    .desc = { ent-BaseMagazineBoxPistol.desc }
+    .desc = Картонная коробка пистолетных патронов. Предназначена для экзотических боеприпасов с урановым сердечником.

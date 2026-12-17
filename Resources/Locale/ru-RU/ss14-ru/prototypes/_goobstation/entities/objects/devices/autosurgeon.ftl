@@ -29,3 +29,4 @@ ent-AutosurgeonJumpstarter = автооперация синдиката (сер
 ent-AutosurgeonSandevistan = автооперация синдиката (сандевистан)
     .desc = { ent-BaseAutosurgeonSyndicate.desc }
 ent-AutosurgeonStatvekaSandevistan = автооперация синдиката (сандевистан "Статвека")
+    .desc = { ent-BaseAutosurgeonSingle.desc }

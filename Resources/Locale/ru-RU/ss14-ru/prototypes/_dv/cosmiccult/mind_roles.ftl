@@ -3,3 +3,4 @@ ent-MindRoleCosmicCult = Роль Космического культиста
 ent-MindRoleCosmicAscended = Роль Астрального вознесённого
     .desc = { ent-BaseMindRoleAntag.desc }
 ent-MindRoleCosmicColossus = Роль колосса
+    .desc = { ent-BaseMindRole.desc }

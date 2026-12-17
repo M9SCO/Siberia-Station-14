@@ -36,3 +36,5 @@ ent-SlasherSpawn = { ent-BaseGameRule }
     .desc = { ent-BaseGameRule.desc }
 ent-SantaClausSpawn = { ent-BaseGameRule }
     .desc = { ent-BaseGameRule.desc }
+ent-SantaClausSpawnChristmasDay =
+    .desc = { "" }

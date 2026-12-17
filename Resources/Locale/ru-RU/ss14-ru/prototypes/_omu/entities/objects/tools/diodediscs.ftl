@@ -3,4 +3,6 @@ ent-DiodeDiscElectroDisruptive = диодный диск "Электро-раз�
 ent-DiodeDiscElectroBehavioural = диодный диск "Электро-поведенческий"
     .desc = Диодный диск для установки в эмиттер. Этот вызывает в суперматерии каскадное событие причинности, которое наносит ей урон, но значительно повышает выход энергии. А ещё он положительно влияет на здоровье пациентов!
 ent-EmitterBoltElectroDisruptive = заряд эмиттера
+    .desc = { ent-BaseBullet.desc }
 ent-EmitterBoltElectroBehavioural = заряд эмиттера
+    .desc = { ent-BaseBullet.desc }

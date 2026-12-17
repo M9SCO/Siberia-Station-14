@@ -36,3 +36,4 @@ ent-SurveillanceCameraWirelessRouterEntertainment = { ent-SurveillanceCameraWire
     .suffix = Развлекательный
     .desc = { ent-SurveillanceCameraWirelessRouterBase.desc }
 ent-SurveillanceCameraWirelessRouterXenoborg = беспроводной маршрутизатор камер ксеноборгов
+    .desc = { ent-SurveillanceCameraWirelessRouterBase.desc }

@@ -1,8 +1,16 @@
 ent-BorgModuleStickyGrenadeLauncher = модуль борга с гранатомётом липких гранат
+    .desc = { ent-BaseBorgModule.desc }
 ent-BorgModuleSyndicateDoorControl = модуль борга управления шлюзами
+    .desc = { ent-BaseBorgModule.desc }
 ent-BorgModuleSyndicateJammer = глушащий модуль борга
+    .desc = { ent-BaseBorgModule.desc }
 ent-BorgModuleSyndicateDartgun = модуль борга с дротикомётом
+    .desc = { ent-BaseBorgModule.desc }
 ent-BorgModuleSyndicateTopical = модуль борга наружных препаратов
+    .desc = { ent-BaseBorgModule.desc }
 ent-BorgModuleSyndicateSurgery = хирургический модуль борга
+    .desc = { ent-BaseBorgModule.desc }
 ent-BorgModuleSyndicateRescue = спасательный модуль борга
+    .desc = { ent-BaseBorgModule.desc }
 ent-BorgModuleSyndicateChameleonProjector = модуль борга с маскировочным проектором
+    .desc = { ent-BaseBorgModule.desc }

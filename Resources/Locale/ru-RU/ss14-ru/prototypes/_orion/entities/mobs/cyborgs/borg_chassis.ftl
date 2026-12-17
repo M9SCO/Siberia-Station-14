@@ -1,6 +1,11 @@
 ent-BorgChassisGenericBugborg = борг "жук"
+    .desc = { ent-BaseBorgChassisNotIonStormable.desc }
 ent-BorgChassisMiningBugborg = борг-шахтёр "жук"
+    .desc = { ent-BaseBorgChassisNotIonStormable.desc }
 ent-BorgChassisEngineerBug = борг-инженер "жук"
 ent-BorgChassisServiceSlenderbug = борг-официант "жук-слендер"
+    .desc = { ent-BaseBorgChassisNotIonStormable.desc }
 ent-BorgChassisServiceBugtractor = борг-официант "жук-трактор"
+    .desc = { ent-BaseBorgChassisNotIonStormable.desc }
 ent-BorgChassisServiceBugdj = борг-уборщик "жук"
+    .desc = { ent-BaseBorgChassisNotIonStormable.desc }

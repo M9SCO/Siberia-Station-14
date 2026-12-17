@@ -1,7 +1,9 @@
 ent-WeaponCudgelBase = базовая палица
     .desc = Кусок дерева, обтёсанный для удобного хвата. Любимец первобытных охотников, идеален для варварских разрушений!
 ent-WeaponCudgelWood = деревянная палица
+    .desc = { ent-WeaponCudgelBase.desc }
 ent-WeaponCudgelAshwood = палица из пепельного дерева
+    .desc = { ent-WeaponCudgelBase.desc }
 ent-IncompleteWoodCudgel = незавершённая деревянная палица
     .desc = Несколько скреплённых вместе досок.
 ent-IncompleteAshwoodCudgel = незавершённая палица из пепельного дерева

@@ -70,3 +70,4 @@ ent-DeathRattleImplanterCentcomm = { ent-BaseImplantOnlyImplanter }
     .suffix = Предсмертный хрип ЦК
     .desc = { ent-BaseImplantOnlyImplanter.desc }
 ent-VoiceMaskImplanter = имплантер голосовой маски
+    .desc = { ent-BaseImplantOnlyImplanterSyndi.desc }

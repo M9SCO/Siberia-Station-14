@@ -25,6 +25,6 @@ ent-ClosetMaintenanceFilledRandom = { ent-ClosetMaintenance }
 ent-ClosetWallMaintenanceFilledRandom = { ent-ClosetWall }
     .suffix = Заполненный, Случайный
     .desc = { ent-ClosetWall.desc }
-ent-LockerSyndicateWallFilled =
+ent-LockerSyndicateWallFilled = { ent-LockerWallSyndicate }
     .desc = Это персональное хранилище для оперативного снаряжения.
     .suffix = Ядерные оперативники, Заполненный

@@ -122,4 +122,5 @@ ent-ClothingUniformJumpsuitMilitaryTurtleneckBlueMercenaryCaptain = комбин
     .suffix = Военный, Синий
     .desc = { ent-ClothingUniformJumpsuitMercenary.desc }
 ent-ClothingUniformJumpsuitMilitaryShaftMiner = комбинезон шахтёра
+    .desc = { ent-ClothingUniformJumpsuitSalvageSpecialist.desc }
     .suffix = Военный

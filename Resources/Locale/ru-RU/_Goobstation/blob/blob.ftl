@@ -155,7 +155,7 @@ chat-language-Blob-name = Блоб
 language-Blob-description = Блиб боб! Блоб блоб!
 
 ent-SpawnPointGhostBlob = Спавнер блоба
-    .suffix = DEBUG, Ghost Role Spawner
+    .suffix = ДЕБАГ, Спавнер роли призрака
     .desc = { ent-MarkerBase.desc }
 ent-MobBlobPod = Отпрыск блоба
     .desc = Обычный боец блоба.
@@ -177,4 +177,4 @@ ent-StrongBlobTile = Прочный тайл блоба
     .desc = Укреплённая версия обычного тайла. Не пропускает воздух и защищает от физического урона.
 ent-ReflectiveBlobTile = Отражающие тайлы блоба
     .desc = Отражает лазеры, но хуже защищает от физического урона.
-    .desc = { "" }
+    .desc = Улучшение укреплённой клетки: за потерю части прочности она получает способность отражать энергетические снаряды.

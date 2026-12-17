@@ -21,3 +21,5 @@ ent-ThrusterShuttleEvac = { ent-BaseThruster }
     .suffix = Эвакуация, Неоткрепляемый
 ent-RustedThruster = ржавый ракетный двигатель
     .desc = Не подлежащий ремонту ракетный двигатель, развалившийся от износа. Годится только на металлолом.
+ent-ThrusterXenoborg = { ent-Thruster }
+    .desc = { ent-BaseThruster.desc }

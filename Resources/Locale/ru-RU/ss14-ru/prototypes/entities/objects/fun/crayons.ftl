@@ -25,5 +25,6 @@ ent-CrayonBox = коробка для мелков
 ent-CrayonInedible = мелок
     .desc = Красочный мелок. Запретный вкус.
 ent-CrayonInfinite = бесконечный мелок
+    .desc = { ent-Crayon.desc }
 ent-CrayonBorg = электрический мелок
     .desc = Говорят, это самый вкусный вид мелков во всех вселенных; к сожалению, есть вы не можете.

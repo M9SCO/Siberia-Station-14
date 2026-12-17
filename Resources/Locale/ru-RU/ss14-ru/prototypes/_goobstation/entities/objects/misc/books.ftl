@@ -6,4 +6,4 @@ ent-AdvMimeryVol1 = Руководство "Искусство пантомим�
 ent-AdvMimeryVol2 = Руководство "Искусство пантомимы", ч. 2
     .desc = Здесь не написано ни единого слова...
 ent-BoxAdvMimery = коробка с руководством "Искусство пантомимы"
-    .desc = { ent-BaseSyndicateContraband.desc }
+    .desc = { ent-BoxCardboard.desc }

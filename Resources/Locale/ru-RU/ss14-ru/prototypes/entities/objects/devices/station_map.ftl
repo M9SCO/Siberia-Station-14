@@ -12,3 +12,6 @@ ent-HandheldStationMapUnpowered = { ent-BaseHandheldStationMap }
 ent-HandheldStationMapNukeops = карта станции-цели
     .desc = Отображает схему станции-цели.
     .suffix = Ручной, Ядерные оперативники
+ent-HandheldStationMapStatic = { ent-BaseHandheldStationMap }
+    .desc = { ent-BaseHandheldStationMap.desc }
+    .suffix = Ручной, работает вне станции

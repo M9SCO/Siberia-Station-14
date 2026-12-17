@@ -9,5 +9,5 @@ ent-ParcelWrapAdmeme = блюспейс обёртка
     .suffix = Адмемы
 ent-BaseWrappedParcel = завёрнутая посылка
     .desc = Что-то, завёрнутое в бумагу. Интересно, что внутри...
-ent-WrappedParcelHumanoid =
+ent-WrappedParcelHumanoid = { ent-BaseWrappedParcel }
     .desc = Что-то, завёрнутое в бумагу. Подозрительно напоминает по форме человека.

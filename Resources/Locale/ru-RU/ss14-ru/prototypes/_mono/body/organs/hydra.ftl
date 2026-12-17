@@ -1,7 +1,10 @@
 ent-BaseHydrakinOrgan = орган гидракина
 ent-OrganHydrakinStomach = желудок гидракина
+    .desc = { ent-OrganHumanStomach.desc }
 ent-OrganHydrakinBrain = мозг гидракина
+    .desc = { ent-OrganHumanBrain.desc }
 ent-OrganHydrakinLiver = печень гидракина
 ent-OrganHydrakinHeart = сердце гидракина
+    .desc = { ent-OrganHumanHeart.desc }
 ent-OrganHydrakinLungs = лёгкие гидракина
     .desc = Лёгкие гидракина, способные перерабатывать любой газ без негативных последствий.

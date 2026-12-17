@@ -1,2 +1,2 @@
 ent-MagazineFoamBox = коробка боеприпасов (пенопласт)
-    .desc = { ent-MagazineLightRifleBox.desc }
+    .desc = Короб с лентой на 100... поролоновых дротиков?

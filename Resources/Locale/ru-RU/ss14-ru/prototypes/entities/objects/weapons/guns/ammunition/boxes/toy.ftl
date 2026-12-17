@@ -1,6 +1,6 @@
 ent-BoxDonkSoftBase = коробка поролоновых дротиков
     .desc = { ent-BaseItem.desc }
 ent-BoxDonkSoftBox = коробка поролоновых дротиков
-    .desc = { ent-BoxDonkSoftBase.desc }
+    .desc = Картонная коробка поролоновых дротиков.
 ent-BoxCartridgeCap = коробка пистонов
-    .desc = { ent-BaseMagazineBoxMagnum.desc }
+    .desc = Картонная коробка пистонов для игрушечного пистолета.

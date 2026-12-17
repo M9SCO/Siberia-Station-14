@@ -1,8 +1,11 @@
 ent-SpawnerChristmasLightsWhite = спавнер белые рождественские гирлянды
+    .suffix = Белый
     .desc = { ent-MarkerBase.desc }
 ent-SpawnerChristmasLightsRed = спавнер красные рождественские гирлянды
+    .suffix = Красный
     .desc = { ent-MarkerBase.desc }
 ent-SpawnerChristmasLightsBlue = спавнер синие рождественские гирлянды
+    .suffix = Синий
     .desc = { ent-MarkerBase.desc }
 ent-ChristmasLightsWhite1 = белые рождественские гирлянды
     .desc = Несколько белых рождественских гирлянд.
@@ -41,4 +44,5 @@ ent-ChristmasLightsBlue5 = { ent-ChristmasLightsBlue1 }
 ent-ChristmasLightsBlue6 = { ent-ChristmasLightsBlue1 }
     .desc = { ent-ChristmasLightsBlue1.desc }
 ent-SpawnerChristmasLightsRandom = спавнер рождественские гирлянды
+    .desc = { ent-MarkerBase.desc }
     .suffix = Случайный
