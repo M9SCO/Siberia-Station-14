@@ -13,6 +13,9 @@ using Content.Shared.Power;
 using Content.Shared.Power.Components;
 using Content.Shared.Station.Components;
 using Robust.Server.GameObjects;
+using Robust.Shared.Audio.Systems;
+using Robust.Shared.Player;
+using Robust.Shared.Timing;
 using Color = Robust.Shared.Maths.Color;
 
 namespace Content.Server.Light.EntitySystems;
@@ -24,6 +27,8 @@ public sealed class EmergencyLightSystem : SharedEmergencyLightSystem
     [Dependency] private readonly PointLightSystem _pointLight = default!;
     [Dependency] private readonly SharedAppearanceSystem _appearance = default!;
     [Dependency] private readonly StationSystem _station = default!;
+    [Dependency] private readonly SharedAudioSystem _audio = default!; // Siberia
+    [Dependency] private readonly IGameTiming _timing = default!; // Siberia
 
     public override void Initialize()
     {
@@ -111,6 +116,7 @@ public sealed class EmergencyLightSystem : SharedEmergencyLightSystem
 
             _pointLight.SetColor(uid, details.EmergencyLightColor, pointLight);
             _appearance.SetData(uid, EmergencyLightVisuals.Color, details.EmergencyLightColor, appearance);
+            UpdateAlarmSound((uid, light), details); // Siberia
 
             if (details.ForceEnableEmergencyLights && !light.ForciblyEnabled)
             {
@@ -141,7 +147,45 @@ public sealed class EmergencyLightSystem : SharedEmergencyLightSystem
         {
             Update((uid, emergencyLight), battery, frameTime);
         }
+
+        // Siberia-Start: alert level alarm, played by every lit emergency light
+        var curTime = _timing.CurTime;
+        var alarmQuery = EntityQueryEnumerator<EmergencyLightComponent, PointLightComponent>();
+        while (alarmQuery.MoveNext(out var uid, out var emergencyLight, out var pointLight))
+        {
+            if (emergencyLight.AlarmSound == null
+                || emergencyLight.AlarmNextSound > curTime
+                || !pointLight.Enabled)
+                continue;
+
+            _audio.PlayEntity(emergencyLight.AlarmSound, Filter.Pvs(uid, 0.5f), uid, true);
+            emergencyLight.AlarmNextSound = curTime + emergencyLight.AlarmInterval;
+        }
+        // Siberia-End
     }
+
+    // Siberia-Start
+    private void UpdateAlarmSound(Entity<EmergencyLightComponent> entity, AlertLevelDetail alertLevel)
+    {
+        if (alertLevel.AlarmSound == null)
+        {
+            entity.Comp.AlarmSound = null;
+            return;
+        }
+
+        // Do not restart the timer when nothing changed, e.g. on a power flicker.
+        var interval = alertLevel.AlarmInterval < TimeSpan.FromSeconds(1)
+            ? TimeSpan.FromSeconds(1) // Safeguard against sound spam
+            : alertLevel.AlarmInterval;
+
+        if (entity.Comp.AlarmSound == alertLevel.AlarmSound && entity.Comp.AlarmInterval == interval)
+            return;
+
+        entity.Comp.AlarmSound = alertLevel.AlarmSound;
+        entity.Comp.AlarmInterval = interval;
+        entity.Comp.AlarmNextSound = _timing.CurTime + interval;
+    }
+    // Siberia-End
 
     private void Update(Entity<EmergencyLightComponent> entity, BatteryComponent battery, float frameTime)
     {
@@ -201,6 +245,8 @@ public sealed class EmergencyLightSystem : SharedEmergencyLightSystem
             TurnOn(entity, details.Color);
             SetState(entity.Owner, entity.Comp, EmergencyLightState.On);
         }
+
+        UpdateAlarmSound(entity, details); // Siberia
     }
 
     private void TurnOff(Entity<EmergencyLightComponent> entity)

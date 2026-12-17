@@ -90,7 +90,10 @@ public sealed partial class ChatSystem : SharedChatSystem
     public const int WhisperClearRange = 2; // how far whisper goes while still being understandable, in world units
     public const int WhisperMuffledRange = 5; // how far whisper goes at all, in world units
     public static readonly SoundSpecifier DefaultAnnouncementSound
-        = new SoundPathSpecifier("/Audio/Announcements/announce.ogg");
+        = new SoundPathSpecifier("/Audio/_Siberia/Announcements/announce.ogg"); // Siberia: 1.1.1 announcement sound
+    // Siberia: sound for announcements sent as Central Command from the admin panel
+    public static readonly SoundSpecifier CentComAnnouncementSound
+        = new SoundPathSpecifier("/Audio/_Siberia/Announcements/centcomm.ogg");
     public const float DefaultObfuscationFactor = 0.2f; // Percentage of symbols in a whispered message that can be seen even by "far" listeners
     public readonly Color DefaultSpeakColor = Color.White; // Einstein Engines - Language
 
@@ -402,6 +405,10 @@ public sealed partial class ChatSystem : SharedChatSystem
         _chatManager.ChatMessageToAll(ChatChannel.Radio, message, wrappedMessage, default, false, true, colorOverride);
         if (playSound)
         {
+            // Siberia-Start: Central Command announcements get their own sound
+            if (announcementSound == null && sender == Loc.GetString("admin-announce-announcer-default"))
+                announcementSound = CentComAnnouncementSound;
+            // Siberia-End
             _audio.PlayGlobal(announcementSound ?? DefaultAnnouncementSound, Filter.Broadcast(), true, AudioParams.Default.WithVolume(-2f));
         }
         _adminLogger.Add(LogType.Chat, LogImpact.Low, $"Global station announcement from {sender}: {message}");

@@ -27,6 +27,8 @@
       - SemiAuto
     soundGunshot:
       path: /Audio/Weapons/Guns/Gunshots/batrifle.ogg
+    soundEmpty: # Siberia
+      path: /Audio/_Siberia/Weapons/Guns/Rifles/rifle_empty.ogg
   - type: ChamberMagazineAmmoProvider
     soundRack:
       path: /Audio/Weapons/Guns/Cock/sf_rifle_cock.ogg
@@ -102,7 +104,7 @@
         map: ["enum.GunVisualLayers.Mag"]
   - type: Gun
     soundGunshot:
-      path: /Audio/Weapons/Guns/Gunshots/rifle2.ogg
+      path: /Audio/_Siberia/Weapons/Guns/Rifles/ak47.ogg # Siberia
   - type: ChamberMagazineAmmoProvider
     boltClosed: null # Goobstation
     soundRack:
@@ -201,14 +203,14 @@
   - type: Gun
     fireRate: 5 # Goobstation?
     soundGunshot:
-      path: /Audio/Weapons/Guns/Gunshots/ltrifle.ogg
+      path: /Audio/_Siberia/Weapons/Guns/Rifles/556rifle.ogg # Siberia
   - type: ItemSlots
     slots:
       gun_magazine:
         name: item-slot-name-magazine # Orion-Edit: локализация
         startingItem: MagazineRifle
         insertSound: /Audio/Weapons/Guns/MagIn/ltrifle_magin.ogg
-        ejectSound: /Audio/Weapons/Guns/MagOut/ltrifle_magout.ogg
+        ejectSound: /Audio/_Siberia/Weapons/Guns/Rifles/556_unload.ogg # Siberia
         priority: 2
         whitelist:
           tags:

@@ -25,7 +25,7 @@
     - SemiAuto
     - FullAuto
     soundGunshot:
-      path: /Audio/Weapons/Guns/Gunshots/mateba.ogg
+      path: /Audio/_Siberia/Weapons/Guns/Pistols/beretta_shot.ogg # Siberia
   - type: ItemSlots
     slots:
       gun_magazine:

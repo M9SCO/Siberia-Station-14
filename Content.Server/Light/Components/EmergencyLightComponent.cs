@@ -2,6 +2,7 @@
 
 using Content.Server.Light.EntitySystems;
 using Content.Shared.Light.Components;
+using Robust.Shared.Audio;
 
 namespace Content.Server.Light.Components;
 
@@ -39,6 +40,20 @@ public sealed partial class EmergencyLightComponent : SharedEmergencyLightCompon
         { EmergencyLightState.Charging, "emergency-light-component-light-state-charging" },
         { EmergencyLightState.On, "emergency-light-component-light-state-on" }
     };
+
+    // Siberia-Start: alarm of the current alert level
+    /// <summary>
+    /// Alarm sound this light plays while it is on. Set from the station alert level.
+    /// </summary>
+    [ViewVariables]
+    public SoundSpecifier? AlarmSound;
+
+    [ViewVariables]
+    public TimeSpan AlarmInterval;
+
+    [ViewVariables]
+    public TimeSpan AlarmNextSound = TimeSpan.Zero;
+    // Siberia-End
 }
 
 public enum EmergencyLightState : byte

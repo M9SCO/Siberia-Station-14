@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
 using Content.Shared.Whitelist;
+using Robust.Shared.Audio;
 using Robust.Shared.Prototypes;
 
 namespace Content.Shared.Radio;
@@ -55,4 +56,12 @@ public sealed partial class RadioChannelPrototype : IPrototype
     [DataField, ViewVariables]
     public bool ShowFrequency = false;
     // End Frontier
+
+    // Siberia-Start: Radio sounds
+    /// <summary>
+    /// Sound a headset plays to its wearer when a message arrives on this channel.
+    /// </summary>
+    [DataField]
+    public SoundSpecifier? OnSendSound;
+    // Siberia-End
 }

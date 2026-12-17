@@ -133,7 +133,7 @@
   - type: StationEvent
     startAnnouncementColor: "#18abf5"
     startAudio:
-      path: /Audio/Announcements/announce.ogg
+      path: /Audio/_Siberia/Announcements/flux.ogg # Siberia
     weight: 8
     duration: 35
     chaos: # Goobstation
@@ -156,7 +156,7 @@
   - type: StationEvent
     startAnnouncementColor: "#18abf5"
     startAudio:
-      path: /Audio/Announcements/announce.ogg
+      path: /Audio/_Siberia/Announcements/blusp_anomalies.ogg # Siberia
     weight: 8
     duration: 35
     chaos: # Goobstation
@@ -555,7 +555,7 @@
     startAnnouncement: station-event-solar-flare-start-announcement
     endAnnouncement: station-event-solar-flare-end-announcement
     startAudio:
-      path: /Audio/Announcements/attention.ogg
+      path: /Audio/_Siberia/Announcements/comms_blackout.ogg # Siberia
     duration: 120
     maxDuration: 240
     chaos: # Goobstation
@@ -868,6 +868,8 @@
       Friend: 20
       Mess: 20
     eventType: Chaotic # Goobstation
+    startAudio: # Siberia
+      path: /Audio/_Siberia/Adminbuse/i-storm1.ogg
   # Goobstation
   - type: GameRule
     chaosScore: 150

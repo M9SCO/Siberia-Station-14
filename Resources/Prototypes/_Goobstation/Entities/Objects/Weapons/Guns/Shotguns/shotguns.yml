@@ -212,7 +212,7 @@
     soundGunshot:
       path: /Audio/Weapons/Guns/Gunshots/shotgun.ogg
     soundEmpty:
-      path: /Audio/Weapons/Guns/Empty/empty.ogg
+      path: /Audio/_Siberia/Weapons/Guns/Shotguns/v51_empty.ogg # Siberia
   - type: ItemSlots
     slots:
       gun_magazine:

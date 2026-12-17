@@ -81,6 +81,12 @@
     fuel: 10
     time: 10
   - type: Airlock
+    # Siberia-Start: pry sounds
+    forceOpenSound:
+      path: /Audio/_Siberia/Machines/airlock_open_force.ogg
+    forceCloseSound:
+      path: /Audio/_Siberia/Machines/airlock_close_force.ogg
+    # Siberia-End
   - type: NavMapDoor
   - type: DoorBolt
   - type: AccessReader

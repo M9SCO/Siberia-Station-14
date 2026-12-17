@@ -74,6 +74,20 @@ public sealed partial class AlertLevelDetail
     /// </summary>
     [DataField("shuttleTime")] public TimeSpan ShuttleTime { get; private set; } = TimeSpan.FromMinutes(5);
 
+    // Siberia-Start: alarm played by emergency lights
+    /// <summary>
+    /// Alarm sound that lit emergency lights play on this alert level.
+    /// </summary>
+    [DataField]
+    public SoundSpecifier? AlarmSound;
+
+    /// <summary>
+    /// How often the alarm plays.
+    /// </summary>
+    [DataField]
+    public TimeSpan AlarmInterval = TimeSpan.FromSeconds(30);
+    // Siberia-End
+
     /// <summary>
     /// Goobstation
     /// Marks this alert level as eligible for announcement console EMAG-ing.

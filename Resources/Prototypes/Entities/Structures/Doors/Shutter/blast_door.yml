@@ -25,9 +25,9 @@
       types:
         Blunt: 25 # yowch
     openSound:
-      path: /Audio/Machines/blastdoor.ogg
+      path: /Audio/_Siberia/Machines/blastdoornew.ogg # Siberia
     closeSound:
-      path: /Audio/Machines/blastdoor.ogg
+      path: /Audio/_Siberia/Machines/blastdoornew.ogg # Siberia
   - type: Occluder
   - type: Appearance
   - type: RadiationBlocker

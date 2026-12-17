@@ -35,7 +35,9 @@
       - SemiAuto
       - FullAuto
     soundGunshot:
-      path: /Audio/Weapons/Guns/Gunshots/pistol.ogg
+      path: /Audio/_Siberia/Weapons/Guns/Pistols/colt.ogg # Siberia
+    soundEmpty: # Siberia
+      path: /Audio/_Siberia/Weapons/Guns/Pistols/beretta_empty.ogg
   - type: ChamberMagazineAmmoProvider
     soundRack:
       path: /Audio/Weapons/Guns/Cock/pistol_cock.ogg
@@ -318,7 +320,7 @@
     availableModes:
     - SemiAuto
     soundGunshot:
-      path: /Audio/Weapons/Guns/Gunshots/mateba.ogg # Goob edit
+      path: /Audio/_Siberia/Weapons/Guns/Rifles/som_rifle.ogg # Siberia
   - type: ItemSlots
     slots:
       gun_magazine:

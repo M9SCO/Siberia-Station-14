@@ -108,7 +108,7 @@ namespace Content.Shared.VendingMachines
         /// </summary>
         [DataField]
         // Grabbed from: https://github.com/tgstation/tgstation/blob/d34047a5ae911735e35cd44a210953c9563caa22/sound/machines/machine_vend.ogg
-        public SoundSpecifier SoundVend = new SoundPathSpecifier("/Audio/Machines/machine_vend.ogg")
+        public SoundSpecifier SoundVend = new SoundPathSpecifier("/Audio/_Siberia/Machines/machine_vend.ogg") // Siberia: 1.1.1 sound
         {
             Params = new AudioParams
             {
