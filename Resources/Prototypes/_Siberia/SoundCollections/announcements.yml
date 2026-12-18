@@ -1,0 +1,12 @@
+- type: soundCollection
+  id: SiberiaPowerOff
+  files:
+  - /Audio/_Siberia/Announcements/poweroff1.ogg
+  - /Audio/_Siberia/Announcements/poweroff2.ogg
+
+- type: soundCollection
+  id: SiberiaIonStorm
+  files:
+  - /Audio/_Siberia/Adminbuse/i-storm1.ogg
+  - /Audio/_Siberia/Announcements/i-storm2.ogg
+  - /Audio/_Siberia/Announcements/i-storm3.ogg

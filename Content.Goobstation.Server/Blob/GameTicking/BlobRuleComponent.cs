@@ -10,7 +10,7 @@ namespace Content.Goobstation.Server.Blob.GameTicking;
 public sealed partial class BlobRuleComponent : Component
 {
     [DataField]
-    public SoundSpecifier? DetectedAudio = new SoundPathSpecifier("/Audio/_Goobstation/Announcements/blob_detected.ogg");
+    public SoundSpecifier? DetectedAudio = new SoundPathSpecifier("/Audio/_Siberia/Announcements/outbreak5.ogg"); // Siberia: русская озвучка
 
     [DataField]
     public SoundSpecifier? CriticalAudio = new SoundPathSpecifier("/Audio/_Goobstation/StationEvents/blobin_time.ogg");

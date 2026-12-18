@@ -217,7 +217,8 @@ public sealed partial class EmergencyShuttleSystem
         if (!ShuttlesLeft && _consoleAccumulator <= 0f)
         {
             ShuttlesLeft = true;
-            _chatSystem.DispatchGlobalAnnouncement(Loc.GetString("emergency-shuttle-left", ("transitTime", $"{TransitTime:0}")), colorOverride: Color.Gold); // Goob
+            _chatSystem.DispatchGlobalAnnouncement(Loc.GetString("emergency-shuttle-left", ("transitTime", $"{TransitTime:0}")), playSound: false, colorOverride: Color.Gold); // Goob // Siberia: playSound false
+            _audio.PlayGlobal("/Audio/_Siberia/Announcements/emergency_s_left.ogg", Filter.Broadcast(), recordReplay: true); // Siberia: русская озвучка
 
             Timer.Spawn((int)(TransitTime * 1000) + _bufferTime.Milliseconds, () => _roundEnd.EndRound(), _roundEndCancelToken?.Token ?? default);
         }

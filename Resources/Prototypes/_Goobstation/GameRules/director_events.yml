@@ -202,7 +202,7 @@
     startAnnouncement: station-event-emergency-grid-restore-announcement
     startAnnouncementColor: "#18abf5"
     startAudio:
-      path: /Audio/Announcements/announce.ogg
+      path: /Audio/_Siberia/Announcements/poweron2.ogg # Siberia
     weight: 4
     reoccurrenceDelay: 25
     earliestStart: 10

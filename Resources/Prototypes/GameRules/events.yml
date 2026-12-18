@@ -533,7 +533,7 @@
     startAnnouncement: station-event-power-grid-check-start-announcement
     endAnnouncement: station-event-power-grid-check-end-announcement
     startAudio:
-      path: /Audio/Announcements/power_off.ogg
+      collection: SiberiaPowerOff # Siberia
       params:
         volume: -4
     duration: 60
@@ -611,7 +611,7 @@
   - type: StationEvent
     startAnnouncement: station-event-vent-creatures-start-announcement
     startAudio:
-      path: /Audio/Announcements/aliens.ogg
+      path: /Audio/_Siberia/Announcements/lifesigns.ogg # Siberia
     earliestStart: 20
     minimumPlayers: 15
     weight: 7 # Goobstation - was 5
@@ -635,7 +635,7 @@
   - type: StationEvent
     startAnnouncement: station-event-vent-creatures-start-announcement
     startAudio:
-      path: /Audio/Announcements/attention.ogg
+      path: /Audio/_Siberia/Announcements/lifesigns.ogg # Siberia
     earliestStart: 20
     minimumPlayers: 15
     weight: 7 # Goobstation - was 5
@@ -661,7 +661,7 @@
   - type: StationEvent
     startAnnouncement: station-event-vent-creatures-start-announcement
     startAudio:
-      path: /Audio/Announcements/aliens.ogg
+      path: /Audio/_Siberia/Announcements/lifesigns.ogg # Siberia
     earliestStart: 20
     minimumPlayers: 15
     weight: 7 # Goobstation - was 5
@@ -684,7 +684,7 @@
   - type: StationEvent
     startAnnouncement: station-event-vent-creatures-start-announcement
     startAudio:
-      path: /Audio/Announcements/attention.ogg
+      path: /Audio/_Siberia/Announcements/lifesigns.ogg # Siberia
     earliestStart: 45 # DeltaV - was 20
     minimumPlayers: 30 # DeltaV - was 20
     weight: 3 # Goobstation - was 1.5
@@ -809,7 +809,7 @@
     maxOccurrences: 1 # can only happen once per round
     startAnnouncement: station-event-communication-interception
     startAudio:
-      path: /Audio/Announcements/intercept.ogg
+      path: /Audio/_Siberia/Announcements/commandreport.ogg # Siberia
     duration: null # the rule has to last the whole round not 1 second
     occursDuringRoundEnd: false
     chaos: # Goobstation
@@ -869,7 +869,7 @@
       Mess: 20
     eventType: Chaotic # Goobstation
     startAudio: # Siberia
-      path: /Audio/_Siberia/Adminbuse/i-storm1.ogg
+      collection: SiberiaIonStorm
   # Goobstation
   - type: GameRule
     chaosScore: 150
@@ -898,7 +898,7 @@
   components:
   - type: StationEvent
     startAudio:
-      path: /Audio/Announcements/attention.ogg
+      path: /Audio/_Siberia/Announcements/greytide.ogg # Siberia
     weight: 5
     minimumPlayers: 25
     reoccurrenceDelay: 20
