@@ -4,7 +4,7 @@
   name: futuristic pen
   parent: PenCentcom
   id: PenFuture
-  description: Some theories claim that the apocalypse of 3024 happened because of the pens
+  description: Some theories claim that the apocalypse of 2470 happened because of the pens
   components:
   - type: Sprite
     sprite: _Goobstation/Objects/Misc/bureaucracy.rsi
