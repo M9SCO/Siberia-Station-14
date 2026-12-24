@@ -46,7 +46,7 @@ ntr-executive-cigar-name = Premium cigar case
 ntr-executive-cigar-desc = A standard premium cigar case. Only executives are permitted to smoke these in public areas.
 
 ntr-executive-whiskey-name = Premium whiskey
-ntr-executive-whiskey-desc = A full bottle of premium whiskey, distilled in 2879 in Space Spain from the last non-synthetic grapes in existence.
+ntr-executive-whiskey-desc = A full bottle of premium whiskey, distilled in 2415 in Space Spain from the last non-synthetic grapes in existence.
 
 ntr-executive-glasses-name = CentComm glasses
 ntr-executive-glasses-desc = For when you need to look more important than you actually are.
