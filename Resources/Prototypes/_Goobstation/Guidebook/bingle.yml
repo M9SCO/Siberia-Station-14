@@ -7,5 +7,5 @@
 
 - type: guideEntry
   id: Bongle
-  name: "Bongle"
+  name: guide-entry-bongle # Orion-Edit
   text: "/ServerInfo/_Goobstation/Guidebook/Antagonist/Bongle.xml"

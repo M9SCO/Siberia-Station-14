@@ -28,3 +28,5 @@ ent-HasturToken = { ent-SpawnPointGhostHastur }
     .desc = { ent-SpawnPointGhostHastur.desc }
 ent-ContractorTokenSpawner = { ent-ContractorSpawner }
     .desc = { ent-ContractorSpawner.desc }
+ent-SpawnPointGhostBonglePrimeToken = { ent-SpawnPointGhostBongle }
+    .suffix = Прайм

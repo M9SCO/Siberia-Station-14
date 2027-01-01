@@ -26,3 +26,5 @@ ent-TokenContractorSpawn = { ent-ContractorSpawn }
     .desc = { ent-ContractorSpawn.desc }
 ent-TokenLaughterDemon = { ent-LaughterDemonSummon }
     .desc = { ent-LaughterDemonSummon.desc }
+ent-TokenBongleSpawn = { ent-BongleSpawn }
+    .desc = { ent-BongleSpawn.desc }

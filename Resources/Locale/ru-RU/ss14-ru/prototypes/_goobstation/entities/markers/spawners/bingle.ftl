@@ -7,3 +7,7 @@ ent-SpawnPointGhostBinglePrime = { ent-SpawnPointGhostBingle }
 ent-SpawnPointGhostTurkle = { ent-SpawnPointGhostBingle }
     .desc = { "" }
     .suffix = Черепаха
+ent-SpawnPointGhostBongle = точка появления роли призрака
+    .suffix = Бонгл
+ent-SpawnPointGhostBonglePrime = { ent-SpawnPointGhostBongle }
+    .suffix = Прайм

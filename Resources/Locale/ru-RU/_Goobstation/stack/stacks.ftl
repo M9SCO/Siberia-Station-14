@@ -27,3 +27,4 @@ stack-canvas-tile = {$amount ->
     [1] холстовая плитка
     *[other] холстовые плитки
 }
+stack-counterfeit-credit = спесо

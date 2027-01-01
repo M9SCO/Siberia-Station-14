@@ -10,3 +10,7 @@ ent-DiseaseGravitosisA = гравитоз А
     .desc = Странная болезнь.
 ent-DiseaseGunemia = пулемия
     .desc = Странная болезнь.
+ent-DiseaseSepsis = сепсис
+    .desc = Бактериальная инфекция из раны, которая добралась до крови.
+ent-DiseaseFoodPoisoning = пищевое отравление
+    .desc = Что-то из съеденного даёт вам сдачи.

@@ -80,6 +80,7 @@ selectable-set-bible-tanakh-name = Свитки Танаха
 selectable-set-bible-veles-book-name = Велесова книга
 guide-entry-gang-wars = Войны банд
 guide-entry-bingle = Бингл
+guide-entry-bongle = Бонгл
 guide-entry-changeling-abilities = Способности генокрада
 guide-entry-corporate-agents = Корпоративные агенты
 guide-entry-devil-clauses = Пункты контракта дьявола

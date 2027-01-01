@@ -204,3 +204,5 @@ ent-EvilPlushieSanyati = злая плюшевая Никсома
 ent-EvilPlushieHarel = злой плюшевый Харел
     .desc = { ent-PlushieHarel.desc }
     .suffix = Злой
+ent-PlushieBongleGiraffe = плюшевый бонгл-жираф
+    .desc = Милая мягкая игрушка, похожая на красного пришельца. Вас странно тянет сказать «бонгл».

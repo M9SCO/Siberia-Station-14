@@ -163,6 +163,7 @@ selectable-set-bible-tanakh-name = The Tanakh Scrolls
 selectable-set-bible-veles-book-name = Book of veles
 guide-entry-gang-wars = Gang Wars
 guide-entry-bingle = Bingle
+guide-entry-bongle = Bongle
 guide-entry-changeling-abilities = Changeling Abilities
 guide-entry-corporate-agents = Corporate Agents
 guide-entry-devil-clauses = Devil Clauses
