@@ -1,0 +1,10 @@
+ent-MobBongle = бонгл
+    .desc = бонгл!!!!!!!
+ent-MobBonglePrime = { ent-MobBongle }
+    .suffix = Прайм
+    .desc = { ent-MobBongle.desc }
+ent-MobBongleUpgraded = { ent-MobBongle }
+    .suffix = Улучшенный
+    .desc = { ent-MobBongle.desc }
+ent-MobBongleSeething = разъярённый бонгл
+    .desc = БОНГЛЛЛИИИИИИИ!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!

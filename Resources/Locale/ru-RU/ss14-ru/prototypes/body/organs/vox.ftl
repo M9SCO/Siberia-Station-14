@@ -10,6 +10,7 @@ ent-OrganVoxHeart = { ent-OrganHumanHeart }
 ent-OrganVoxKidneys = почки
     .desc = Пахнут чем-то горючим.
 ent-OrganVoxEyes = глаза
+    .desc = Я тебя вижу!
 ent-OrganVoxTongueA = язык
     .desc = Мясистая мышца, используемая в основном для воплей.
 ent-OrganVoxTongueB = язык

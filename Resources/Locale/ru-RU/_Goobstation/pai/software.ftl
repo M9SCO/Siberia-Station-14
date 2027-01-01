@@ -1,0 +1,11 @@
+pai-manifest-name = Манифест экипажа
+pai-manifest-desc = Позволяет искать членов экипажа по имени и должности.
+pai-manifest-unavailable = Манифест экипажа вне зоны доступа.
+pai-news-name = Новости станции
+pai-news-desc = Позволяет зачитывать владельцу свежие новости станции.
+pai-news-notification = Новая статья: { $title }
+pai-host-scan-name = Сканер здоровья владельца
+pai-host-scan-desc = Позволяет проверять здоровье того, кто вас носит.
+pai-host-scan-no-host = Вашу карту никто не носит.
+pai-light-name = Встроенный фонарик
+pai-light-desc = Позволяет излучать мягкий свет.

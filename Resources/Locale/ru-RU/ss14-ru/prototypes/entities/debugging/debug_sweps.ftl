@@ -21,3 +21,4 @@ ent-WeaponHitscanDebug = бах хитскан 1 урон
     .desc = Пиу-пиу!
     .suffix = ДЕБАГ
 ent-WeaponHitscanDebugGib = бах хитскан гиббер
+    .desc = пиу-пиу!

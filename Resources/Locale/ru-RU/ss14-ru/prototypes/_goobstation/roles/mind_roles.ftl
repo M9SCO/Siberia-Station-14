@@ -38,3 +38,5 @@ ent-MindRoleGhostRoleSoloAntagonistBorgGoob = Роль антагониста
     .desc = { ent-BaseMindRole.desc }
 ent-MindRoleGhostRoleSoloAntagonistClownGoob = Роль антагониста
     .desc = { ent-BaseMindRole.desc }
+ent-MindRoleGhostRoleSanta = Роль призрака (Дед Мороз)
+    .desc = { ent-BaseMindRole.desc }

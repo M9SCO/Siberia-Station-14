@@ -1,0 +1,14 @@
+alerts-surrendering-name = Сдача
+alerts-surrendering-desc = Ваши руки подняты.
+alerts-duo-emote-offering-name = Ожидание ответа
+alerts-duo-emote-offering-desc = Вы ждёте, пока кто-нибудь откликнется.
+alerts-duo-emote-offer-desc = Кто-то ждёт вашего ответа.
+alerts-duo-emote-high-five-name = Вам предлагают дать пять
+alerts-duo-emote-handshake-name = Вам предлагают рукопожатие
+alerts-duo-emote-fist-bump-name = Вам предлагают стукнуться кулаками
+alerts-duo-emote-hug-name = Вам предлагают обняться
+alerts-duo-emote-piggyback-name = Вас предлагают покатать на спине
+alerts-duo-emote-rps-name = Камень, ножницы, бумага
+alerts-duo-emote-rps-desc = Вам бросили вызов.
+alerts-duo-emote-offer-item-name = Вам предлагают предмет
+alerts-duo-emote-offer-item-desc = Кто-то протягивает вам что-то.

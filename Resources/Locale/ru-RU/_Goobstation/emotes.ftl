@@ -25,3 +25,6 @@ chat-emote-msg-tweak = начинает дёргаться!
 chat-emote-msg-flex = демонстрирует мышцы.
 chat-emote-msg-gulp = глотает.
 chat-emote-msg-surprised = выглядит удивлённым.
+emote-menu-category-face = Лицо
+emote-menu-category-body = Тело
+emote-menu-category-interactions = Взаимодействие: { $target }

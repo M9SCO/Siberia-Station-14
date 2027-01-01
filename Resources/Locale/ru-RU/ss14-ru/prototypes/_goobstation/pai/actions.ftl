@@ -1,0 +1,16 @@
+ent-ActionPaiToggleHoloform = Переключить голоформу
+    .desc = Спроецируйте себя из карты или вернитесь в неё.
+ent-ActionPaiChooseChassis = Выбрать голошасси
+    .desc = Выберите, как выглядит ваша голограмма.
+ent-ActionPaiReadDirectives = Прочитать директивы
+    .desc = Вспомните, о чём вас просил владелец.
+ent-ActionPaiToggleRest = Отдых
+    .desc = Свернитесь калачиком или поднимитесь на ноги.
+ent-ActionPaiCrewManifest = Манифест экипажа
+    .desc = Посмотрите, кто здесь работает.
+ent-ActionPaiNewsReader = Новости станции
+    .desc = Узнайте последние новости.
+ent-ActionPaiHostScan = Сканер здоровья владельца
+    .desc = Проверьте, как себя чувствует ваш владелец.
+ent-ActionPaiToggleLight = Встроенный фонарик
+    .desc = Посветите немного вокруг.

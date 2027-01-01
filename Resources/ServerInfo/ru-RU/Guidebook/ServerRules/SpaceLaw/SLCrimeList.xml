@@ -145,6 +145,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+        Фальшивомонетничество
       </Box>
     </ColorBox>
     <ColorBox Color="#453a59">
@@ -187,6 +188,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+        Неуплата штрафа
       </Box>
     </ColorBox>
     <ColorBox Color="#4d2e2e">
@@ -278,10 +280,13 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
   [bold]Если суммарный срок заключения в бриге превышает 10 минут, он сокращается до этого предела.[/bold]
 
+  - Штрафы: за преступления I и II степени можно выписать штраф. Вместо заключения в бриг служба безопасности может наказать нарушителя штрафом. Его нужно оплатить в консоли штрафов в течение 5 минут, иначе нарушитель объявляется в розыск за исходное преступление и за неуплату штрафа.
+
   [bold]Особо проблемных членов экипажа можно, в разумных пределах, отправить в пермабриг, даже если самое тяжкое из их преступлений этого не предусматривает.[/bold]
 
   ## I степень
   - При мелких преступлениях устраните проблему и предупредите нарушителя, чтобы он больше так не делал. Если позже он всё же повторит проступок, лучше назначить срок в бриге.
+  - [bold]Можно выписать штраф:[/bold] за преступления I степени, кроме неуплаты штрафа, вместо срока в бриге можно выписать штраф.
   <Table Columns="5">
     <ColorBox>
       <Box>
@@ -433,10 +438,36 @@ SPDX-License-Identifier: AGPL-3.0-or-later
        I-V
       </Box>
     </ColorBox>
+    <ColorBox>
+      <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+        Неуплата штрафа
+      </Box>
+    </ColorBox>
+    <ColorBox>
+      <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+        1:00
+      </Box>
+    </ColorBox>
+    <ColorBox>
+      <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+        Неуплата штрафа службы безопасности до истечения срока.
+      </Box>
+    </ColorBox>
+    <ColorBox>
+      <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+        Когда срок штрафа истекает, система объявляет нарушителя в розыск за исходное преступление и за это. За само это преступление штраф выписать нельзя.
+      </Box>
+    </ColorBox>
+    <ColorBox>
+      <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+       I-VI
+      </Box>
+    </ColorBox>
   </Table>
 
   ## II степень
   - В зависимости от ситуации вместо задержания можно ограничиться предупреждением.
+  - [bold]Можно выписать штраф:[/bold] за преступления II степени вместо срока в бриге можно выписать штраф.
   <Table Columns="5">
     <ColorBox>
       <Box>
@@ -947,6 +978,31 @@ SPDX-License-Identifier: AGPL-3.0-or-later
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
         IV-III
+      </Box>
+    </ColorBox>
+    <ColorBox>
+      <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+        Фальшивомонетничество
+      </Box>
+    </ColorBox>
+    <ColorBox>
+      <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+        10:00
+      </Box>
+    </ColorBox>
+    <ColorBox>
+      <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+        Подделка спесо, а также заведомая трата, обмен или хранение фальшивых спесо.
+      </Box>
+    </ColorBox>
+    <ColorBox>
+      <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+        Фальшивые спесо — серьёзная контрабанда, их необходимо изъять и уничтожить.
+      </Box>
+    </ColorBox>
+    <ColorBox>
+      <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+        IV-IV
       </Box>
     </ColorBox>
   </Table>

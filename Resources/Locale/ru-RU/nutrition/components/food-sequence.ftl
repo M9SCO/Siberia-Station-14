@@ -161,3 +161,6 @@ food-sequence-taco-gen = тако с { $content }
 # SKEWER
 
 food-sequence-skewer-gen = шашлык с { $content }
+food-sequence-content-meatball = фрикаделькой
+food-sequence-content-patty = котлетой
+food-sequence-content-bacon = беконом

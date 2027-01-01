@@ -8,6 +8,6 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 Эти блюда обладают интересными лечебными эффектами, а некоторые и вовсе самые настоящие лекарства.
 
-<GuideMicrowaveGroupEmbed Group="Medicinal"/>
+<GuideMealGroupEmbed Group="Medicinal"/>
 
 </Document>
